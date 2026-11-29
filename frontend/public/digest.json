@@ -1,415 +1,84 @@
 {
-  "generated_at": "2026-11-28T09:55:19Z",
+  "generated_at": "2026-11-29T09:58:17Z",
   "articles": [
     {
-      "id": "98be6a877e81694765a1c6c3c55fc93493eb2c1034fc174acba8ee529aa9ec94",
-      "category": "Cybersecurity",
-      "source": "The Hacker News",
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "hook": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizySCkvtf5mXH_3zoxzuk-QyEdUnYmspglEsVYdqRITloUFrUDZCQJcwtQG09teFmXo2IJOknOQb7CXhUpjKjGnadD6TuOIvVWIoWmKcaxb8-1uwf-3AiXZPYCFf2RzDkHNZ06d2Q5OS6AcCV7JHjTACCJH2f5aipC8vllpOwj1dSBYQJtqJ_wDc5nXQwU/s1600/pcloud.jpg",
-      "full_article_url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "published_at": "2026-11-28T08:08:11Z",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "a061202fd8df49d87211a1c596fa9f8f4dd6f055906dcfc5c058fa876aaaf94f",
-      "category": "Cybersecurity",
-      "source": "The Hacker News",
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "hook": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj19T-kU1dmVfKt2PtUQ2I25MGovj8kmv6lMkk6inlif4yLeezJS4kVRTvsARL5UkpTT66jYru6k2b5bmWfjjlkmG4JznSKmkmd4ldXcyxTw3xsU5nP6_jxfWMw9thW37m5usfr-eWAZBHq6bPuS613CIx9XgWxPcSVFcZVgz_9tWd5Nu8YWAxexuqcVPrN/s1600/data.jpg",
-      "full_article_url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "published_at": "2026-11-27T16:36:11Z",
-      "cve_ids": [
-        "CVE-2021-42235",
-        "CVE-2024-36401"
-      ],
-      "saved": false
-    },
-    {
-      "id": "c60eeeaa334b435fe2df496ffce78876d8c3bf149035e885dc199506a17bc665",
-      "category": "Cybersecurity",
-      "source": "The Hacker News",
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "hook": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpD815FTK1v-12AKbFYOz3fplAY5EWVRrb1mh5LOUSmUmG7u7mdgGnppCpL9-ZaG-3CyWm_2KP4icW3UY1Q3AYG6lEe03ezqY9Jx49mW9SC4D0JqiUhT-Rmet7lin7u1bHdyppzeay-bTKDty53IDUI_P9md3iUp5xaY-ko1U2uBRTkNdPhAVTYuW9hDmO/s1600/ms-store.png",
-      "full_article_url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "published_at": "2026-11-27T11:49:34Z",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "982bfc2fadcbc6850a49288f7e669bfcda31800ce391cad504fe622040359e22",
-      "category": "Cybersecurity",
-      "source": "The Hacker News",
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "hook": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivjmF6SycZfBA1Red5jxgerBNr4pe7i8jIwZyZkF20Kxvw__-2oD3cO1hKSCGGQRqncukvouxIx-6KBQdRf5jz9eXb80yFmNyTo2sOsmW2TEXS4irdH7uPvWfZh66zxIa9h0RixfLZtaKO3rSo_riHT9hfbyBGC1m_Y0_FWRu_M0EADEFFZmXFB_NG72Q/s1600/anecdotes.jpg",
-      "full_article_url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-      "published_at": "2026-11-27T10:32:18Z",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "9b89881540e0cac7df46a086615a24afc0ef35c374ed263904f6a0b5d40d7569",
+      "id": "aaa98123dc1c8a555ea114c4c0485bc29e8aa1b736af4aa1f2dc6fa4833fe0e5",
       "category": "Cybersecurity",
       "source": "SecurityWeek",
-      "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
-      "hook": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
+      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+      "hook": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://www.securityweek.com/wp-content/uploads/2023/10/cybersecurity-news.jpg",
-      "full_article_url": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
-      "published_at": "2026-11-27T11:00:00Z",
+      "image_url": "https://www.securityweek.com/wp-content/uploads/2024/03/Pentagon.jpeg",
+      "full_article_url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+      "published_at": "2026-11-29T08:30:58Z",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "a939823268298b2351a68df64d032318dd57cc22c4427a9b72b9badea2574d8a",
-      "category": "Cybersecurity",
-      "source": "CISA Advisories",
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "hook": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": null,
-      "full_article_url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "published_at": "2026-11-27T12:00:00Z",
-      "cve_ids": [
-        "CVE-2026-120705",
-        "CVE-2026-129243",
-        "CVE-2026-136716"
-      ],
-      "saved": false
-    },
-    {
-      "id": "764e7d5d7a7f3318d2a26f1c7365d9394aed20b18d7da9260adc1e1e219ca7c9",
+      "id": "c19a91f6a743f06a70d5a9243403a417b2be0b3087cce05b02992b910aedeee6",
       "category": "Technology",
       "source": "Currents API",
-      "title": "Quantum: 'Five years, that's all we got…'",
-      "hook": "Quantum: 'Five years, that's all we got…'",
+      "title": "Black Friday deals LIVE: The best discounts on sale today, Sunday 29th",
+      "hook": "Black Friday deals LIVE: The best discounts on sale today, Sunday 29th",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://image.theregister.com/5312040.jpg?imageId=5312040&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-      "full_article_url": "https://www.theregister.com/hpc/2026/11/28/quantum-five-years-thats-all-we-got/5312034",
-      "published_at": "2026-11-28 09:24:00 +0000",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/rWUJw5ehPr2HTbz3ZdiEfX-1920-80.jpg",
+      "full_article_url": "https://www.t3.com/live/news/black-friday-deals-live-best-discounts-today-29-11-26",
+      "published_at": "2026-11-29 09:25:06 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "7e63089e45dd84cf9394e16cf36df820e1cdf7f00509091f8b207c26503a8164",
+      "id": "bdaba2383ab79240175d459e310dffdd3ea52b308a5dd7cd729f5e6f32c189d7",
       "category": "Technology",
       "source": "Currents API",
-      "title": "The Black Friday Bargains Worth Bagging",
-      "hook": "The Black Friday Bargains Worth Bagging",
+      "title": "The £300 Asus Vivobook S 16 laptop has a staggeringly long battery life",
+      "hook": "The £300 Asus Vivobook S 16 laptop has a staggeringly long battery life",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://media.wired.com/photos/6b089bf933af9bd86d9db0c5/191:100/w_1280,c_limit/Black-Friday-Deals.jpg",
-      "full_article_url": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
-      "published_at": "2026-11-28 09:08:13 +0000",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/dLXKis8oHYaeKq5Y5mgv3b-1364-80.jpg",
+      "full_article_url": "https://www.techradar.com/pro/asuss-vivobook-s-16-gives-you-a-snapdragon-x-plus-chip-a-16-10-screen-and-a-battery-rated-for-up-to-27-hours-all-for-gbp299-98-a-gbp100-saving-this-black-friday",
+      "published_at": "2026-11-29 09:15:00 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "078652761fe7db6cd56a6f9f17eae6c966cc4d7f191c8f701e522dae8bb7f4bb",
+      "id": "e53e4ba9992f887dc4fdff363faaa06977cc8b56aedf8aefe5ad6fe368dbb78c",
       "category": "Technology",
       "source": "Currents API",
-      "title": "Deal: the Apple AirPods Pro 3 are 32% off for Amazon Germany's Black Friday week",
-      "hook": "Deal: the Apple AirPods Pro 3 are 32% off for Amazon Germany's Black Friday week",
+      "title": "The UK's best streaming deals of Cyber Monday LIVE: Apple TV, Disney+, HBO Max, Paramount+, NOW and more",
+      "hook": "The UK's best streaming deals of Cyber Monday LIVE: Apple TV, Disney+, HBO Max, Paramount+, NOW and more",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://fdn.gsmarena.com/imgroot/news/26/11/deals-de-airpods-pro-3/-952x498w6/gsmarena_000.jpg",
-      "full_article_url": "https://www.gsmarena.com/deal_the_apple_airpods_pro_3_are_32_off_for_amazon_germanys_black_friday_week-news-75668.php",
-      "published_at": "2026-11-28 09:06:03 +0000",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/sjTFaQq4rZdPvqPt7f3YxV-2165-80.jpg",
+      "full_article_url": "https://www.t3.com/live/news/best-cyber-monday-streaming-deals-uk-29-11-2026",
+      "published_at": "2026-11-29 09:08:54 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "0163ca432e97b901a73e884b7f3fd51ef65b37010a360d96857237610cbc6afb",
+      "id": "e3ee38c0b0a37d3b75e5cd9d5dad8157e774b08016243b6f7bb561cfe753833d",
       "category": "Technology",
       "source": "Currents API",
-      "title": "Amazon kicks off Cyber Monday early with these Apple deals",
-      "hook": "Amazon kicks off Cyber Monday early with these Apple deals",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://media.appleinsider.com/gallery/70046-147639-apple-cyber-monday-deals-2026-xl.jpg",
-      "full_article_url": "https://appleinsider.com/articles/26/11/28/amazon-extends-its-best-black-friday-apple-deals-into-cyber-monday",
-      "published_at": "2026-11-28 09:04:51 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "a384712c787d9120a117d6a8cbe471d4775c673874997b43c7ab6cde907cfed0",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "DJI's successor to one of its most popular affordable 4K camera drones is already £100 cheaper this Black Friday, and that includes two extra batteries",
-      "hook": "DJI's successor to one of its most popular affordable 4K camera drones is already £100 cheaper this Black Friday, and that includes two extra batteries",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://cdn.mos.cms.futurecdn.net/wHAyvCMxA2Fztwb4AArEfm-1920-80.jpg",
-      "full_article_url": "https://www.t3.com/tech/drones/dji-lito-1-black-friday-deal-1126",
-      "published_at": "2026-11-28 09:00:00 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "6145ec683aabd71110f2072d2984093741bc4e4835a57cf03b0a40c54ba93568",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "The Mercedes-Benz CLA Shooting Brake could be the best all-round EV for me, and here’s why",
-      "hook": "The Mercedes-Benz CLA Shooting Brake could be the best all-round EV for me, and here’s why",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://cdn.mos.cms.futurecdn.net/mWvpLjRnRXJ3bzZT34PxFT-1920-80.jpg",
-      "full_article_url": "https://www.t3.com/auto/electric-vehicles/mercedes-benz-cla-shooting-brake-long-term-review",
-      "published_at": "2026-11-28 09:00:00 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "3f5fd007eccd63864b15dca7b07fadc16eda62bbcbb2480634e89e1bae59d3e9",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "At 100, Dick Van Dyke Credits His Longevity to One Habit, And Science Supports It",
-      "hook": "At 100, Dick Van Dyke Credits His Longevity to One Habit, And Science Supports It",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://www.sciencealert.com/images/2026/11/DickVanDykeIn2024LookingSuperPositive-1200x675.png",
-      "full_article_url": "https://www.sciencealert.com/?p=230335",
-      "published_at": "2026-11-28 09:00:00 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "92226d11fe53c719fa580f1495fb4cc3cf66505d363077c49f8a4ffdfc5ba4bf",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "Our Favorite Espresso Machines Are on Sale for Black Friday",
-      "hook": "Our Favorite Espresso Machines Are on Sale for Black Friday",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://media.wired.com/photos/6b013ceaf081739979ed6edd/191:100/w_1280,c_limit/The-Best-Early-Black-Friday-Espresso-Machine-Deals-for-National-Espresso-Day.jpg",
-      "full_article_url": "https://www.wired.com/story/black-friday-coffee-espresso-deals-11-28-2026/",
-      "published_at": "2026-11-28 08:58:38 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "ca846f7644f8f8ab05c772ccd609cefff7932ba07fdb87db997c0a6293ddcd9b",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "Best Cyber Monday UK streaming deals LIVE: Apple TV, Disney+, HBO Max, Paramount+, NOW and more",
-      "hook": "Best Cyber Monday UK streaming deals LIVE: Apple TV, Disney+, HBO Max, Paramount+, NOW and more",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://cdn.mos.cms.futurecdn.net/XJkHqXa5VGRExQNotttQFF-1000-80.jpg",
-      "full_article_url": "https://www.t3.com/live/news/best-cyber-monday-uk-streaming-deals-28-11-2026",
-      "published_at": "2026-11-28 08:54:58 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "712880ce6896b52bd93c8ec5d04ecccd01ec9f76b6fb275f1fa7ef7a51d8c888",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "House passes stronger anti-piracy bill, raising fines to P1 million » YugaTech | Philippines Tech News & Reviews",
-      "hook": "House passes stronger anti-piracy bill, raising fines to P1 million » YugaTech | Philippines Tech News & Reviews",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://www.yugatech.com/wp-content/uploads/2026/11/amazon-prime-home-screen-tablet-fi.webp",
-      "full_article_url": "https://www.yugatech.com/?p=457989",
-      "published_at": "2026-11-28 08:49:37 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "3b2827f86e7ac6cf78f771634b76418c1ce86887d84e1ea020e2ca1b316acb63",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "The Best Black Friday Streaming Deals on Apple TV, Disney Plus, and More",
-      "hook": "The Best Black Friday Streaming Deals on Apple TV, Disney Plus, and More",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://media.wired.com/photos/6b078f7e4def77197aa9f485/191:100/w_1280,c_limit/The-Best-Black-Friday-Streaming-Deals.jpg",
-      "full_article_url": "https://www.wired.com/story/black-friday-streaming-deals-11-28-2026/",
-      "published_at": "2026-11-28 08:49:12 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "9d53ededafd82f47759b133ea11a5013b11f3247b29a67ed16d4e30858e74bcb",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "I can't believe you can get Nike's top-tier Vaporfly 4 running shoes for less than £90 with this Black Friday discount code",
-      "hook": "I can't believe you can get Nike's top-tier Vaporfly 4 running shoes for less than £90 with this Black Friday discount code",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://cdn.mos.cms.futurecdn.net/TVTuwgNRbT8SVkEagFVQGX-1600-80.jpg",
-      "full_article_url": "https://www.t3.com/active/running/nike-vaporfly-4-black-friday-deal-1126",
-      "published_at": "2026-11-28 08:45:00 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "772a2b50562efd3dcd97d166f5fe6b49fc66505b415e56e9827ff8360869749d",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "Best Apple Cyber Monday UK deals LIVE: iPads, AirPods, MacBooks and more",
-      "hook": "Best Apple Cyber Monday UK deals LIVE: iPads, AirPods, MacBooks and more",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://cdn.mos.cms.futurecdn.net/hxvXY2faB3QmSs9UTy2QAS-1920-80.jpg",
-      "full_article_url": "https://www.t3.com/live/news/best-apple-cyber-deals-uk-28-11-2026",
-      "published_at": "2026-11-28 08:43:57 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "067e05663f0ac003f1a657c34a1e9ad66ac421d19b4219d78ea38c7971e42982",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "Save Up to 57% on the Best Black Friday Headphone Deals",
-      "hook": "Save Up to 57% on the Best Black Friday Headphone Deals",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://media.wired.com/photos/6af7d0c3d135dcb52741f5c1/191:100/w_1280,c_limit/The-Best-Early-Black-Friday-Headphone-Deals.jpg",
-      "full_article_url": "https://www.wired.com/story/black-friday-headphone-deals-11-28-26/",
-      "published_at": "2026-11-28 08:43:46 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "0728e228be78d291579e1ff7c3568435e6a4de7eb2c0e503abf64d2ea3ac0c85",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "Telesin kit for lensmaxxing iPhone 18 Pro and Pro Max on sale",
-      "hook": "Telesin kit for lensmaxxing iPhone 18 Pro and Pro Max on sale",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Telesin-kit-for-lensmaxxing-iPhone-18-Pro-and-Pro-Max-phones-on-sale.jpg",
-      "full_article_url": "https://www.notebookcheck.net/Telesin-kit-for-lensmaxxing-iPhone-18-Pro-and-Pro-Max-on-sale.1462161.0.html",
-      "published_at": "2026-11-28 08:39:00 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "9c19f143a0e7485787b9d0023bf2c31cd04cbc065dd5a31d17176872383595b2",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "Gemini 'Threatens' User Over KFC Question: 'I'm Going To Find You, Lock You In A Room'",
-      "hook": "Gemini 'Threatens' User Over KFC Question: 'I'm Going To Find You, Lock You In A Room'",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://sm.mashable.com/mashable_in/seo/default/00-aa-banner-1200-x-675-2026-11-27t193707511-1-1-1_d39m.jpg",
-      "full_article_url": "https://in.mashable.com/tech/116692/gemini-threatens-user-over-kfc-question-im-going-to-find-you-lock-you-in-a-room",
-      "published_at": "2026-11-28 08:32:01 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "ad360423f60f7a05c2207c3e5ed749a6e88042c20ac957713192e7c809d1c6f0",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "Best Cyber Monday deals on CD players, 4K Blu-ray players and turntables",
-      "hook": "Best Cyber Monday deals on CD players, 4K Blu-ray players and turntables",
+      "title": "The UK's best Cyber Monday deals on CD players, 4K Blu-ray players, turntables and all things physical media",
+      "hook": "The UK's best Cyber Monday deals on CD players, 4K Blu-ray players, turntables and all things physical media",
       "bullets": [
         "See full article for details",
         "Link below"
@@ -417,287 +86,17 @@
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
       "image_url": "https://cdn.mos.cms.futurecdn.net/LiioxwBtTL9H5wjMcGujE5-2560-80.jpg",
-      "full_article_url": "https://www.t3.com/live/news/best-cyber-monday-deals-cd-and-4k-blu-ray-players-28-november-2026",
-      "published_at": "2026-11-28 08:30:22 +0000",
+      "full_article_url": "https://www.t3.com/live/news/best-uk-cyber-monday-deals-cds-4k-blu-ray-players-29-11-2026",
+      "published_at": "2026-11-29 09:06:58 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "43ee81c065a8fb585c70187e3cfdba58fc5b53f5ba2e8c8b9052ea5fe4f7b7f0",
+      "id": "7288fef1b774e40c72db80e27dc423df7d5cc5da099d2d66dd152e10a6a1f426",
       "category": "Technology",
       "source": "Currents API",
-      "title": "Our reviewers pick UK Black Friday deals still available this weekend and actually worth buying — Amazon, Apple, Lego, Argos, Currys and more",
-      "hook": "Our reviewers pick UK Black Friday deals still available this weekend and actually worth buying — Amazon, Apple, Lego, Argos, Currys and more",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://cdn.mos.cms.futurecdn.net/HFmvqk7CrZibLihj2giTGK-1920-80.jpg",
-      "full_article_url": "https://www.techradar.com/live/news/black-friday-deals-uk-2026-november-28",
-      "published_at": "2026-11-28 08:30:05 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "b8afe09faa7c92db41c0a5515cd69ca6dc5eabc329a9c955169bf1d6310f8001",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "The Best Black Friday TV Deals: Up to 60% Off",
-      "hook": "The Best Black Friday TV Deals: Up to 60% Off",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://media.wired.com/photos/6af63561cf6e4fa5fe151274/191:100/w_1280,c_limit/The-Best-Early-Black-Friday-TV-Deals.jpg",
-      "full_article_url": "https://www.wired.com/story/best-black-friday-tv-deals-11-28-2026/",
-      "published_at": "2026-11-28 08:29:25 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "e47b0f5f456ac66aef24611b9454913cb45ffc4bedfdeb191adb077d6e29fd44",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "Reading brain signals requires bulky gear. This dye turns your hair into electrodes and gets the job done.",
-      "hook": "Reading brain signals requires bulky gear. This dye turns your hair into electrodes and gets the job done.",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/ehair.jpg?resize=1200%2C630&ssl=1",
-      "full_article_url": "https://www.digitaltrends.com/cool-tech/reading-brain-signals-requires-bulky-gear-this-dye-turns-your-hair-into-electrodes-and-gets-the-job-done/",
-      "published_at": "2026-11-28 08:26:33 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "1a3dbc8f8da9deaf0843b025752d1c0a3306d627e17b5762373785bb5c1ebdd5",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Superior Group of Companies Is Still A Good Fit After Its Run Higher",
-      "hook": "Superior Group of Companies Is Still A Good Fit After Its Run Higher",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2303109521/image_2303109521.jpg?io=getty-c-og",
-      "full_article_url": "https://seekingalpha.com/article/4972732-superior-group-of-companies-is-still-a-good-fit-after-its-run-higher",
-      "published_at": "2026-11-28 09:31:28 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "99845c19519e93158c6613d4718407f0f30f5441c82d77c71631718c6a7a6c54",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Julius Baer: Recovering From Credit Setbacks, Yet Still Tied To Market Direction",
-      "hook": "Julius Baer: Recovering From Credit Setbacks, Yet Still Tied To Market Direction",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1088663312/image_1088663312.jpg?io=getty-c-og",
-      "full_article_url": "https://seekingalpha.com/article/4972730-julius-baer-recovering-from-credit-setbacks-yet-still-tied-to-market-direction",
-      "published_at": "2026-11-28 09:23:53 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "d40a1dd63e783f00fb6d6a9a94e2378daff7ec365bc4c2fba39619abd94bb62d",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Women's reservation bills to be passed by two-thirds majority in Parliament: Suvendu Adhikari",
-      "hook": "Women's reservation bills to be passed by two-thirds majority in Parliament: Suvendu Adhikari",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://img.etimg.com/thumb/msid-136243140,width-1200,height-900,imgsize-70698,overlay-economictimes/articleshow.jpg",
-      "full_article_url": "https://economictimes.indiatimes.com/news/politics-and-nation/womens-reservation-bills-to-be-passed-by-two-thirds-majority-in-parliament-suvendu-adhikari/articleshow/136243099.cms",
-      "published_at": "2026-11-28 09:20:56 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "9de65edc7fd393fe5da958464d09b5cf427a343bccca527af748b5b6cc5c2c59",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Four killed, 10 injured as UP Roadways bus collides with trolley amid dense fog in Moradabad",
-      "hook": "Four killed, 10 injured as UP Roadways bus collides with trolley amid dense fog in Moradabad",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://img.etimg.com/thumb/msid-136243125,width-1200,height-900,imgsize-105602,overlay-economictimes/articleshow.jpg",
-      "full_article_url": "https://economictimes.indiatimes.com/news/india/four-killed-10-injured-as-up-roadways-bus-collides-with-trolley-amid-dense-fog-in-moradabad/articleshow/136243103.cms",
-      "published_at": "2026-11-28 09:19:30 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "801b60560150dfc574d0ea527ffbc04bb409d3ef0539e6cc8cc1a588dcf90f23",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Liftoff Mobile: Exceptional Growth At A Reasonable Price",
-      "hook": "Liftoff Mobile: Exceptional Growth At A Reasonable Price",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2221348702/image_2221348702.jpg?io=getty-c-og",
-      "full_article_url": "https://seekingalpha.com/article/4972729-liftoff-mobile-exceptional-growth-at-a-reasonable-price",
-      "published_at": "2026-11-28 09:18:47 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "7deb8999cd79e1161635e59ae52bc5ec8e58906ab40eeda229708ff9d6be14e4",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "D K Shivakumar threatens 'Delhi Chalo' protest over delay in Karnataka drought relief",
-      "hook": "D K Shivakumar threatens 'Delhi Chalo' protest over delay in Karnataka drought relief",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://img.etimg.com/thumb/msid-136243072,width-1200,height-900,imgsize-167714,overlay-economictimes/articleshow.jpg",
-      "full_article_url": "https://economictimes.indiatimes.com/news/politics-and-nation/d-k-shivakumar-threatens-delhi-chalo-protest-over-delay-in-karnataka-drought-relief/articleshow/136243031.cms",
-      "published_at": "2026-11-28 09:15:41 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "103eef9591af0cc4c74ab66b070f0f1725c1c0657c51801ef539ef5e194b9fc7",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Arundhati Roy, Ashok Vajpeyi among others flag 'growing assault on constitutional values'",
-      "hook": "Arundhati Roy, Ashok Vajpeyi among others flag 'growing assault on constitutional values'",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://img.etimg.com/thumb/msid-136243041,width-1200,height-900,imgsize-133044,overlay-economictimes/articleshow.jpg",
-      "full_article_url": "https://economictimes.indiatimes.com/news/politics-and-nation/arundhati-roy-ashok-vajpeyi-among-others-flag-growing-assault-on-constitutional-values/articleshow/136243001.cms",
-      "published_at": "2026-11-28 09:14:01 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "bb8988b488468ba93345e4d4e8657ab38c2a0a3723a48265df80491af5f64a94",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Bond market to stay cautious ahead of RBI policy: Equirus",
-      "hook": "Bond market to stay cautious ahead of RBI policy: Equirus",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://bl-i.thgim.com/public/incoming/vvja7g/article71754033.ece/alternates/LANDSCAPE_1200/iStock-1332829323.jpg",
-      "full_article_url": "https://www.thehindubusinessline.com/markets/bond-market-to-stay-cautious-ahead-of-rbi-policy-equirus/article71753946.ece",
-      "published_at": "2026-11-28 09:12:33 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "58171061cfc08aff9c815cfda45a328f03710196cc42eaaec5bb7c1ae495c786",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "All parties should support this historic initiative: Amit Shah on delimitation bill",
-      "hook": "All parties should support this historic initiative: Amit Shah on delimitation bill",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://img.etimg.com/thumb/msid-136242969,width-1200,height-900,imgsize-50106,overlay-economictimes/articleshow.jpg",
-      "full_article_url": "https://economictimes.indiatimes.com/news/politics-and-nation/all-parties-should-support-this-historic-initiative-amit-shah-on-delimitation-bill/articleshow/136242941.cms",
-      "published_at": "2026-11-28 09:09:47 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "0a2956967329341b85687c61628c71f802a3f333d36deb8ef803b0a40fdccb94",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "KT Rama Rao backs delimitation proposal, says Telangana's interests paramount; BRS MPs to support move",
-      "hook": "KT Rama Rao backs delimitation proposal, says Telangana's interests paramount; BRS MPs to support move",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://img.etimg.com/thumb/msid-136242897,width-1200,height-900,imgsize-60064,overlay-economictimes/articleshow.jpg",
-      "full_article_url": "https://economictimes.indiatimes.com/news/politics-and-nation/kt-rama-rao-backs-delimitation-proposal-says-telanganas-interests-paramount-brs-mps-to-support-move/articleshow/136242898.cms",
-      "published_at": "2026-11-28 09:07:46 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "d2807e96bd58a42ac9c172bc5cc5e5fee3a2fc83fcf68fbeb514f968d097dfb0",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Vestas: The Winds Of Change Aren't Blowing Strong Enough",
-      "hook": "Vestas: The Winds Of Change Aren't Blowing Strong Enough",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2299662592/image_2299662592.jpg?io=getty-c-og",
-      "full_article_url": "https://seekingalpha.com/article/4972728-vestas-winds-of-change-not-blowing-strong-enough",
-      "published_at": "2026-11-28 09:07:35 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "54d7c810d6c28afa76bd9b2536b73bd7bddc06db3ccf0678c464160b4a990e8b",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Compass Pathways: World-Class Psilocybin Pure Play, Dirt-Cheap Stock",
-      "hook": "Compass Pathways: World-Class Psilocybin Pure Play, Dirt-Cheap Stock",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1207285277/image_1207285277.jpg?io=getty-c-og",
-      "full_article_url": "https://seekingalpha.com/article/4972727-compass-pathways-world-class-psilocybin-pure-play-dirt-cheap-stock",
-      "published_at": "2026-11-28 09:01:07 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "523fc5b2141babf629c5c97aafc6a5281a719ee1b871958539c00b022e7681ec",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "John Hancock Disciplined Value Fund Q3 2026 Commentary",
-      "hook": "John Hancock Disciplined Value Fund Q3 2026 Commentary",
+      "title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones again",
+      "hook": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones again",
       "bullets": [
         "See full article for details",
         "Link below"
@@ -705,591 +104,1028 @@
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
       "image_url": null,
-      "full_article_url": "https://seekingalpha.com/article/4972738-john-hancock-disciplined-value-fund-q3-2026-commentary",
-      "published_at": "2026-11-28 09:00:00 +0000",
+      "full_article_url": "https://www.keloland.com/news/national-world-news/ap-russian-attacks-kill-at-least-3-in-ukraine-as-moscow-says-it-downed-over-1000-drones-again/",
+      "published_at": "2026-11-29 09:05:57 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "a33ed378bc3c0b789f142a6a980fd3148b4fa75a6688608ebc04673705b05e72",
+      "id": "05cecaf011185fdaa2aa4144d42858d3b31ebc80308b548c26ff2dce3c24cef3",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "Best Apple deals Cyber Monday LIVE: iPads, AirPods, MacBooks and more",
+      "hook": "Best Apple deals Cyber Monday LIVE: iPads, AirPods, MacBooks and more",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://cdn.mos.cms.futurecdn.net/hxvXY2faB3QmSs9UTy2QAS-1920-80.jpg",
+      "full_article_url": "https://www.t3.com/live/news/best-apple-cyber-monday-deals-uk-29-11-2026",
+      "published_at": "2026-11-29 09:05:06 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "b6cd1b12246702007a45ff819c3c495196d8e5f6fc79801e4742c2c60d4cfd63",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "Speeddrive: Fully equipped e-bike with Bosch Performance Line SX weighs under 18 kg",
+      "hook": "Speeddrive: Fully equipped e-bike with Bosch Performance Line SX weighs under 18 kg",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Speeddrive-R1000-D-EQ.jpg",
+      "full_article_url": "https://www.notebookcheck.net/Speeddrive-Fully-equipped-e-bike-with-Bosch-Performance-Line-SX-weighs-under-18-kg.1462785.0.html",
+      "published_at": "2026-11-29 09:05:00 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "abe269a112c5533e81e308df89e35e6de6cd2a89354269f196e1ce13881c6acf",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "How to watch Everton vs Liverpool: Live streams, TV channels & kick-off time for Premier League 2026/27 fixture",
+      "hook": "How to watch Everton vs Liverpool: Live streams, TV channels & kick-off time for Premier League 2026/27 fixture",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://cdn.mos.cms.futurecdn.net/euVicSFRhii9sPUzXH8Nda-819-80.jpg",
+      "full_article_url": "https://www.techradar.com/entertainment/football/everton-vs-liverpool-premier-league-2026-27",
+      "published_at": "2026-11-29 09:00:00 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "ebaaa6641c8c1724bec7ae32e00a58a315285a05aa5aeb13914a25948c14c090",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "Israel shoots and kills Palestinian man in the occupied West Bank, and other Mideast news",
+      "hook": "Israel shoots and kills Palestinian man in the occupied West Bank, and other Mideast news",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": null,
+      "full_article_url": "https://www.keloland.com/news/national-world-news/ap-israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
+      "published_at": "2026-11-29 08:52:19 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "fe606b1e2f16755f7e7395713b0c5eaba75794990cb97fe5a776c46e81f742b3",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "Pakistan will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "hook": "Pakistan will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": null,
+      "full_article_url": "https://www.keloland.com/news/national-world-news/ap-pakistan-will-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks/",
+      "published_at": "2026-11-29 08:51:22 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "cdc3da609a9bffd43658c653f6dcc109367f9dc92e2c74acd58fb5c5a859dfd0",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "Xiaomi reportedly working on a compact OLED tablet to rival the new Apple iPad Mini (2026)",
+      "hook": "Xiaomi reportedly working on a compact OLED tablet to rival the new Apple iPad Mini (2026)",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/xiaomi-pad-mini-1.jpg",
+      "full_article_url": "https://www.notebookcheck.net/Xiaomi-reportedly-working-on-a-compact-OLED-tablet-to-rival-the-new-Apple-iPad-Mini-2026.1462652.0.html",
+      "published_at": "2026-11-29 08:36:00 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "78f56395b5659524c23ab2a6268e767bb7e0057085bf254741c1af44dd5afdc3",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "Exploit for quarry",
+      "hook": "Exploit for quarry",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://sploitus.com/static/images/ui/logo.png",
+      "full_article_url": "https://sploitus.com/exploit?id=DBDED9E3-AADA-5085-B8B6-E97A582201E4",
+      "published_at": "2026-11-29 08:30:07 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "fc136d65af273b4743ddd4e8b7f0b7d3a1fc414dab2454e10e3c613a55c54838",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "Fake Claude Code skills install a Windows password stealer",
+      "hook": "Fake Claude Code skills install a Windows password stealer",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/claude-code-skills-trojaner-pexels-574069.jpg",
+      "full_article_url": "https://www.notebookcheck.net/Fake-Claude-Code-skills-install-a-Windows-password-stealer.1462721.0.html",
+      "published_at": "2026-11-29 08:25:00 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "f50a6c6c9f24d1f0e34c71ae261176fc41ed6a6c36608933807c0be9234215f9",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "This iPhone Duo rival will give the Samsung Galaxy Z Fold 9 a run for its money",
+      "hook": "This iPhone Duo rival will give the Samsung Galaxy Z Fold 9 a run for its money",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Honor-Magic-V7-Launchtermin-Specs-und-Faltenfrei.jpg",
+      "full_article_url": "https://www.notebookcheck.net/This-iPhone-Duo-rival-will-give-the-Samsung-Galaxy-Z-Fold-9-a-run-for-its-money.1462709.0.html",
+      "published_at": "2026-11-29 08:25:00 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "8a4810a4724d9c9d02da6715a1f177cde53f68aeab9e5bb0cce06715d72aa4b4",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "The Reatan A8 is the cheapest gaming mini PC you can buy for Black Friday",
+      "hook": "The Reatan A8 is the cheapest gaming mini PC you can buy for Black Friday",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://cdn.mos.cms.futurecdn.net/yy8U3WHfq3eioicB5G67xV-1364-80.jpg",
+      "full_article_url": "https://www.techradar.com/pro/reatans-a8-mini-pc-packs-a-ryzen-7-8745hs-1tb-of-storage-and-an-oculink-port-for-external-graphics-all-for-gbp499-99-a-gbp100-saving-this-black-friday",
+      "published_at": "2026-11-29 08:20:00 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "cdea294f422d05e67b900b10e535141e2efa7831b94e9bbb8c6a7c5524cabe18",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "IMG Free Toolkit – Free Online Image Tools",
+      "hook": "IMG Free Toolkit – Free Online Image Tools",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://www.imgfreetoolkit.com/og-image.png",
+      "full_article_url": "https://www.imgfreetoolkit.com",
+      "published_at": "2026-11-29 08:17:29 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "aaf970a974179df853c55bfac6193325424fc276a3e4f4267d2eb149d895c610",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "Beach Boys co-founder Mike Love dies at 85",
+      "hook": "Beach Boys co-founder Mike Love dies at 85",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://images.euronews.com/articles/stories/10/01/28/37/1200x675_cmsv2_92f926f0-7799-5041-b5d8-aeb8d03ee7a1-10012837.jpg",
+      "full_article_url": "https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85",
+      "published_at": "2026-11-29 08:10:55 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "9165331790fef7997dd8d866b02bbba8e64d71696cb9fbd51f0e19dc0d9d8e08",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "Spaniards vote in an election dominated by housing issues and potential far-right gains",
+      "hook": "Spaniards vote in an election dominated by housing issues and potential far-right gains",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": null,
+      "full_article_url": "https://www.keloland.com/news/national-world-news/ap-spaniards-vote-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains/",
+      "published_at": "2026-11-29 08:10:49 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "e3d811c50a809a6ec11b653ab6f7bf18a5ae4668d9a364579d838b168e7095a6",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "Japanese brand releases sub-1 kg laptops with up to 32 GB RAM, 1 TB SSD and Intel Wildcat Lake processors",
+      "hook": "Japanese brand releases sub-1 kg laptops with up to 32 GB RAM, 1 TB SSD and Intel Wildcat Lake processors",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/new-vaio-s13-pro-pg-laptops.png",
+      "full_article_url": "https://www.notebookcheck.net/Japanese-brand-releases-sub-1-kg-laptops-with-up-to-32-GB-RAM-1-TB-SSD-and-Intel-Wildcat-Lake-processors.1462651.0.html",
+      "published_at": "2026-11-29 08:08:00 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "94e96979e15b168e7e2e23c76c148b37eed54794a4da06c2549cca9672e40822",
       "category": "Business",
       "source": "Currents API",
-      "title": "Mutual Funds Sold Rs 32,740 Cr. Worth Of Equities So Far In November",
-      "hook": "Mutual Funds Sold Rs 32,740 Cr. Worth Of Equities So Far In November",
+      "title": "After an 81.6% crash, brokers forecast a spectacular recovery! So could this be one of the best FTSE 250 shares to buy now?",
+      "hook": "After an 81.6% crash, brokers forecast a spectacular recovery! So could this be one of the best FTSE 250 shares to buy now?",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://i.ndtvimg.com/i/2016-06/mutual-funds_650x400_71465817108.jpg?im=FitAndFill,algorithm=dnn,width=1600,height=900",
-      "full_article_url": "https://www.ndtvprofit.com/markets/mutual-funds-sold-rs-32-740-cr-worth-of-equities-so-far-in-november-12388475",
-      "published_at": "2026-11-28 08:50:08 +0000",
+      "image_url": "https://www.twelfthmagpie.com/wp-content/uploads/2025/01/Growth-And-Income-1200x675.jpg",
+      "full_article_url": "https://www.twelfthmagpie.com/2026/11/29/after-an-81-6-crash-brokers-forecast-a-spectacular-recovery-so-could-this-be-one-of-the-best-ftse-250-shares-to-buy-now/",
+      "published_at": "2026-11-29 09:38:00 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "6d478bad5de02941b8366088293de3faa297af2ae9687c709ebefe4e0518ed87",
+      "id": "b2ac51d1df9ee57f9022931a1a9ac7de3f3dd189d2604a09ba88a1c13c1d2844",
       "category": "Business",
       "source": "Currents API",
-      "title": "‘Modi govt aiming for 800 paar’: Kharge opposes Delimitation Bill, alleges bid to retain power",
-      "hook": "‘Modi govt aiming for 800 paar’: Kharge opposes Delimitation Bill, alleges bid to retain power",
+      "title": "EXCLUSIVE: MA’AM Energy, FCCPC ‘clash in court’ over Geregu ‘transaction’ probe",
+      "hook": "EXCLUSIVE: MA’AM Energy, FCCPC ‘clash in court’ over Geregu ‘transaction’ probe",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://img.etimg.com/thumb/msid-136242717,width-1200,height-900,overlay-economictimes/news/india/modi-govt-aiming-for-800-paar-kharge-opposes-delimitation-bill-alleges-bid-to-retain-power.jpg",
-      "full_article_url": "https://economictimes.indiatimes.com/news/india/modi-govt-aiming-for-800-paar-kharge-opposes-delimitation-bill-alleges-bid-to-retain-power/videoshow/136242717.cms",
-      "published_at": "2026-11-28 08:47:45 +0000",
+      "image_url": null,
+      "full_article_url": "https://nairametrics.com/?p=557673",
+      "published_at": "2026-11-29 09:37:44 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "8f322a96ef9cf00f4cc068d33961c940638da9c18a9cb5fc6a533fdd26d33a04",
+      "id": "d5edd636a6d3040811809028f91f347f32dedde202e6dea525bb2c759393d287",
       "category": "Business",
       "source": "Currents API",
-      "title": "Russian military flotilla bound for Libya turns around after warship sunk on November 22, sources say",
-      "hook": "Russian military flotilla bound for Libya turns around after warship sunk on November 22, sources say",
+      "title": "India to weigh political costs before taking call on US trade deal",
+      "hook": "India to weigh political costs before taking call on US trade deal",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://www.businessday.co.za/resizer/v2/6UBBU7Y2YJFCHDULPPESD3OFJI.JPG?smart=true&auth=5324febeb4ccafd1c3dab9fe174baa05cde0d60590796a585325d0991011f0b4&width=1200&height=630",
-      "full_article_url": "https://www.businessday.co.za/world/2026-11-28-russian-military-flotilla-bound-for-libya-turns-around-after-warship-sunk-on-november-22-sources-say/",
-      "published_at": "2026-11-28 08:46:54 +0000",
+      "image_url": "https://bl-i.thgim.com/public/incoming/3h2p41/article71751911.ece/alternates/LANDSCAPE_1200/Trade-pact_-US-GBJGPV91N.4.jpg.jpg",
+      "full_article_url": "https://www.thehindubusinessline.com/economy/india-to-weigh-political-costs-before-taking-call-on-us-trade-deal/article71757297.ece",
+      "published_at": "2026-11-29 09:20:54 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "dfaa30503d1414288bd8847942721550859f1edf657b1de9ae6d1dfa1bb6c0bb",
+      "id": "36a909d7bcd0263d49debdce27d1735f5faeaae7eb6b5fbbf7007c0fe82ce7e2",
       "category": "Business",
       "source": "Currents API",
-      "title": "India inflation may rise in coming months on weather, supply risks: Govt report",
-      "hook": "India inflation may rise in coming months on weather, supply risks: Govt report",
+      "title": "BSE, NSE fine JSW Dulux ₹5.8 lakh over alleged non-compliance with board composition rules",
+      "hook": "BSE, NSE fine JSW Dulux ₹5.8 lakh over alleged non-compliance with board composition rules",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://img.etimg.com/thumb/msid-136242659,width-1200,height-900,imgsize-200332,overlay-economictimes/articleshow.jpg",
-      "full_article_url": "https://economictimes.indiatimes.com/news/economy/indicators/india-inflation-may-rise-in-coming-months-on-weather-supply-risks-govt-report/articleshow/136242640.cms",
-      "published_at": "2026-11-28 08:45:20 +0000",
+      "image_url": "https://bl-i.thgim.com/public/incoming/ygx3fb/article71757304.ece/alternates/LANDSCAPE_1200/2025-07-22T101436Z_767059676_RC20B8AU5V8K_RTRMADP_3_AKZO-NOBEL-DIVESTITURE-ASIA.JPG",
+      "full_article_url": "https://www.thehindubusinessline.com/markets/bse-nse-fine-jsw-dulux-58-lakh-over-alleged-non-compliance-with-board-composition-rules/article71757296.ece",
+      "published_at": "2026-11-29 09:18:28 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "37df98f2f2bdee1aaef71d027ae345d73ecf2cc6acfebadbd75fa1f45387e2fc",
+      "id": "344f64e425b0061b2686a93a746f7350af4834b821da262440e8fcc4daeb4c81",
       "category": "Business",
       "source": "Currents API",
-      "title": "'Just Want To Return Home': 23-year-old Indian Student In US Gives Up PhD Dream; Find Out Why",
-      "hook": "'Just Want To Return Home': 23-year-old Indian Student In US Gives Up PhD Dream; Find Out Why",
+      "title": "Down 69%, is this growth stock a screaming buy?",
+      "hook": "Down 69%, is this growth stock a screaming buy?",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://c.ndtvimg.com/2026-10/1vldbe1_reditt-it-job-loss_625x300_21_October_26.jpg?im=FitAndFill,algorithm=dnn,width=1600,height=900",
-      "full_article_url": "https://www.ndtvprofit.com/education/just-want-to-return-home-23-year-old-indian-student-in-us-gives-up-phd-dream-find-out-why-12388437",
-      "published_at": "2026-11-28 08:40:39 +0000",
+      "image_url": "https://www.twelfthmagpie.com/wp-content/uploads/2024/03/Buy-button-1200x675.jpg",
+      "full_article_url": "https://www.twelfthmagpie.com/2026/11/29/down-69-is-this-growth-stock-a-screaming-buy/",
+      "published_at": "2026-11-29 09:07:38 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "056aa3986fab6c56045a38bcc9f5b82036d6ec8da37b1712936a3d9439835749",
+      "id": "576d5c55d971e1c088c504a696768359c7fc3a09ad465f5826d5c7a91eeab5a2",
       "category": "Business",
       "source": "Currents API",
-      "title": "SC refuses to entertain plea to reduce minimum age for contesting elections",
-      "hook": "SC refuses to entertain plea to reduce minimum age for contesting elections",
+      "title": "Forget Anthropic! This UK stock from the FTSE 100 is tipped to rise 39% in a year!",
+      "hook": "Forget Anthropic! This UK stock from the FTSE 100 is tipped to rise 39% in a year!",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://bl-i.thgim.com/public/incoming/ytukmq/article71745668.ece/alternates/LANDSCAPE_1200/TH23-KDR-Why-noG0VGRCQSR.4.jpg.jpg",
-      "full_article_url": "https://www.thehindubusinessline.com/news/sc-refuses-to-entertain-plea-to-reduce-minimum-age-for-contesting-elections/article71753947.ece",
-      "published_at": "2026-11-28 08:38:55 +0000",
+      "image_url": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2113442630-1200x675.jpeg",
+      "full_article_url": "https://www.twelfthmagpie.com/2026/11/29/forget-anthropic-this-uk-stock-from-the-ftse-100-is-tipped-to-rise-39-in-a-year/",
+      "published_at": "2026-11-29 09:05:48 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "b935e70cdf8feb27445af008c26c316f1ad4720f580b5003279aa927ccf76640",
+      "id": "e9789f8c2747998cd917c01c9fc6edfaf112a5d39efe8c0beb3d8145fe1dfb67",
       "category": "Business",
       "source": "Currents API",
-      "title": "SpaceX After Its First Profit: 20x Ebitda And A 41% Cost Edge",
-      "hook": "SpaceX After Its First Profit: 20x Ebitda And A 41% Cost Edge",
+      "title": "Are these among the UK stocks to buy in December? These analysts think so!",
+      "hook": "Are these among the UK stocks to buy in December? These analysts think so!",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2280401026/image_2280401026.jpg?io=getty-c-og",
-      "full_article_url": "https://seekingalpha.com/article/4972724-spacex-after-its-first-profit-20x-ebitda-and-a-41-percent-cost-edge",
-      "published_at": "2026-11-28 08:36:11 +0000",
+      "image_url": "https://www.twelfthmagpie.com/wp-content/uploads/2024/03/Buy-button-1200x675.jpg",
+      "full_article_url": "https://www.twelfthmagpie.com/2026/11/29/are-these-among-the-uk-stocks-to-buy-in-december-these-analysts-think-so/",
+      "published_at": "2026-11-29 09:00:00 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "bf4d9005f1f262177d074b3dc0ba195e098c7079c927c5d513eeb02d51961422",
-      "category": "World",
+      "id": "ec6811a09378ee05ecbca6a04df78f929b8e2743de27685693a190bdb360a955",
+      "category": "Business",
       "source": "Currents API",
-      "title": "Gold Coast flooding, man rescued in Scenic Rim as hundreds call for help amid downpours",
-      "hook": "Gold Coast flooding, man rescued in Scenic Rim as hundreds call for help amid downpours",
+      "title": "Vedanta Resources profit jumps nearly fourfold to $2,139 million in Apr-Sep period",
+      "hook": "Vedanta Resources profit jumps nearly fourfold to $2,139 million in Apr-Sep period",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://static.ffx.io/images/$zoom_1.1618%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_64%2C$y_0/t_crop_custom/q_86%2Ce_sharpen:60%2Cf_auto/72000fdab378c9a99621946c4674ad7824966943cef1b09affe68ebd0ea3ff9e",
-      "full_article_url": "https://www.smh.com.au/national/queensland/gold-coast-flooding-man-rescued-in-scenic-rim-as-hundreds-call-for-help-amid-downpours-20261128-p61i4o.html",
-      "published_at": "2026-11-28 09:28:54 +0000",
+      "image_url": "https://bl-i.thgim.com/public/incoming/8qwgdc/article71757278.ece/alternates/LANDSCAPE_1200/2018-07-27T114119Z_1720551104_RC1F9E152B70_RTRMADP_3_ANGLO-VEDANTA.JPG",
+      "full_article_url": "https://www.thehindubusinessline.com/companies/vedanta-resources-profit-jumps-nearly-fourfold-to-2139-million-in-apr-sep-period/article71757263.ece",
+      "published_at": "2026-11-29 08:58:40 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "d5b70d314b0757f9ececeacc35d4348053bfdf37d76333a8dbb28b994ac18648",
-      "category": "World",
+      "id": "bf48fc99c2a12d3a60da86cd4e6b38223a31b4b176f7e9ab4a5307fe1d1fa9a0",
+      "category": "Business",
       "source": "Currents API",
-      "title": "What Jess Wilson’s election victory means for you",
-      "hook": "What Jess Wilson’s election victory means for you",
+      "title": "Is your money in danger? The new threat troubling banks | The Jerusalem Post",
+      "hook": "Is your money in danger? The new threat troubling banks | The Jerusalem Post",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://static.ffx.io/images/$zoom_0.1765%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_27/t_crop_custom/q_86%2Cf_auto/927a347a1b3f1753085cd434b3f143a3660cf99c",
-      "full_article_url": "https://www.smh.com.au/national/victoria/what-jess-wilson-s-election-victory-means-for-you-20261128-p61i0v.html",
-      "published_at": "2026-11-28 09:23:53 +0000",
+      "image_url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/748341",
+      "full_article_url": "https://www.jpost.com/business-and-innovation/banking-and-finance/article-916432",
+      "published_at": "2026-11-29 08:49:40 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "567a3c126c9a0a5d1a8f760672d07fd956dc37ba711d7df401d1886f61f94efe",
-      "category": "World",
+      "id": "0518d4bbc096376d084db61b456c713bdd708f78d0b299ce57fa4e533331de66",
+      "category": "Business",
       "source": "Currents API",
-      "title": "Meloni warns Zelensky aid will be harder to provide after Libya raid",
-      "hook": "Meloni warns Zelensky aid will be harder to provide after Libya raid",
+      "title": "Indian refiners lock in tankers as freight volatility raises crude import costs",
+      "hook": "Indian refiners lock in tankers as freight volatility raises crude import costs",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-      "full_article_url": "https://tass.com/world/2226361",
-      "published_at": "2026-11-28 09:12:35 +0000",
+      "image_url": null,
+      "full_article_url": "https://www.businesstimes.com.sg/international/asean/indian-refiners-lock-tankers-freight-volatility-raises-crude-import-costs",
+      "published_at": "2026-11-29 08:46:22 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "f924969acae0fd1e2913bc4febdd7d9469df7f51f38096fb962ff8401ce878ea",
-      "category": "World",
+      "id": "c52acda9ca2774b4d6b5b3daf7a580a5bacef71e8dcef652ec6aca22a3e73f13",
+      "category": "Business",
       "source": "Currents API",
-      "title": "How conflict and foreign aid has left South Sudan unable to stand on its own",
-      "hook": "How conflict and foreign aid has left South Sudan unable to stand on its own",
+      "title": "Ruto faces double headache as the shilling and forex reserves take dip",
+      "hook": "Ruto faces double headache as the shilling and forex reserves take dip",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://cdn.ex.co/transformations-account/production/99589e92-e6b5-4a6b-8db4-bb0120ace3e1/954507b1-72dd-47c6-b56d-65853a7f3ccd/thumbnail-1080.webp",
-      "full_article_url": "https://www.independent.co.uk/tv/news/south-sudan-conflict-foreign-aid-video-b3092872.html",
-      "published_at": "2026-11-28 09:12:05 +0000",
+      "image_url": null,
+      "full_article_url": "https://www.standardmedia.co.ke/business/article/2001563287/ruto-faces-double-headache-as-the-shilling-and-forex-reserves-take-dip",
+      "published_at": "2026-11-29 08:44:00 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "780895f3585985aae801ea55234755b3a28c5887d2342d4cf0be14af8f0454ec",
-      "category": "World",
+      "id": "e2fac0dab5abd918ea524a092375337b827cfe2fdc1fd5f4bf4bbae6d1af87ba",
+      "category": "Business",
       "source": "Currents API",
-      "title": "South Sudan should be rich. So, why are millions on the brink of starvation?",
-      "hook": "South Sudan should be rich. So, why are millions on the brink of starvation?",
+      "title": "Samsung to Unveil Humanoid Robot at CES as Tesla and Boston Dynamics Face New Rival - SAMSUNG ELECT LTD b",
+      "hook": "Samsung to Unveil Humanoid Robot at CES as Tesla and Boston Dynamics Face New Rival - SAMSUNG ELECT LTD b",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://static.independent.co.uk/2026/09/23/7/04/IMG_5797-e69ee709.jpeg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-      "full_article_url": "https://www.independent.co.uk/news/world/africa/south-sudan-oil-wealth-aid-corruption-war-flooding-b3053646.html",
-      "published_at": "2026-11-28 09:11:29 +0000",
+      "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/11/29/Optimus-Faces-Technical-Hurdles.jpg",
+      "full_article_url": "https://www.benzinga.com/markets/tech/26/11/63689821/samsung-humanoid-robot-ces-debut-robotics-market",
+      "published_at": "2026-11-29 08:43:10 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "972feca3face5eb9bc3fdc491f5e6dbb0e9923f2ad014bbc2153f8f9ffc82bd0",
-      "category": "World",
+      "id": "2dafa04be0a7301c915749d1a391014f9ae8aa6d9f58720686dc0682fd201dfc",
+      "category": "Business",
       "source": "Currents API",
-      "title": "South Sudan: a country of conflict",
-      "hook": "South Sudan: a country of conflict",
+      "title": "Home",
+      "hook": "Home",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://static.independent.co.uk/2026/11/25/16/43/South-Sudan-Addicted-to-aid-d52cfa0a.png?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-      "full_article_url": "https://www.independent.co.uk/news/world/africa/south-sudan-conflict-history-b3069256.html",
-      "published_at": "2026-11-28 09:11:08 +0000",
+      "image_url": "https://www.twelfthmagpie.com/wp-content/uploads/2026/05/Thumbnail-12M-1200x675.png",
+      "full_article_url": "https://www.twelfthmagpie.com/",
+      "published_at": "2026-11-29 08:37:00 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "207a0a70cdd620b75e0a9b07d5c64cbbb84b4a9c1772b5e7bca2be667b71dbe0",
-      "category": "World",
+      "id": "c531710ca5cb413b7f73560940f0a1742f1c481362ade8196e65f1ae0637f011",
+      "category": "Business",
       "source": "Currents API",
-      "title": "Average share of Russian wines in specialty stores rises to 18.7%",
-      "hook": "Average share of Russian wines in specialty stores rises to 18.7%",
+      "title": "Yayasan Peneraju targets over 2,000 Bumiputera talents in chip design",
+      "hook": "Yayasan Peneraju targets over 2,000 Bumiputera talents in chip design",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-      "full_article_url": "https://tass.com/economy/2226359",
-      "published_at": "2026-11-28 09:04:54 +0000",
+      "image_url": "https://apicms.thestar.com.my/uploads/images/2026/11/29/4236659.jpeg",
+      "full_article_url": "https://www.thestar.com.my/business/business-news/2026/11/29/yayasan-peneraju-targets-over-2000-bumiputera-talents-in-chip-design",
+      "published_at": "2026-11-29 08:36:56 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "96645346caf9dd4797df013e1e4a88eb99586366c96af4b8964d86028a181cd7",
-      "category": "World",
+      "id": "afc0499523f6b7a007e684e4eb972de513ab27d9710ccf6d6971b060176c3f7e",
+      "category": "Business",
       "source": "Currents API",
-      "title": "Sly, subversive and surprisingly modern: why Agatha Christie is still making a killing",
-      "hook": "Sly, subversive and surprisingly modern: why Agatha Christie is still making a killing",
+      "title": "Ringgit seen remaining soft against US dollar next week",
+      "hook": "Ringgit seen remaining soft against US dollar next week",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://i.guim.co.uk/img/media/ad5007ee9906a406649c2e1cc26b4b2d2aef75b0/5_0_4670_3736/master/4670.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=46a92f7664fa1094001c59aa7b51229c",
-      "full_article_url": "https://www.theguardian.com/books/2026/nov/28/sly-subversive-and-surprisingly-modern-why-agatha-christie-is-still-making-a-killing",
-      "published_at": "2026-11-28 09:00:35 +0000",
+      "image_url": "https://apicms.thestar.com.my/uploads/images/2026/11/29/4236661.jpeg",
+      "full_article_url": "https://www.thestar.com.my/business/business-news/2026/11/29/ringgit-seen-remaining-soft-against-us-dollar-next-week",
+      "published_at": "2026-11-29 08:36:56 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "449a09830aa9fcc8d56d70d100ce4211c81bf30c6c4cff2a17b8cc55e95e057a",
-      "category": "World",
+      "id": "7fc43c24d9758eccd3195fdc3c5868f0a7a676b44551b3b7d2d882946fdfd942",
+      "category": "Business",
       "source": "Currents API",
-      "title": "From tinned food to paper maps: Survivalism is going mainstream in Europe",
-      "hook": "From tinned food to paper maps: Survivalism is going mainstream in Europe",
+      "title": "Box CEO Aaron Levie Says AI Could Soon Make Researchers 100X More Productive, Accelerating Its Own Evolut",
+      "hook": "Box CEO Aaron Levie Says AI Could Soon Make Researchers 100X More Productive, Accelerating Its Own Evolut",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://www.irishtimes.com/resizer/v2/CF7R5OW7KVBCHOUBHX4OYDRDFE.jpg?smart=true&auth=50542e4ad7870dc3e74f385acab431d30e441ad0d4a8915d1375f85ff0fd1e87&width=1200&height=630",
-      "full_article_url": "https://www.irishtimes.com/world/uk/2026/11/28/from-tinned-food-to-paper-maps-survivalism-is-going-mainstream-in-europe/",
-      "published_at": "2026-11-28 09:00:00 +0000",
+      "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/11/29/Box-Headquarters-In-Redwood-City--Califo.jpg",
+      "full_article_url": "https://www.benzinga.com/markets/tech/26/11/63689809/box-ceo-warns-ai-could-soon-outperform-human-researchers",
+      "published_at": "2026-11-29 08:36:33 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "e711f412375f8538aec5b25d8eabfb15574e14ef3622642caf64b6fe7b22d686",
-      "category": "World",
+      "id": "65bb84c90821b888ade4789e61ac3e32b24bef79001a0a23d10ea065f1b32e2f",
+      "category": "Business",
       "source": "Currents API",
-      "title": "Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns",
-      "hook": "Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns",
+      "title": "AP CM Naidu asks State NDA MPs to reach Delhi ahead of key Bills",
+      "hook": "AP CM Naidu asks State NDA MPs to reach Delhi ahead of key Bills",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://i.abcnewsfe.com/a/9e19b22e-8ca7-42e2-8178-e633a683900e/wirestory_3462aace9e773eca60dcf527afdf4a39_16x9.jpg?w=1600",
-      "full_article_url": "https://abcnews.com/US/wireStory/postponed-macys-100th-thanksgiving-day-parade-gets-100-138494330",
-      "published_at": "2026-11-28 08:55:07 +0000",
+      "image_url": "https://bl-i.thgim.com/public/news/qml09v/article71757221.ece/alternates/LANDSCAPE_1200/APCM-Final.jpeg",
+      "full_article_url": "https://www.thehindubusinessline.com/news/national/ap-cm-naidu-asks-state-nda-mps-to-reach-delhi-ahead-of-key-bills/article71757219.ece",
+      "published_at": "2026-11-29 08:33:37 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "679f7caa8a76461d8c4a978ad69750bb35ad0442dbb5433cb3adf0543994045e",
-      "category": "World",
+      "id": "57fcd28e86d4f7bf92f3fc2864972afe0cd7c2d2631f678213790a7f1f3608a7",
+      "category": "Business",
       "source": "Currents API",
-      "title": "Manchester United v Brentford buildup, Premier League news and more – matchday live",
-      "hook": "Manchester United v Brentford buildup, Premier League news and more – matchday live",
+      "title": "Jai Raj Ispat to invest ₹3,378 crore in second phase of Kurnool steel plant",
+      "hook": "Jai Raj Ispat to invest ₹3,378 crore in second phase of Kurnool steel plant",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://i.guim.co.uk/img/media/b2ba9a6e4f9982c596fa912ce97aa8df2a2fba69/353_0_3565_2852/master/3565.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=db7845fbe6e24012985a717628d43a4e",
-      "full_article_url": "https://www.theguardian.com/football/live/2026/nov/28/manchester-united-v-brentford-buildup-premier-league-news-and-more-matchday-live",
-      "published_at": "2026-11-28 08:55:05 +0000",
+      "image_url": "https://bl-i.thgim.com/public/incoming/auvzyb/article71757238.ece/alternates/LANDSCAPE_1200/IMG_21GNRAO-NARA_LOKESH-_2_1_5RDC3BUH.jpg",
+      "full_article_url": "https://www.thehindubusinessline.com/companies/jai-raj-ispat-to-invest-3378-crore-in-second-phase-of-kurnool-steel-plant/article71757209.ece",
+      "published_at": "2026-11-29 08:32:47 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "3da97a0727a3bad39be0ea8fba5eee86b252e44f8aa2879d8463cdf01a0d53ee",
-      "category": "World",
+      "id": "4fd59a26f2e6700c37f1932b8b572d94da6094c514db0eb4d8616259fd7201a6",
+      "category": "Business",
       "source": "Currents API",
-      "title": "Victorian election 2026: Coalition projected to win state poll, ending 12 years of Labor government",
-      "hook": "Victorian election 2026: Coalition projected to win state poll, ending 12 years of Labor government",
+      "title": "Trump Says SEC's Paul Atkins Will Make 'Super Intelligence' Mandatory, Replacing AI",
+      "hook": "Trump Says SEC's Paul Atkins Will Make 'Super Intelligence' Mandatory, Replacing AI",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://i.guim.co.uk/img/media/ffde3156820fbe7fcc5d385bed07cc13e3fb9b2c/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=bb1a6952fdc2e743e0a531bdaec8bf5d",
-      "full_article_url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
-      "published_at": "2026-11-28 08:49:53 +0000",
+      "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/11/29/Former-President-Donald-J--Trump-Arrives.jpg",
+      "full_article_url": "https://www.benzinga.com/news/politics/26/11/63689796/trump-says-secs-paul-atkins-will-make-super-intelligence-mandatory-replacing-ai",
+      "published_at": "2026-11-29 08:32:20 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "deb369240ba82d048b0b90e24a031fc177548c389da00578d898b3cd126a4262",
-      "category": "World",
+      "id": "28ea7d00ab2d0d61869d87ca9269b19f3030d4a9193a8e58149d8f1edff3a909",
+      "category": "Business",
       "source": "Currents API",
-      "title": "Russia-Myanmar Marumex-2026 naval drills kick off in Myanmar",
-      "hook": "Russia-Myanmar Marumex-2026 naval drills kick off in Myanmar",
+      "title": "FC Goa vs Kerala Blasters FC Live Streaming: When And Where To Watch ISL Match On TV, Online?",
+      "hook": "FC Goa vs Kerala Blasters FC Live Streaming: When And Where To Watch ISL Match On TV, Online?",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-      "full_article_url": "https://tass.com/defense/2226357",
-      "published_at": "2026-11-28 08:45:50 +0000",
+      "image_url": "https://c.ndtvimg.com/2026-11/jaincm3_kerela-blasters_625x300_27_November_26.jpg?im=FitAndFill,algorithm=dnn,width=1600,height=900",
+      "full_article_url": "https://www.ndtvprofit.com/sports/fc-goa-vs-kerala-blasters-fc-live-streaming-when-and-where-to-watch-isl-match-on-tv-online-12382561",
+      "published_at": "2026-11-29 08:30:01 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "bf38226820d8134eaf923573e70f2a798aca8af0529c93bc6be7b3a7e779f0b3",
+      "id": "1dbc1a5c2d91966312afb1eb9229ac37ea120c492729731904120952e3bd5771",
       "category": "World",
       "source": "Currents API",
-      "title": "Ejected: Liberal HQ gets security to remove Age reporter",
-      "hook": "Ejected: Liberal HQ gets security to remove Age reporter",
+      "title": "Cosmetic clinics in Turkey luring patients with fake AI photos",
+      "hook": "Cosmetic clinics in Turkey luring patients with fake AI photos",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://static.ffx.io/images/$zoom_0.29260669191919186%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_259%2C$y_150/t_crop_custom/q_86%2Cf_auto/42fd8814d9ca32d33671c1f45ef2d34cb0ca8198",
-      "full_article_url": "https://www.smh.com.au/politics/victoria/ejected-liberal-hq-gets-security-to-remove-age-reporter-20261128-p61i47.html",
-      "published_at": "2026-11-28 08:39:13 +0000",
+      "image_url": "https://static.independent.co.uk/2026/11/12/16/32/32423412121turkeyaibeauty.jpg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+      "full_article_url": "https://www.independent.co.uk/news/world/europe/turkey-cosmetic-clinics-fake-ai-photos-b3068074.html",
+      "published_at": "2026-11-29 09:00:00 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "608036fa291b30e250b13e86f48f38d198cebfff1442c8c0c2245a63248ec519",
+      "id": "4e46f50e9478c09b42e8cc6806389f8770fdc84760888b33d062cd53798a6202",
       "category": "World",
       "source": "Currents API",
-      "title": "Israeli strike kills two MSF staff outside Gaza medical clinic",
-      "hook": "Israeli strike kills two MSF staff outside Gaza medical clinic",
+      "title": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
+      "hook": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://www.irishtimes.com/resizer/v2/4W43F3FO2GZFD4RB6X4WM3GUKQ.jpg?smart=true&auth=5b6ba5ec887355a97a750ae60d0de4c1e673afe852f3bfe6fa42fb121deda77d&width=1200&height=630",
-      "full_article_url": "https://www.irishtimes.com/world/middle-east/2026/11/28/israeli-strike-kills-two-msf-staff-outside-gaza-medical-clinic/",
-      "published_at": "2026-11-28 08:36:59 +0000",
+      "image_url": null,
+      "full_article_url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
+      "published_at": "2026-11-29 08:49:35 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "9df5d7a70080041ec0922322d130a4800557339717472d0d80a99935b90abcc3",
+      "id": "c91779df384471d24c2441c512c9be2d6ec491b924d66f9885c6feaeaeef67d2",
       "category": "World",
       "source": "Currents API",
-      "title": "US military repelled drones at UK airbase this month: Report",
-      "hook": "US military repelled drones at UK airbase this month: Report",
+      "title": "Mapped: UK areas to be lashed with heavy rain as Met Office issues yellow warnings",
+      "hook": "Mapped: UK areas to be lashed with heavy rain as Met Office issues yellow warnings",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://dam.mediacorp.sg/image/upload/s--rHL70NtO--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-28T052945Z_2_LYNXNPEMAR040_RTROPTP_3_BRITAIN-SECURITY.JPG?itok=7zsM2l44",
-      "full_article_url": "https://www.channelnewsasia.com/world/us-military-repelled-drones-uk-airbase-6589176",
-      "published_at": "2026-11-28 08:33:39 +0000",
+      "image_url": "https://static.independent.co.uk/2026/09/08/09/2293647507..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+      "full_article_url": "https://www.independent.co.uk/news/uk/home-news/met-office-weather-uk-yellow-warning-rain-b3093382.html",
+      "published_at": "2026-11-29 08:37:49 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "3a858ff301405fea2978f4ef243c71f58fb6a1780ab8af1cd57228abe4126601",
+      "id": "0ac143ad8023bc16c5fec8d77417e21b3ca982a81576cb650d22bfe7e942cfdc",
       "category": "World",
       "source": "Currents API",
-      "title": "Meloni, Zelensky had tense conversation following attack in Libya — Bloomberg",
-      "hook": "Meloni, Zelensky had tense conversation following attack in Libya — Bloomberg",
+      "title": "Bizarre beach discovery triggers major hazard response",
+      "hook": "Bizarre beach discovery triggers major hazard response",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-      "full_article_url": "https://tass.com/world/2226355",
-      "published_at": "2026-11-28 08:30:54 +0000",
+      "image_url": "https://static.ffx.io/images/w_800%2Ch_450%2Cc_fill%2Cg_auto:faces/q_86%2Cf_auto/946b5d19306ec688ccd8aeef0c4b180cba74714f",
+      "full_article_url": "https://www.smh.com.au/national/bizarre-beach-discovery-triggers-major-hazard-response-20261129-p61i9c.html",
+      "published_at": "2026-11-29 08:34:05 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "94a584035dcf969e6776a9cec45e7e33c9acf804a93e3313b56504b49272fcee",
+      "id": "555d90939f9efd1fe34378415918af53a688c22481e14b49d087a3533e192371",
       "category": "World",
       "source": "Currents API",
-      "title": "West provides Ukraine with around $69.9 bln in financial support since start of 2026",
-      "hook": "West provides Ukraine with around $69.9 bln in financial support since start of 2026",
+      "title": "How your neighbours voted: Inside Labor’s booth-by-booth destruction",
+      "hook": "How your neighbours voted: Inside Labor’s booth-by-booth destruction",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-      "full_article_url": "https://tass.com/world/2226353",
-      "published_at": "2026-11-28 08:23:16 +0000",
+      "image_url": "https://static.ffx.io/images/$zoom_0.8777933333333333%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_662%2C$y_702/t_crop_custom/q_86%2Cf_auto/9184c30f698630fbcb0dd5af6b026506b0227fc6",
+      "full_article_url": "https://www.smh.com.au/politics/victoria/how-your-neighbours-voted-inside-labor-s-booth-by-booth-destruction-20261129-p61i7l.html",
+      "published_at": "2026-11-29 08:30:00 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "7d4ad00ef426f6cbbcbcb679beea5fc057284c50490369adf741fd4eabb65278",
+      "id": "1410c4ad7190152d321ec35e964997d54403934ff6a6e659189b4375e05244e9",
       "category": "World",
       "source": "Currents API",
-      "title": "India's bottled-water crackdown widens as new Bisleri sample found with bacteria",
-      "hook": "India's bottled-water crackdown widens as new Bisleri sample found with bacteria",
+      "title": "Do you have a ‘doomsday’ plan? A crisis expert outlines four things to consider",
+      "hook": "Do you have a ‘doomsday’ plan? A crisis expert outlines four things to consider",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://dam.mediacorp.sg/image/upload/s--74nLZKnw--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-28T050918Z_1_LYNXNPEMAR03K_RTROPTP_3_INDIA-FOOD-BISLERI.JPG?itok=x7Teq4D4",
-      "full_article_url": "https://www.channelnewsasia.com/asia/india-bisleri-bottled-water-bacteria-6589171",
-      "published_at": "2026-11-28 08:21:46 +0000",
+      "image_url": "https://static.independent.co.uk/2026/11/16/20/39/iStock-157513038.jpeg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+      "full_article_url": "https://www.independent.co.uk/news/uk/home-news/be-ready-uk-government-stockpile-list-doomsday-b3093379.html",
+      "published_at": "2026-11-29 08:29:27 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "eab787fedc5c52fe4022842bd7b8badc0d02c1fb32d4969d05077fcb03337bd9",
+      "id": "68d520145e621d67c4784be4df01a76b0e3b464daa32e6ffd7562d770d07e4aa",
       "category": "World",
       "source": "Currents API",
-      "title": "Russia sees prospects for exploring metal deposits in Tajikistan — Rosatom",
-      "hook": "Russia sees prospects for exploring metal deposits in Tajikistan — Rosatom",
+      "title": "One killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return",
+      "hook": "One killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-      "full_article_url": "https://tass.com/economy/2226351",
-      "published_at": "2026-11-28 08:17:48 +0000",
+      "image_url": "https://img.etimg.com/thumb/msid-136262910,width-1200,height-900,imgsize-27696,overlay-economictimes/articleshow.jpg",
+      "full_article_url": "https://economictimes.indiatimes.com/news/international/world-news/violent-clashes-in-bangladesh-leave-one-dead-as-former-pm-sheikh-hasina-prepares-for-return-from-exile/articleshow/136262649.cms",
+      "published_at": "2026-11-29 08:27:06 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "5bd1b491cba763037a359efec44ec79ee0f369d4fd6155498107d658cbcbf492",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Four teens killed in horror Queensland crash",
+      "hook": "Four teens killed in horror Queensland crash",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": null,
+      "full_article_url": "https://www.smh.com.au/national/four-teens-killed-in-horror-queensland-crash-20261129-p61i9b.html",
+      "published_at": "2026-11-29 08:19:35 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "d46170c270b51ef638f5ee195440aca949b1e21d1ed91b25a5a59232f2eed419",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Beach Boys co-founder Mike Love dies at 85",
+      "hook": "Beach Boys co-founder Mike Love dies at 85",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": null,
+      "full_article_url": "https://www.smh.com.au/national/beach-boys-co-founder-mike-love-dies-at-85-20261129-p61i9a.html",
+      "published_at": "2026-11-29 08:14:19 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "1335f882d7fa59f0d0503c855891072307e29005035d9ce2bcb4ad46d28cfb3f",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Europe spent 10 bln cubic meters of gas over heating season’s month",
+      "hook": "Europe spent 10 bln cubic meters of gas over heating season’s month",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261129/1494703.jpg",
+      "full_article_url": "https://tass.com/economy/2226561",
+      "published_at": "2026-11-29 08:14:19 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "7f0a4ae36004d7ab8688799f7a50cba5ac36a2e9815a8560a8238118e87458ec",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Beach Boys co-founder Mike Love dies at 85",
+      "hook": "Beach Boys co-founder Mike Love dies at 85",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://newsstatic.rthk.hk/images/mfile_1879655_1_M_20261129160646.jpg",
+      "full_article_url": "https://news.rthk.hk/rthk/en/component/k2/1879655-20261129.htm",
+      "published_at": "2026-11-29 08:06:45 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "8fdef72f42832b332ad1957670e08e6a03639b27e534833cf5fdac007c958103",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Beach Boys co-founder and musician Mike Love dies, aged 85",
+      "hook": "Beach Boys co-founder and musician Mike Love dies, aged 85",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://news24cobalt.24.co.za/resources/02ab-222f629b05eb-0f1cb48e32cb-1000/format/inline/mike_love_beach_boys_afp_.jpeg",
+      "full_article_url": "https://www.news24.com/world/beach-boys-co-founder-and-musician-mike-love-dies-aged-85-20261129-0485",
+      "published_at": "2026-11-29 08:05:30 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "609d51880e1a6762644d457bc9e8b3ecd31c0f0ebc6359a17846cdcc147d5810",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Roast celeriac, potato kugel, Sichuan confit carrots and sprout slaw: Helen Graham’s vegetarian Christmas sides – recipes",
+      "hook": "Roast celeriac, potato kugel, Sichuan confit carrots and sprout slaw: Helen Graham’s vegetarian Christmas sides – recipes",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://i.guim.co.uk/img/media/2a7db255462d168c47499d97c6b76d37568c2ed9/935_168_6483_5188/master/6483.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9b01a19eff6092fc9b100bc137ecf5ed",
+      "full_article_url": "https://www.theguardian.com/food/2026/nov/29/vegetarian-christmas-side-dish-recipes-centrepieces-roast-celeriac-potato-kugel-sichuan-confit-carrots-sprout-slaw-helen-graham",
+      "published_at": "2026-11-29 08:00:04 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "747174c3457a2bba99e71fd26be3a86cfa70ae31f02e4965f07feadeb38928f8",
+      "category": "World",
+      "source": "Currents API",
+      "title": "‘The human in me feels bad’: the over-40s gamers struggling to enjoy GTA VI’s world of crime",
+      "hook": "‘The human in me feels bad’: the over-40s gamers struggling to enjoy GTA VI’s world of crime",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://i.guim.co.uk/img/media/bc005eca93957ea0392a8df09b5e400c8896d140/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=30eac7757d7ae9425867c0b933cd62a2",
+      "full_article_url": "https://www.theguardian.com/games/2026/nov/29/over-40s-gamers-struggling-to-enjoy-gta-vi-world-of-crime",
+      "published_at": "2026-11-29 08:00:03 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "105cc9a5fe5a85f34f8d2b4de3750ca3956f22f1e822bedf9fcc96440a4b5f91",
+      "category": "World",
+      "source": "Currents API",
+      "title": "As an ICU doctor, I deal with life and death every day. Then a phone call one Saturday derailed me",
+      "hook": "As an ICU doctor, I deal with life and death every day. Then a phone call one Saturday derailed me",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://static.ffx.io/images/$zoom_0.2492%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/t_metro_opinion_no_age_social_wm/a86b010d75e2fa04822c241db0b06b81a79cf349",
+      "full_article_url": "https://www.smh.com.au/lifestyle/life-and-relationships/as-an-icu-doctor-i-deal-with-life-and-death-every-day-then-a-phone-call-derailed-me-20261129-p60uuv.html",
+      "published_at": "2026-11-29 08:00:00 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "0ece7656d9ffc8250440e5572bae44930932a67d3e1c8d3c94f6995a879b04cb",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Lego used to be the scrappy underdog of toys. Now, it’s cross-promotional junk",
+      "hook": "Lego used to be the scrappy underdog of toys. Now, it’s cross-promotional junk",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://static.ffx.io/images/$zoom_0.41367187499999997%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_93/t_crop_custom/q_86%2Cf_auto/t_metro_opinion_no_age_social_wm/b654a85c3674a1bb76becf278aa845c341e72909",
+      "full_article_url": "https://www.smh.com.au/culture/art-and-design/lego-used-to-be-the-scrappy-underdog-of-toys-now-it-s-cross-promotional-junk-20261129-p61emd.html",
+      "published_at": "2026-11-29 08:00:00 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "83ed9bd45cf5a56cd09bb26b8275044f12c9d8bc75ca5e38a867e4cbf3c76c2a",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Labor suffered a cataclysmic defeat. The red flags were ignored in an expletive-laden rant",
+      "hook": "Labor suffered a cataclysmic defeat. The red flags were ignored in an expletive-laden rant",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://static.ffx.io/images/$zoom_0.4903%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_16/t_crop_custom/q_86%2Cf_auto/93e49d2cd84f5d04933a243e9a28340b8a871f69e97f232ac5949215e62f7282",
+      "full_article_url": "https://www.smh.com.au/politics/victoria/labor-suffered-a-cataclysmic-defeat-the-red-flags-were-ignored-in-an-expletive-laden-rant-20261129-p61hox.html",
+      "published_at": "2026-11-29 07:56:56 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "b232b33554030c9938a6fe7fbf6bfef8e52637b568a288d49fdde28fcc546fc0",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Bloodbath in Victoria Labor’s worst ever election result",
+      "hook": "Bloodbath in Victoria Labor’s worst ever election result",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": null,
+      "full_article_url": "https://www.smh.com.au/national/bloodbath-in-victoria-labor-s-worst-ever-election-result-20261129-p61i94.html",
+      "published_at": "2026-11-29 07:46:36 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "f180605e600b0de0fbf455ab9d40eca88615119cc1c3e230201962a7226e737f",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Victorian votes still being counted as opposition unclear",
+      "hook": "Victorian votes still being counted as opposition unclear",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": null,
+      "full_article_url": "https://www.smh.com.au/national/victorian-votes-still-being-counted-as-opposition-unclear-20261129-p61i95.html",
+      "published_at": "2026-11-29 07:45:42 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "7f9cfc8b9a69154724b0f50b202be09d3ac5f0eeb2a6bb9f3a273750ea4f95f7",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Incoming Victorian premier Jess Wilson hits the ground running",
+      "hook": "Incoming Victorian premier Jess Wilson hits the ground running",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://static.ffx.io/images/w_800%2Ch_450%2Cc_fill%2Cg_auto:faces/q_86%2Cf_auto/4ba483383763d7acf0a4750f260bc46b44bd880e",
+      "full_article_url": "https://www.smh.com.au/national/incoming-victorian-premier-jess-wilson-hits-the-ground-running-20261129-p61i93.html",
+      "published_at": "2026-11-29 07:45:23 +0000",
       "cve_ids": [],
       "saved": false
     }
   ],
   "weekly_recap": {
-    "generated_at": "2026-11-28T09:55:19Z",
+    "generated_at": "2026-11-29T09:58:17Z",
     "title": "Weekly Intelligence & Viral Roundup",
     "period": "Last 7 Days",
     "categories": {
       "Cybersecurity": [
         {
-          "id": "a939823268298b2351a68df64d032318dd57cc22c4427a9b72b9badea2574d8a",
+          "id": "aaa98123dc1c8a555ea114c4c0485bc29e8aa1b736af4aa1f2dc6fa4833fe0e5",
           "category": "Cybersecurity",
-          "source": "CISA Advisories",
-          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-          "hook": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "source": "SecurityWeek",
+          "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+          "hook": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
           "bullets": [
             "See full article for details",
             "Link below"
           ],
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
-          "image_url": null,
-          "full_article_url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-          "published_at": "2026-11-27T12:00:00Z",
-          "cve_ids": [
-            "CVE-2026-120705",
-            "CVE-2026-129243",
-            "CVE-2026-136716"
-          ],
-          "saved": false,
-          "viral_badge": "🔥 CVE-2026-120705 Critical",
-          "viral_rank": 1,
-          "impact_summary": "Read the full article for context."
-        },
-        {
-          "id": "a061202fd8df49d87211a1c596fa9f8f4dd6f055906dcfc5c058fa876aaaf94f",
-          "category": "Cybersecurity",
-          "source": "The Hacker News",
-          "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-          "hook": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-          "bullets": [
-            "See full article for details",
-            "Link below"
-          ],
-          "why_it_matters": "Read the full article for context.",
-          "read_time_sec": 180,
-          "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj19T-kU1dmVfKt2PtUQ2I25MGovj8kmv6lMkk6inlif4yLeezJS4kVRTvsARL5UkpTT66jYru6k2b5bmWfjjlkmG4JznSKmkmd4ldXcyxTw3xsU5nP6_jxfWMw9thW37m5usfr-eWAZBHq6bPuS613CIx9XgWxPcSVFcZVgz_9tWd5Nu8YWAxexuqcVPrN/s1600/data.jpg",
-          "full_article_url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-          "published_at": "2026-11-27T16:36:11Z",
-          "cve_ids": [
-            "CVE-2021-42235",
-            "CVE-2024-36401"
-          ],
-          "saved": false,
-          "viral_badge": "🔥 CVE-2021-42235 Critical",
-          "viral_rank": 2,
-          "impact_summary": "Read the full article for context."
-        },
-        {
-          "id": "98be6a877e81694765a1c6c3c55fc93493eb2c1034fc174acba8ee529aa9ec94",
-          "category": "Cybersecurity",
-          "source": "The Hacker News",
-          "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-          "hook": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-          "bullets": [
-            "See full article for details",
-            "Link below"
-          ],
-          "why_it_matters": "Read the full article for context.",
-          "read_time_sec": 180,
-          "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizySCkvtf5mXH_3zoxzuk-QyEdUnYmspglEsVYdqRITloUFrUDZCQJcwtQG09teFmXo2IJOknOQb7CXhUpjKjGnadD6TuOIvVWIoWmKcaxb8-1uwf-3AiXZPYCFf2RzDkHNZ06d2Q5OS6AcCV7JHjTACCJH2f5aipC8vllpOwj1dSBYQJtqJ_wDc5nXQwU/s1600/pcloud.jpg",
-          "full_article_url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-          "published_at": "2026-11-28T08:08:11Z",
+          "image_url": "https://www.securityweek.com/wp-content/uploads/2024/03/Pentagon.jpeg",
+          "full_article_url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+          "published_at": "2026-11-29T08:30:58Z",
           "cve_ids": [],
           "saved": false,
-          "viral_badge": "📌 High Impact",
-          "viral_rank": 3,
+          "viral_badge": "🔥 Top Cybersecurity Story",
+          "viral_rank": 1,
           "impact_summary": "Read the full article for context."
         }
       ],
       "Technology": [
         {
-          "id": "764e7d5d7a7f3318d2a26f1c7365d9394aed20b18d7da9260adc1e1e219ca7c9",
+          "id": "c19a91f6a743f06a70d5a9243403a417b2be0b3087cce05b02992b910aedeee6",
           "category": "Technology",
           "source": "Currents API",
-          "title": "Quantum: 'Five years, that's all we got…'",
-          "hook": "Quantum: 'Five years, that's all we got…'",
+          "title": "Black Friday deals LIVE: The best discounts on sale today, Sunday 29th",
+          "hook": "Black Friday deals LIVE: The best discounts on sale today, Sunday 29th",
           "bullets": [
             "See full article for details",
             "Link below"
           ],
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
-          "image_url": "https://image.theregister.com/5312040.jpg?imageId=5312040&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-          "full_article_url": "https://www.theregister.com/hpc/2026/11/28/quantum-five-years-thats-all-we-got/5312034",
-          "published_at": "2026-11-28 09:24:00 +0000",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/rWUJw5ehPr2HTbz3ZdiEfX-1920-80.jpg",
+          "full_article_url": "https://www.t3.com/live/news/black-friday-deals-live-best-discounts-today-29-11-26",
+          "published_at": "2026-11-29 09:25:06 +0000",
           "cve_ids": [],
           "saved": false,
           "viral_badge": "🔥 Top Technology Story",
@@ -1297,20 +1133,20 @@
           "impact_summary": "Read the full article for context."
         },
         {
-          "id": "7e63089e45dd84cf9394e16cf36df820e1cdf7f00509091f8b207c26503a8164",
+          "id": "bdaba2383ab79240175d459e310dffdd3ea52b308a5dd7cd729f5e6f32c189d7",
           "category": "Technology",
           "source": "Currents API",
-          "title": "The Black Friday Bargains Worth Bagging",
-          "hook": "The Black Friday Bargains Worth Bagging",
+          "title": "The £300 Asus Vivobook S 16 laptop has a staggeringly long battery life",
+          "hook": "The £300 Asus Vivobook S 16 laptop has a staggeringly long battery life",
           "bullets": [
             "See full article for details",
             "Link below"
           ],
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
-          "image_url": "https://media.wired.com/photos/6b089bf933af9bd86d9db0c5/191:100/w_1280,c_limit/Black-Friday-Deals.jpg",
-          "full_article_url": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
-          "published_at": "2026-11-28 09:08:13 +0000",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/dLXKis8oHYaeKq5Y5mgv3b-1364-80.jpg",
+          "full_article_url": "https://www.techradar.com/pro/asuss-vivobook-s-16-gives-you-a-snapdragon-x-plus-chip-a-16-10-screen-and-a-battery-rated-for-up-to-27-hours-all-for-gbp299-98-a-gbp100-saving-this-black-friday",
+          "published_at": "2026-11-29 09:15:00 +0000",
           "cve_ids": [],
           "saved": false,
           "viral_badge": "⚡ Viral Discussion",
@@ -1318,20 +1154,20 @@
           "impact_summary": "Read the full article for context."
         },
         {
-          "id": "078652761fe7db6cd56a6f9f17eae6c966cc4d7f191c8f701e522dae8bb7f4bb",
+          "id": "e53e4ba9992f887dc4fdff363faaa06977cc8b56aedf8aefe5ad6fe368dbb78c",
           "category": "Technology",
           "source": "Currents API",
-          "title": "Deal: the Apple AirPods Pro 3 are 32% off for Amazon Germany's Black Friday week",
-          "hook": "Deal: the Apple AirPods Pro 3 are 32% off for Amazon Germany's Black Friday week",
+          "title": "The UK's best streaming deals of Cyber Monday LIVE: Apple TV, Disney+, HBO Max, Paramount+, NOW and more",
+          "hook": "The UK's best streaming deals of Cyber Monday LIVE: Apple TV, Disney+, HBO Max, Paramount+, NOW and more",
           "bullets": [
             "See full article for details",
             "Link below"
           ],
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
-          "image_url": "https://fdn.gsmarena.com/imgroot/news/26/11/deals-de-airpods-pro-3/-952x498w6/gsmarena_000.jpg",
-          "full_article_url": "https://www.gsmarena.com/deal_the_apple_airpods_pro_3_are_32_off_for_amazon_germanys_black_friday_week-news-75668.php",
-          "published_at": "2026-11-28 09:06:03 +0000",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/sjTFaQq4rZdPvqPt7f3YxV-2165-80.jpg",
+          "full_article_url": "https://www.t3.com/live/news/best-cyber-monday-streaming-deals-uk-29-11-2026",
+          "published_at": "2026-11-29 09:08:54 +0000",
           "cve_ids": [],
           "saved": false,
           "viral_badge": "📌 High Impact",
@@ -1341,20 +1177,20 @@
       ],
       "Business": [
         {
-          "id": "1a3dbc8f8da9deaf0843b025752d1c0a3306d627e17b5762373785bb5c1ebdd5",
+          "id": "94e96979e15b168e7e2e23c76c148b37eed54794a4da06c2549cca9672e40822",
           "category": "Business",
           "source": "Currents API",
-          "title": "Superior Group of Companies Is Still A Good Fit After Its Run Higher",
-          "hook": "Superior Group of Companies Is Still A Good Fit After Its Run Higher",
+          "title": "After an 81.6% crash, brokers forecast a spectacular recovery! So could this be one of the best FTSE 250 shares to buy now?",
+          "hook": "After an 81.6% crash, brokers forecast a spectacular recovery! So could this be one of the best FTSE 250 shares to buy now?",
           "bullets": [
             "See full article for details",
             "Link below"
           ],
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
-          "image_url": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2303109521/image_2303109521.jpg?io=getty-c-og",
-          "full_article_url": "https://seekingalpha.com/article/4972732-superior-group-of-companies-is-still-a-good-fit-after-its-run-higher",
-          "published_at": "2026-11-28 09:31:28 +0000",
+          "image_url": "https://www.twelfthmagpie.com/wp-content/uploads/2025/01/Growth-And-Income-1200x675.jpg",
+          "full_article_url": "https://www.twelfthmagpie.com/2026/11/29/after-an-81-6-crash-brokers-forecast-a-spectacular-recovery-so-could-this-be-one-of-the-best-ftse-250-shares-to-buy-now/",
+          "published_at": "2026-11-29 09:38:00 +0000",
           "cve_ids": [],
           "saved": false,
           "viral_badge": "🔥 Top Business Story",
@@ -1362,20 +1198,20 @@
           "impact_summary": "Read the full article for context."
         },
         {
-          "id": "99845c19519e93158c6613d4718407f0f30f5441c82d77c71631718c6a7a6c54",
+          "id": "b2ac51d1df9ee57f9022931a1a9ac7de3f3dd189d2604a09ba88a1c13c1d2844",
           "category": "Business",
           "source": "Currents API",
-          "title": "Julius Baer: Recovering From Credit Setbacks, Yet Still Tied To Market Direction",
-          "hook": "Julius Baer: Recovering From Credit Setbacks, Yet Still Tied To Market Direction",
+          "title": "EXCLUSIVE: MA’AM Energy, FCCPC ‘clash in court’ over Geregu ‘transaction’ probe",
+          "hook": "EXCLUSIVE: MA’AM Energy, FCCPC ‘clash in court’ over Geregu ‘transaction’ probe",
           "bullets": [
             "See full article for details",
             "Link below"
           ],
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
-          "image_url": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1088663312/image_1088663312.jpg?io=getty-c-og",
-          "full_article_url": "https://seekingalpha.com/article/4972730-julius-baer-recovering-from-credit-setbacks-yet-still-tied-to-market-direction",
-          "published_at": "2026-11-28 09:23:53 +0000",
+          "image_url": null,
+          "full_article_url": "https://nairametrics.com/?p=557673",
+          "published_at": "2026-11-29 09:37:44 +0000",
           "cve_ids": [],
           "saved": false,
           "viral_badge": "⚡ Viral Discussion",
@@ -1383,20 +1219,20 @@
           "impact_summary": "Read the full article for context."
         },
         {
-          "id": "d40a1dd63e783f00fb6d6a9a94e2378daff7ec365bc4c2fba39619abd94bb62d",
+          "id": "d5edd636a6d3040811809028f91f347f32dedde202e6dea525bb2c759393d287",
           "category": "Business",
           "source": "Currents API",
-          "title": "Women's reservation bills to be passed by two-thirds majority in Parliament: Suvendu Adhikari",
-          "hook": "Women's reservation bills to be passed by two-thirds majority in Parliament: Suvendu Adhikari",
+          "title": "India to weigh political costs before taking call on US trade deal",
+          "hook": "India to weigh political costs before taking call on US trade deal",
           "bullets": [
             "See full article for details",
             "Link below"
           ],
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
-          "image_url": "https://img.etimg.com/thumb/msid-136243140,width-1200,height-900,imgsize-70698,overlay-economictimes/articleshow.jpg",
-          "full_article_url": "https://economictimes.indiatimes.com/news/politics-and-nation/womens-reservation-bills-to-be-passed-by-two-thirds-majority-in-parliament-suvendu-adhikari/articleshow/136243099.cms",
-          "published_at": "2026-11-28 09:20:56 +0000",
+          "image_url": "https://bl-i.thgim.com/public/incoming/3h2p41/article71751911.ece/alternates/LANDSCAPE_1200/Trade-pact_-US-GBJGPV91N.4.jpg.jpg",
+          "full_article_url": "https://www.thehindubusinessline.com/economy/india-to-weigh-political-costs-before-taking-call-on-us-trade-deal/article71757297.ece",
+          "published_at": "2026-11-29 09:20:54 +0000",
           "cve_ids": [],
           "saved": false,
           "viral_badge": "📌 High Impact",
@@ -1406,20 +1242,20 @@
       ],
       "World": [
         {
-          "id": "bf4d9005f1f262177d074b3dc0ba195e098c7079c927c5d513eeb02d51961422",
+          "id": "1dbc1a5c2d91966312afb1eb9229ac37ea120c492729731904120952e3bd5771",
           "category": "World",
           "source": "Currents API",
-          "title": "Gold Coast flooding, man rescued in Scenic Rim as hundreds call for help amid downpours",
-          "hook": "Gold Coast flooding, man rescued in Scenic Rim as hundreds call for help amid downpours",
+          "title": "Cosmetic clinics in Turkey luring patients with fake AI photos",
+          "hook": "Cosmetic clinics in Turkey luring patients with fake AI photos",
           "bullets": [
             "See full article for details",
             "Link below"
           ],
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
-          "image_url": "https://static.ffx.io/images/$zoom_1.1618%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_64%2C$y_0/t_crop_custom/q_86%2Ce_sharpen:60%2Cf_auto/72000fdab378c9a99621946c4674ad7824966943cef1b09affe68ebd0ea3ff9e",
-          "full_article_url": "https://www.smh.com.au/national/queensland/gold-coast-flooding-man-rescued-in-scenic-rim-as-hundreds-call-for-help-amid-downpours-20261128-p61i4o.html",
-          "published_at": "2026-11-28 09:28:54 +0000",
+          "image_url": "https://static.independent.co.uk/2026/11/12/16/32/32423412121turkeyaibeauty.jpg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+          "full_article_url": "https://www.independent.co.uk/news/world/europe/turkey-cosmetic-clinics-fake-ai-photos-b3068074.html",
+          "published_at": "2026-11-29 09:00:00 +0000",
           "cve_ids": [],
           "saved": false,
           "viral_badge": "🔥 Top World Story",
@@ -1427,20 +1263,20 @@
           "impact_summary": "Read the full article for context."
         },
         {
-          "id": "d5b70d314b0757f9ececeacc35d4348053bfdf37d76333a8dbb28b994ac18648",
+          "id": "4e46f50e9478c09b42e8cc6806389f8770fdc84760888b33d062cd53798a6202",
           "category": "World",
           "source": "Currents API",
-          "title": "What Jess Wilson’s election victory means for you",
-          "hook": "What Jess Wilson’s election victory means for you",
+          "title": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
+          "hook": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
           "bullets": [
             "See full article for details",
             "Link below"
           ],
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
-          "image_url": "https://static.ffx.io/images/$zoom_0.1765%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_27/t_crop_custom/q_86%2Cf_auto/927a347a1b3f1753085cd434b3f143a3660cf99c",
-          "full_article_url": "https://www.smh.com.au/national/victoria/what-jess-wilson-s-election-victory-means-for-you-20261128-p61i0v.html",
-          "published_at": "2026-11-28 09:23:53 +0000",
+          "image_url": null,
+          "full_article_url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
+          "published_at": "2026-11-29 08:49:35 +0000",
           "cve_ids": [],
           "saved": false,
           "viral_badge": "⚡ Viral Discussion",
@@ -1448,20 +1284,20 @@
           "impact_summary": "Read the full article for context."
         },
         {
-          "id": "567a3c126c9a0a5d1a8f760672d07fd956dc37ba711d7df401d1886f61f94efe",
+          "id": "c91779df384471d24c2441c512c9be2d6ec491b924d66f9885c6feaeaeef67d2",
           "category": "World",
           "source": "Currents API",
-          "title": "Meloni warns Zelensky aid will be harder to provide after Libya raid",
-          "hook": "Meloni warns Zelensky aid will be harder to provide after Libya raid",
+          "title": "Mapped: UK areas to be lashed with heavy rain as Met Office issues yellow warnings",
+          "hook": "Mapped: UK areas to be lashed with heavy rain as Met Office issues yellow warnings",
           "bullets": [
             "See full article for details",
             "Link below"
           ],
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
-          "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-          "full_article_url": "https://tass.com/world/2226361",
-          "published_at": "2026-11-28 09:12:35 +0000",
+          "image_url": "https://static.independent.co.uk/2026/09/08/09/2293647507..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+          "full_article_url": "https://www.independent.co.uk/news/uk/home-news/met-office-weather-uk-yellow-warning-rain-b3093382.html",
+          "published_at": "2026-11-29 08:37:49 +0000",
           "cve_ids": [],
           "saved": false,
           "viral_badge": "📌 High Impact",
