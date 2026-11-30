@@ -1,102 +1,180 @@
 {
-  "generated_at": "2026-11-29T09:58:17Z",
+  "generated_at": "2026-11-30T11:11:55Z",
   "articles": [
     {
-      "id": "aaa98123dc1c8a555ea114c4c0485bc29e8aa1b736af4aa1f2dc6fa4833fe0e5",
+      "id": "6a912a53035ac1605c4b7c06b7d56962e32cfe5fae775cbfc261626003bb50a8",
+      "category": "Cybersecurity",
+      "source": "The Hacker News",
+      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+      "hook": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kOAlrNdJPeiYZ8iWNwxba58TktUoF3Ei1ERYUi2vmGcBHdmyaB2FsRHJ0hTkr6DB4ZbMrqK02q-SVbKjpLfunNog-q9O-AXRBuhbOIa4u3p4BXA_9pQt4qZYA9hgc3nxHip1HUIKXaWq7yF7p-6sQ6jYxjYs67wS_CqiGYt4cTP8lr-ZvzFfV5WaMTk/s1600/rubygems.jpg",
+      "full_article_url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+      "published_at": "2026-11-30T10:43:14Z",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "f050259bd330d896d46e3a4d7014a05d7ad48136d4fc60cf45691709a64ce81d",
+      "category": "Cybersecurity",
+      "source": "The Hacker News",
+      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+      "hook": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdXD_6WFJuQRa-JsiOMUM5sTWr6pK5VGRLdNfvn3leJlrHqI04TAgHA2Y6SuCVKVrGy-rTe83tiaNHAYqfdjjtg6bdHg6e17LIrBqO0ff3nSX3ZHvAYO0msokLYC4neEAO-NWHpoiUUwJkxVdz4JvE1s6uTEd8vmf9Kpesn9DTil5gwMZ8L8LS1jMBnNBH/s1600/android-trojan.jpg",
+      "full_article_url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+      "published_at": "2026-11-30T08:51:11Z",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "bb42441983ef00012fe2051ef587ec12871eba2a9a22880f6eba8693b1db05e1",
+      "category": "Cybersecurity",
+      "source": "The Hacker News",
+      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+      "hook": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSV7VTLNMK923QJh8PgwDBLvHpDfXp0nPkruTsKNpTxvql17Egs7oaHcn_ULspUPfy0vdzPs3odx69ae4LKf4IlUhZSQMmuWm6rkT48-RcYdSH2ZOJmd0HGAMVjro9ALQH8gBlby1iOSN55mni-mJGsvZ1LdFul6LNe3Lb2y8dmo1WrBL_nAkVbAcZp2GY/s1600/erlang.jpg",
+      "full_article_url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+      "published_at": "2026-11-30T05:46:07Z",
+      "cve_ids": [
+        "CVE-2022-37026",
+        "CVE-2025-32433",
+        "CVE-2026-124286",
+        "CVE-2026-55953",
+        "CVE-2026-89422"
+      ],
+      "saved": false
+    },
+    {
+      "id": "8cbe753439ac3f9e932c35d1f36ec049d4d2cbad9785a6d48622fe33abb1b4a0",
       "category": "Cybersecurity",
       "source": "SecurityWeek",
-      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-      "hook": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+      "title": "Boston Scientific Data Breach Exposes 177,000 People",
+      "hook": "Boston Scientific Data Breach Exposes 177,000 People",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://www.securityweek.com/wp-content/uploads/2024/03/Pentagon.jpeg",
-      "full_article_url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-      "published_at": "2026-11-29T08:30:58Z",
+      "image_url": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
+      "full_article_url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+      "published_at": "2026-11-30T10:02:45Z",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "c19a91f6a743f06a70d5a9243403a417b2be0b3087cce05b02992b910aedeee6",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "Black Friday deals LIVE: The best discounts on sale today, Sunday 29th",
-      "hook": "Black Friday deals LIVE: The best discounts on sale today, Sunday 29th",
+      "id": "af8aa1b4c641c4f8a305d5ba6289b00081aca85fd94d8215b37507d20672ca12",
+      "category": "Cybersecurity",
+      "source": "SecurityWeek",
+      "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+      "hook": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://cdn.mos.cms.futurecdn.net/rWUJw5ehPr2HTbz3ZdiEfX-1920-80.jpg",
-      "full_article_url": "https://www.t3.com/live/news/black-friday-deals-live-best-discounts-today-29-11-26",
-      "published_at": "2026-11-29 09:25:06 +0000",
+      "image_url": "https://www.securityweek.com/wp-content/uploads/2025/06/UK_Cyberwarfare.jpg",
+      "full_article_url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+      "published_at": "2026-11-30T08:22:53Z",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "bdaba2383ab79240175d459e310dffdd3ea52b308a5dd7cd729f5e6f32c189d7",
+      "id": "0afe061b15a95378852c6839919129986a95aea808aa29a5abd6da4ab1377207",
       "category": "Technology",
       "source": "Currents API",
-      "title": "The £300 Asus Vivobook S 16 laptop has a staggeringly long battery life",
-      "hook": "The £300 Asus Vivobook S 16 laptop has a staggeringly long battery life",
+      "title": "Dyson Cyber Monday deals: there's still time to save on cordless vacuums, Airwrap hair stylers, and HushJet air purifiers",
+      "hook": "Dyson Cyber Monday deals: there's still time to save on cordless vacuums, Airwrap hair stylers, and HushJet air purifiers",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://cdn.mos.cms.futurecdn.net/dLXKis8oHYaeKq5Y5mgv3b-1364-80.jpg",
-      "full_article_url": "https://www.techradar.com/pro/asuss-vivobook-s-16-gives-you-a-snapdragon-x-plus-chip-a-16-10-screen-and-a-battery-rated-for-up-to-27-hours-all-for-gbp299-98-a-gbp100-saving-this-black-friday",
-      "published_at": "2026-11-29 09:15:00 +0000",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/yKpj4cMzxZrCt8FGRd5ook-1920-80.jpg",
+      "full_article_url": "https://www.techradar.com/seasonal-sales/dyson-cyber-monday-deals-2026-nov-30",
+      "published_at": "2026-11-30 11:00:30 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "e53e4ba9992f887dc4fdff363faaa06977cc8b56aedf8aefe5ad6fe368dbb78c",
+      "id": "b32da8881f72bc5624255b27ff4acb0621150fef68a4e1917d54a5992c54f11c",
       "category": "Technology",
       "source": "Currents API",
-      "title": "The UK's best streaming deals of Cyber Monday LIVE: Apple TV, Disney+, HBO Max, Paramount+, NOW and more",
-      "hook": "The UK's best streaming deals of Cyber Monday LIVE: Apple TV, Disney+, HBO Max, Paramount+, NOW and more",
+      "title": "Last chance to grab the best Cyber Monday streaming deals from as low as 99 cents — Disney+, Hulu, HBO Max, and more",
+      "hook": "Last chance to grab the best Cyber Monday streaming deals from as low as 99 cents — Disney+, Hulu, HBO Max, and more",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://cdn.mos.cms.futurecdn.net/sjTFaQq4rZdPvqPt7f3YxV-2165-80.jpg",
-      "full_article_url": "https://www.t3.com/live/news/best-cyber-monday-streaming-deals-uk-29-11-2026",
-      "published_at": "2026-11-29 09:08:54 +0000",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/cHRqjUSATQGGqQrxAq9xoe-1920-80.jpg",
+      "full_article_url": "https://www.techradar.com/live/news/cyber-monday-streaming-deals-2026-november-30",
+      "published_at": "2026-11-30 11:00:13 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "e3ee38c0b0a37d3b75e5cd9d5dad8157e774b08016243b6f7bb561cfe753833d",
+      "id": "4ca5970dea480b08707e4c0611b1bca00ac5b6a7f31e4429ff7b7b0164dbc002",
       "category": "Technology",
       "source": "Currents API",
-      "title": "The UK's best Cyber Monday deals on CD players, 4K Blu-ray players, turntables and all things physical media",
-      "hook": "The UK's best Cyber Monday deals on CD players, 4K Blu-ray players, turntables and all things physical media",
+      "title": "Every Ring deal on Amazon worth knowing about before discounts end at midnight",
+      "hook": "Every Ring deal on Amazon worth knowing about before discounts end at midnight",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://cdn.mos.cms.futurecdn.net/LiioxwBtTL9H5wjMcGujE5-2560-80.jpg",
-      "full_article_url": "https://www.t3.com/live/news/best-uk-cyber-monday-deals-cds-4k-blu-ray-players-29-11-2026",
-      "published_at": "2026-11-29 09:06:58 +0000",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/RSDXyeoFuaMmsjF6wyJtqe-1775-80.jpg",
+      "full_article_url": "https://www.t3.com/home-living/smart-home/every-ring-deal-on-amazon-worth-knowing-about-before-discounts-end-at-midnight",
+      "published_at": "2026-11-30 11:00:00 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "7288fef1b774e40c72db80e27dc423df7d5cc5da099d2d66dd152e10a6a1f426",
+      "id": "f32f53e8c4b08044fa4ba80302f04a99f10850e2b90beb3a5c03218943abfdd1",
       "category": "Technology",
       "source": "Currents API",
-      "title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones again",
-      "hook": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones again",
+      "title": "AI-Linked Attack on College Board Disrupts Financial Aid Applications",
+      "hook": "AI-Linked Attack on College Board Disrupts Financial Aid Applications",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://assets.infosecurity-magazine.com/webpage/og/ca84c659-4207-4232-a75e-448a388d3d5d.jpg",
+      "full_article_url": "https://www.infosecurity-magazine.com/news/ai-attack-college-board-financial/",
+      "published_at": "2026-11-30 11:00:00 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "106a372c6eca9fc16808c4913f2ea068b4f8318ee896e46d8a264288dad26af0",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "Open-source AI sees major ally restored with Jensen Huang comeback",
+      "hook": "Open-source AI sees major ally restored with Jensen Huang comeback",
       "bullets": [
         "See full article for details",
         "Link below"
@@ -104,71 +182,89 @@
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
       "image_url": null,
-      "full_article_url": "https://www.keloland.com/news/national-world-news/ap-russian-attacks-kill-at-least-3-in-ukraine-as-moscow-says-it-downed-over-1000-drones-again/",
-      "published_at": "2026-11-29 09:05:57 +0000",
+      "full_article_url": "https://thehill.com/policy/technology/6243648-huang-return-ai-open-source-advocacy/",
+      "published_at": "2026-11-30 11:00:00 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "05cecaf011185fdaa2aa4144d42858d3b31ebc80308b548c26ff2dce3c24cef3",
+      "id": "f3a209efd3e87deda606c692ecf66e56289c208c1e7d00a5ee59fcf927e2e925",
       "category": "Technology",
       "source": "Currents API",
-      "title": "Best Apple deals Cyber Monday LIVE: iPads, AirPods, MacBooks and more",
-      "hook": "Best Apple deals Cyber Monday LIVE: iPads, AirPods, MacBooks and more",
+      "title": "Eskom has 5GW of surplus power it can't sell",
+      "hook": "Eskom has 5GW of surplus power it can't sell",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://cdn.mos.cms.futurecdn.net/hxvXY2faB3QmSs9UTy2QAS-1920-80.jpg",
-      "full_article_url": "https://www.t3.com/live/news/best-apple-cyber-monday-deals-uk-29-11-2026",
-      "published_at": "2026-11-29 09:05:06 +0000",
+      "image_url": "https://techcentral.co.za/wp-content/uploads/2026/11/electricity-1500-800.jpg",
+      "full_article_url": "https://techcentral.co.za/eskom-sales-slump-power-surplus/288870/",
+      "published_at": "2026-11-30 10:54:59 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "b6cd1b12246702007a45ff819c3c495196d8e5f6fc79801e4742c2c60d4cfd63",
+      "id": "e32fa67fb78e616b575ec31a0265e96b63a0624c07cffa206d26749b043a57f8",
       "category": "Technology",
       "source": "Currents API",
-      "title": "Speeddrive: Fully equipped e-bike with Bosch Performance Line SX weighs under 18 kg",
-      "hook": "Speeddrive: Fully equipped e-bike with Bosch Performance Line SX weighs under 18 kg",
+      "title": "James Russell Dies At 95: How His Invention Paved The Way For CDs, DVDs And Blu-ray Discs?",
+      "hook": "James Russell Dies At 95: How His Invention Paved The Way For CDs, DVDs And Blu-ray Discs?",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Speeddrive-R1000-D-EQ.jpg",
-      "full_article_url": "https://www.notebookcheck.net/Speeddrive-Fully-equipped-e-bike-with-Bosch-Performance-Line-SX-weighs-under-18-kg.1462785.0.html",
-      "published_at": "2026-11-29 09:05:00 +0000",
+      "image_url": "https://sm.mashable.com/mashable_in/seo/default/z3wq-2026-11-30t161133804_jmp2.jpg",
+      "full_article_url": "https://in.mashable.com/tech/116735/james-russell-dies-at-95-how-his-invention-paved-the-way-for-cds-dvds-and-blu-ray-discs",
+      "published_at": "2026-11-30 10:51:10 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "abe269a112c5533e81e308df89e35e6de6cd2a89354269f196e1ce13881c6acf",
+      "id": "90f6c0d3c68ce726a2b4d378df417975abed1184f3d3a7532a9dc65667e5473f",
       "category": "Technology",
       "source": "Currents API",
-      "title": "How to watch Everton vs Liverpool: Live streams, TV channels & kick-off time for Premier League 2026/27 fixture",
-      "hook": "How to watch Everton vs Liverpool: Live streams, TV channels & kick-off time for Premier League 2026/27 fixture",
+      "title": "AirPods Cyber Monday deals: huge savings still live on AirPods Pro 3, AirPods Max 2 and more",
+      "hook": "AirPods Cyber Monday deals: huge savings still live on AirPods Pro 3, AirPods Max 2 and more",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://cdn.mos.cms.futurecdn.net/euVicSFRhii9sPUzXH8Nda-819-80.jpg",
-      "full_article_url": "https://www.techradar.com/entertainment/football/everton-vs-liverpool-premier-league-2026-27",
-      "published_at": "2026-11-29 09:00:00 +0000",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/bRqxGNdTVBJchDTuaFCWX7-1920-80.jpg",
+      "full_article_url": "https://www.techradar.com/audio/earbuds-airpods/airpods-cyber-monday-deals-2026-nov-30",
+      "published_at": "2026-11-30 10:48:31 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "ebaaa6641c8c1724bec7ae32e00a58a315285a05aa5aeb13914a25948c14c090",
+      "id": "8e202a2acc31edc40c825786453027c5246d3bfc14ef7acc5690e6c9fb3266d7",
       "category": "Technology",
       "source": "Currents API",
-      "title": "Israel shoots and kills Palestinian man in the occupied West Bank, and other Mideast news",
-      "hook": "Israel shoots and kills Palestinian man in the occupied West Bank, and other Mideast news",
+      "title": "AI needs to show its work before it can fix vulnerabilities",
+      "hook": "AI needs to show its work before it can fix vulnerabilities",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://cdn.mos.cms.futurecdn.net/Thi6y93AMWrCXJAEiHDQbL-2560-80.jpg",
+      "full_article_url": "https://www.techradar.com/pro/ai-needs-to-show-its-work-before-it-can-fix-vulnerabilities",
+      "published_at": "2026-11-30 10:40:02 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "8b63fb0e98b3bc60e88b823c8690ecb113a69389e0c34f9a30c6db2068936639",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "Freeze-dried poutine headed for International Space Station",
+      "hook": "Freeze-dried poutine headed for International Space Station",
       "bullets": [
         "See full article for details",
         "Link below"
@@ -176,17 +272,107 @@
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
       "image_url": null,
-      "full_article_url": "https://www.keloland.com/news/national-world-news/ap-israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
-      "published_at": "2026-11-29 08:52:19 +0000",
+      "full_article_url": "https://phys.org/news/2026-11-dried-poutine-international-space-station.html",
+      "published_at": "2026-11-30 10:40:01 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "fe606b1e2f16755f7e7395713b0c5eaba75794990cb97fe5a776c46e81f742b3",
+      "id": "c65262ab1bb3c8682110125359f04debd9ef0f88ce6dee9a661f281ffaa3d62d",
       "category": "Technology",
       "source": "Currents API",
-      "title": "Pakistan will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-      "hook": "Pakistan will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "title": "WhatsApp Travel eSIM Explained: How Users Can Purchase, Install and Manage Data Plans",
+      "hook": "WhatsApp Travel eSIM Explained: How Users Can Purchase, Install and Manage Data Plans",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://sm.mashable.com/mashable_in/seo/default/whatsapp-mash_v6dn.jpg",
+      "full_article_url": "https://in.mashable.com/tech/116739/whatsapp-travel-esim-explained-how-users-can-purchase-install-and-manage-data-plans",
+      "published_at": "2026-11-30 10:37:18 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "b4cbd8a29370be245aad2a036bcdbb32e067bf961e0f4cd826bf34e957efb34d",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "Grand Theft Auto VI Hits 120 FPS on PS5 Pro With Frame Generation, Yet It's NVIDIA DLSS 5 That Makes the Game Feel Like Real Life",
+      "hook": "Grand Theft Auto VI Hits 120 FPS on PS5 Pro With Frame Generation, Yet It's NVIDIA DLSS 5 That Makes the Game Feel Like Real Life",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Grand-Theft-Auto-VI-NVIDIA-DLSS-5-First-Person-1920x1072.jpg",
+      "full_article_url": "https://wccftech.com/grand-theft-auto-vi-120-fps-ps5-pro-nvidia-dlss-5/",
+      "published_at": "2026-11-30 10:36:40 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "75bf0f01c8cf6a7633af83db37ec5a884db79e16bcdb16b966a074fa337e7e16",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "Ex-OpenAI Researcher Calls Prepping For An AI Crash \"So Stupid,\" Warns Superintelligence Will Even Reach Montana — And Reveals Half Of OpenAI And Anthropic Staff Are Dating Each Other",
+      "hook": "Ex-OpenAI Researcher Calls Prepping For An AI Crash \"So Stupid,\" Warns Superintelligence Will Even Reach Montana — And Reveals Half Of OpenAI And Anthropic Staff Are Dating Each Other",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Will-DePue-OpenAI-1-1-1920x845.jpg",
+      "full_article_url": "https://wccftech.com/ex-openai-researcher-calls-prepping-for-an-ai-crash-so-stupid-warns-superintelligence-will-even-reach-montana-and-reveals-half-of-openai-and-anthropic-staff-are-dating-each-other/",
+      "published_at": "2026-11-30 10:36:25 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "2afdcfb18d7803f4824e7fa4e57355450c766f6325c54e46510f23d54e7ea21e",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "These Are the Best Tech Deals to Shop This Cyber Monday",
+      "hook": "These Are the Best Tech Deals to Shop This Cyber Monday",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://media.wired.com/photos/6b0784832e9a38bd4c1cef5d/191:100/w_1280,c_limit/The-Best-Black-Friday-Tech-Deals.jpg",
+      "full_article_url": "https://www.wired.com/story/best-cyber-monday-tech-deals-11-29-26/",
+      "published_at": "2026-11-30 10:33:09 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "b5c3b7dc9a674008b85b344a79712903114f0a80b9b9cbb60e9f2982ab49948f",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "Qualcomm to reportedly drop LPDDR6 support in next Snapdragon flagship",
+      "hook": "Qualcomm to reportedly drop LPDDR6 support in next Snapdragon flagship",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://fdn.gsmarena.com/imgroot/news/26/11/snapdragon-lpddr6/-952x498w6/gsmarena_000.jpg",
+      "full_article_url": "https://www.gsmarena.com/qualcomm_to_reportedly_drop_lpddr6_support_in_next_snapdragon_flagship-news-75691.php",
+      "published_at": "2026-11-30 10:32:02 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "8231603906c59227851af56adabde91600fd587d26e48a39517da524cfee501c",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "Smartest AI Won’t Win. Cheapest Tokens Will. See Grok 4.8",
+      "hook": "Smartest AI Won’t Win. Cheapest Tokens Will. See Grok 4.8",
       "bullets": [
         "See full article for details",
         "Link below"
@@ -194,143 +380,53 @@
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
       "image_url": null,
-      "full_article_url": "https://www.keloland.com/news/national-world-news/ap-pakistan-will-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks/",
-      "published_at": "2026-11-29 08:51:22 +0000",
+      "full_article_url": "https://www.nextbigfuture.com/2026/11/smartest-ai-wont-win-cheapest-tokens-will-see-grok-4-8.html",
+      "published_at": "2026-11-30 10:30:32 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "cdc3da609a9bffd43658c653f6dcc109367f9dc92e2c74acd58fb5c5a859dfd0",
+      "id": "eaed2f3179c235e84f2765fb73e8e853028d6bcc3ac0f931a6a0f9e02b723a80",
       "category": "Technology",
       "source": "Currents API",
-      "title": "Xiaomi reportedly working on a compact OLED tablet to rival the new Apple iPad Mini (2026)",
-      "hook": "Xiaomi reportedly working on a compact OLED tablet to rival the new Apple iPad Mini (2026)",
+      "title": "Add Almost Anything to Your Apple Wallet or Google Wallet",
+      "hook": "Add Almost Anything to Your Apple Wallet or Google Wallet",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/xiaomi-pad-mini-1.jpg",
-      "full_article_url": "https://www.notebookcheck.net/Xiaomi-reportedly-working-on-a-compact-OLED-tablet-to-rival-the-new-Apple-iPad-Mini-2026.1462652.0.html",
-      "published_at": "2026-11-29 08:36:00 +0000",
+      "image_url": "https://media.wired.com/photos/6b05b90a537ea9583b165f2e/191:100/w_1280,c_limit/112426-Add%20Anything%20E%20Wallet.jpg",
+      "full_article_url": "https://www.wired.com/story/add-almost-anything-to-your-apple-wallet-or-google-wallet/",
+      "published_at": "2026-11-30 10:30:00 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "78f56395b5659524c23ab2a6268e767bb7e0057085bf254741c1af44dd5afdc3",
+      "id": "e35e51c8bb559ce44bac0306f597675d28b0f2dae61397a5d31b345fc55cfb39",
       "category": "Technology",
       "source": "Currents API",
-      "title": "Exploit for quarry",
-      "hook": "Exploit for quarry",
+      "title": "OnePlus Turbo 6Xs Launched With 7,000mAh Battery And 50MP Camera: Here's What It Offers",
+      "hook": "OnePlus Turbo 6Xs Launched With 7,000mAh Battery And 50MP Camera: Here's What It Offers",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://sploitus.com/static/images/ui/logo.png",
-      "full_article_url": "https://sploitus.com/exploit?id=DBDED9E3-AADA-5085-B8B6-E97A582201E4",
-      "published_at": "2026-11-29 08:30:07 +0000",
+      "image_url": "https://sm.mashable.com/mashable_in/seo/default/oneplus-x7_zpks.jpg",
+      "full_article_url": "https://in.mashable.com/tech/116738/oneplus-turbo-6xs-launched-with-7000mah-battery-and-50mp-camera-heres-what-it-offers",
+      "published_at": "2026-11-30 10:28:49 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "fc136d65af273b4743ddd4e8b7f0b7d3a1fc414dab2454e10e3c613a55c54838",
+      "id": "b8ea8978eed18770d2fff7259af8a1434f967580b2efd3cdc973d289c2d5f95d",
       "category": "Technology",
       "source": "Currents API",
-      "title": "Fake Claude Code skills install a Windows password stealer",
-      "hook": "Fake Claude Code skills install a Windows password stealer",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/claude-code-skills-trojaner-pexels-574069.jpg",
-      "full_article_url": "https://www.notebookcheck.net/Fake-Claude-Code-skills-install-a-Windows-password-stealer.1462721.0.html",
-      "published_at": "2026-11-29 08:25:00 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "f50a6c6c9f24d1f0e34c71ae261176fc41ed6a6c36608933807c0be9234215f9",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "This iPhone Duo rival will give the Samsung Galaxy Z Fold 9 a run for its money",
-      "hook": "This iPhone Duo rival will give the Samsung Galaxy Z Fold 9 a run for its money",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Honor-Magic-V7-Launchtermin-Specs-und-Faltenfrei.jpg",
-      "full_article_url": "https://www.notebookcheck.net/This-iPhone-Duo-rival-will-give-the-Samsung-Galaxy-Z-Fold-9-a-run-for-its-money.1462709.0.html",
-      "published_at": "2026-11-29 08:25:00 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "8a4810a4724d9c9d02da6715a1f177cde53f68aeab9e5bb0cce06715d72aa4b4",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "The Reatan A8 is the cheapest gaming mini PC you can buy for Black Friday",
-      "hook": "The Reatan A8 is the cheapest gaming mini PC you can buy for Black Friday",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://cdn.mos.cms.futurecdn.net/yy8U3WHfq3eioicB5G67xV-1364-80.jpg",
-      "full_article_url": "https://www.techradar.com/pro/reatans-a8-mini-pc-packs-a-ryzen-7-8745hs-1tb-of-storage-and-an-oculink-port-for-external-graphics-all-for-gbp499-99-a-gbp100-saving-this-black-friday",
-      "published_at": "2026-11-29 08:20:00 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "cdea294f422d05e67b900b10e535141e2efa7831b94e9bbb8c6a7c5524cabe18",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "IMG Free Toolkit – Free Online Image Tools",
-      "hook": "IMG Free Toolkit – Free Online Image Tools",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://www.imgfreetoolkit.com/og-image.png",
-      "full_article_url": "https://www.imgfreetoolkit.com",
-      "published_at": "2026-11-29 08:17:29 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "aaf970a974179df853c55bfac6193325424fc276a3e4f4267d2eb149d895c610",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "Beach Boys co-founder Mike Love dies at 85",
-      "hook": "Beach Boys co-founder Mike Love dies at 85",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://images.euronews.com/articles/stories/10/01/28/37/1200x675_cmsv2_92f926f0-7799-5041-b5d8-aeb8d03ee7a1-10012837.jpg",
-      "full_article_url": "https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85",
-      "published_at": "2026-11-29 08:10:55 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "9165331790fef7997dd8d866b02bbba8e64d71696cb9fbd51f0e19dc0d9d8e08",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "Spaniards vote in an election dominated by housing issues and potential far-right gains",
-      "hook": "Spaniards vote in an election dominated by housing issues and potential far-right gains",
+      "title": "Principal's Shah Says Keep AI Exposure, Brace for Volatility",
+      "hook": "Principal's Shah Says Keep AI Exposure, Brace for Volatility",
       "bullets": [
         "See full article for details",
         "Link below"
@@ -338,53 +434,35 @@
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
       "image_url": null,
-      "full_article_url": "https://www.keloland.com/news/national-world-news/ap-spaniards-vote-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains/",
-      "published_at": "2026-11-29 08:10:49 +0000",
+      "full_article_url": "https://www.bloomberg.com/news/videos/2026-11-30/principal-s-shah-keep-ai-exposure-brace-for-volatility-video",
+      "published_at": "2026-11-30 10:23:58 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "e3d811c50a809a6ec11b653ab6f7bf18a5ae4668d9a364579d838b168e7095a6",
+      "id": "7694fe7be302a93b45ca1a4fdd8b568e410b268bba59e6f3dc4261a9b19247fd",
       "category": "Technology",
       "source": "Currents API",
-      "title": "Japanese brand releases sub-1 kg laptops with up to 32 GB RAM, 1 TB SSD and Intel Wildcat Lake processors",
-      "hook": "Japanese brand releases sub-1 kg laptops with up to 32 GB RAM, 1 TB SSD and Intel Wildcat Lake processors",
+      "title": "Snap up these Pixel accessory deals while there's still time",
+      "hook": "Snap up these Pixel accessory deals while there's still time",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/new-vaio-s13-pro-pg-laptops.png",
-      "full_article_url": "https://www.notebookcheck.net/Japanese-brand-releases-sub-1-kg-laptops-with-up-to-32-GB-RAM-1-TB-SSD-and-Intel-Wildcat-Lake-processors.1462651.0.html",
-      "published_at": "2026-11-29 08:08:00 +0000",
+      "image_url": "https://www.techadvisor.com/wp-content/uploads/2026/11/3297311-0-69959900-1795621642-Best-Google-Pixel-Accessory-Deals-Black-Friday-2026.png?w=1024",
+      "full_article_url": "https://www.techadvisor.com/article/3297311/unmissable-cyber-monday-deals-for-google-pixel-phone-owners.html",
+      "published_at": "2026-11-30 10:18:14 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "94e96979e15b168e7e2e23c76c148b37eed54794a4da06c2549cca9672e40822",
+      "id": "014cb20d92159ab6099adb5d2df572b5b77698b482dd849b0b3a754d3a75a080",
       "category": "Business",
       "source": "Currents API",
-      "title": "After an 81.6% crash, brokers forecast a spectacular recovery! So could this be one of the best FTSE 250 shares to buy now?",
-      "hook": "After an 81.6% crash, brokers forecast a spectacular recovery! So could this be one of the best FTSE 250 shares to buy now?",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://www.twelfthmagpie.com/wp-content/uploads/2025/01/Growth-And-Income-1200x675.jpg",
-      "full_article_url": "https://www.twelfthmagpie.com/2026/11/29/after-an-81-6-crash-brokers-forecast-a-spectacular-recovery-so-could-this-be-one-of-the-best-ftse-250-shares-to-buy-now/",
-      "published_at": "2026-11-29 09:38:00 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "b2ac51d1df9ee57f9022931a1a9ac7de3f3dd189d2604a09ba88a1c13c1d2844",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "EXCLUSIVE: MA’AM Energy, FCCPC ‘clash in court’ over Geregu ‘transaction’ probe",
-      "hook": "EXCLUSIVE: MA’AM Energy, FCCPC ‘clash in court’ over Geregu ‘transaction’ probe",
+      "title": "Poor project economics threaten housing delivery in Nigeria, says expert",
+      "hook": "Poor project economics threaten housing delivery in Nigeria, says expert",
       "bullets": [
         "See full article for details",
         "Link below"
@@ -392,143 +470,53 @@
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
       "image_url": null,
-      "full_article_url": "https://nairametrics.com/?p=557673",
-      "published_at": "2026-11-29 09:37:44 +0000",
+      "full_article_url": "https://nairametrics.com/?p=557813",
+      "published_at": "2026-11-30 11:05:45 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "d5edd636a6d3040811809028f91f347f32dedde202e6dea525bb2c759393d287",
+      "id": "104786496601a9b4e0aa14436a3de1c7c3ecdffeac638246b936aee0f3905e4c",
       "category": "Business",
       "source": "Currents API",
-      "title": "India to weigh political costs before taking call on US trade deal",
-      "hook": "India to weigh political costs before taking call on US trade deal",
+      "title": "Memory Price Drop Weighs on Samsung, SK hynix",
+      "hook": "Memory Price Drop Weighs on Samsung, SK hynix",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://bl-i.thgim.com/public/incoming/3h2p41/article71751911.ece/alternates/LANDSCAPE_1200/Trade-pact_-US-GBJGPV91N.4.jpg.jpg",
-      "full_article_url": "https://www.thehindubusinessline.com/economy/india-to-weigh-political-costs-before-taking-call-on-us-trade-deal/article71757297.ece",
-      "published_at": "2026-11-29 09:20:54 +0000",
+      "image_url": "https://www.businesskorea.co.kr/news/thumbnail/202611/282538_290543_3134_v150.jpg",
+      "full_article_url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282538",
+      "published_at": "2026-11-30 11:03:13 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "36a909d7bcd0263d49debdce27d1735f5faeaae7eb6b5fbbf7007c0fe82ce7e2",
+      "id": "3125dc58741bfd83e40019865357b0af95dfb3db45be689386053d3c2e59203f",
       "category": "Business",
       "source": "Currents API",
-      "title": "BSE, NSE fine JSW Dulux ₹5.8 lakh over alleged non-compliance with board composition rules",
-      "hook": "BSE, NSE fine JSW Dulux ₹5.8 lakh over alleged non-compliance with board composition rules",
+      "title": "Indian Economy Grows At 7.9% In July-September 2026 Quarter, Beats Estimates",
+      "hook": "Indian Economy Grows At 7.9% In July-September 2026 Quarter, Beats Estimates",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://bl-i.thgim.com/public/incoming/ygx3fb/article71757304.ece/alternates/LANDSCAPE_1200/2025-07-22T101436Z_767059676_RC20B8AU5V8K_RTRMADP_3_AKZO-NOBEL-DIVESTITURE-ASIA.JPG",
-      "full_article_url": "https://www.thehindubusinessline.com/markets/bse-nse-fine-jsw-dulux-58-lakh-over-alleged-non-compliance-with-board-composition-rules/article71757296.ece",
-      "published_at": "2026-11-29 09:18:28 +0000",
+      "image_url": "https://images.news18.com/ibnlive/uploads/2025/11/q2-gdp-growth-data-india-2025-11-6404a83124101da867620dd71688c7ad-16x9.jpg",
+      "full_article_url": "https://www.news18.com/business/economy/q2-gdp-indian-economy-grows-at-7-9-in-july-september-2026-quarter-beats-rbi-projections-10446716.html",
+      "published_at": "2026-11-30 11:01:46 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "344f64e425b0061b2686a93a746f7350af4834b821da262440e8fcc4daeb4c81",
+      "id": "760487aa46c40a1c545c79ff6fbcae912ec531e03d40c1c733edf52e14fbb953",
       "category": "Business",
       "source": "Currents API",
-      "title": "Down 69%, is this growth stock a screaming buy?",
-      "hook": "Down 69%, is this growth stock a screaming buy?",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://www.twelfthmagpie.com/wp-content/uploads/2024/03/Buy-button-1200x675.jpg",
-      "full_article_url": "https://www.twelfthmagpie.com/2026/11/29/down-69-is-this-growth-stock-a-screaming-buy/",
-      "published_at": "2026-11-29 09:07:38 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "576d5c55d971e1c088c504a696768359c7fc3a09ad465f5826d5c7a91eeab5a2",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Forget Anthropic! This UK stock from the FTSE 100 is tipped to rise 39% in a year!",
-      "hook": "Forget Anthropic! This UK stock from the FTSE 100 is tipped to rise 39% in a year!",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2113442630-1200x675.jpeg",
-      "full_article_url": "https://www.twelfthmagpie.com/2026/11/29/forget-anthropic-this-uk-stock-from-the-ftse-100-is-tipped-to-rise-39-in-a-year/",
-      "published_at": "2026-11-29 09:05:48 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "e9789f8c2747998cd917c01c9fc6edfaf112a5d39efe8c0beb3d8145fe1dfb67",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Are these among the UK stocks to buy in December? These analysts think so!",
-      "hook": "Are these among the UK stocks to buy in December? These analysts think so!",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://www.twelfthmagpie.com/wp-content/uploads/2024/03/Buy-button-1200x675.jpg",
-      "full_article_url": "https://www.twelfthmagpie.com/2026/11/29/are-these-among-the-uk-stocks-to-buy-in-december-these-analysts-think-so/",
-      "published_at": "2026-11-29 09:00:00 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "ec6811a09378ee05ecbca6a04df78f929b8e2743de27685693a190bdb360a955",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Vedanta Resources profit jumps nearly fourfold to $2,139 million in Apr-Sep period",
-      "hook": "Vedanta Resources profit jumps nearly fourfold to $2,139 million in Apr-Sep period",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://bl-i.thgim.com/public/incoming/8qwgdc/article71757278.ece/alternates/LANDSCAPE_1200/2018-07-27T114119Z_1720551104_RC1F9E152B70_RTRMADP_3_ANGLO-VEDANTA.JPG",
-      "full_article_url": "https://www.thehindubusinessline.com/companies/vedanta-resources-profit-jumps-nearly-fourfold-to-2139-million-in-apr-sep-period/article71757263.ece",
-      "published_at": "2026-11-29 08:58:40 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "bf48fc99c2a12d3a60da86cd4e6b38223a31b4b176f7e9ab4a5307fe1d1fa9a0",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Is your money in danger? The new threat troubling banks | The Jerusalem Post",
-      "hook": "Is your money in danger? The new threat troubling banks | The Jerusalem Post",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/748341",
-      "full_article_url": "https://www.jpost.com/business-and-innovation/banking-and-finance/article-916432",
-      "published_at": "2026-11-29 08:49:40 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "0518d4bbc096376d084db61b456c713bdd708f78d0b299ce57fa4e533331de66",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Indian refiners lock in tankers as freight volatility raises crude import costs",
-      "hook": "Indian refiners lock in tankers as freight volatility raises crude import costs",
+      "title": "Houston one of several Texas cities with high rates of unsuccessful home loan applications",
+      "hook": "Houston one of several Texas cities with high rates of unsuccessful home loan applications",
       "bullets": [
         "See full article for details",
         "Link below"
@@ -536,17 +524,17 @@
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
       "image_url": null,
-      "full_article_url": "https://www.businesstimes.com.sg/international/asean/indian-refiners-lock-tankers-freight-volatility-raises-crude-import-costs",
-      "published_at": "2026-11-29 08:46:22 +0000",
+      "full_article_url": "https://www.bizjournals.com/houston/news/2026/11/30/home-purchase-loan-applications-mortgages-demand.html?ana=brss_1566",
+      "published_at": "2026-11-30 11:00:00 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "c52acda9ca2774b4d6b5b3daf7a580a5bacef71e8dcef652ec6aca22a3e73f13",
+      "id": "05467f392e365e31c1e63a946fe061df50a8241aa07e911edbd1133fb0e78551",
       "category": "Business",
       "source": "Currents API",
-      "title": "Ruto faces double headache as the shilling and forex reserves take dip",
-      "hook": "Ruto faces double headache as the shilling and forex reserves take dip",
+      "title": "KKR bids for Japan's CoCo Ichibanya at 39% premium",
+      "hook": "KKR bids for Japan's CoCo Ichibanya at 39% premium",
       "bullets": [
         "See full article for details",
         "Link below"
@@ -554,197 +542,35 @@
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
       "image_url": null,
-      "full_article_url": "https://www.standardmedia.co.ke/business/article/2001563287/ruto-faces-double-headache-as-the-shilling-and-forex-reserves-take-dip",
-      "published_at": "2026-11-29 08:44:00 +0000",
+      "full_article_url": "https://seekingalpha.com/news/4677217-kkr-bids-for-japans-coco-ichibanya-at-39-premium",
+      "published_at": "2026-11-30 10:59:03 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "e2fac0dab5abd918ea524a092375337b827cfe2fdc1fd5f4bf4bbae6d1af87ba",
+      "id": "8e5cb47f6e92dcece243fa6999459f7733c102e82d8cf5345b5fd81626055064",
       "category": "Business",
       "source": "Currents API",
-      "title": "Samsung to Unveil Humanoid Robot at CES as Tesla and Boston Dynamics Face New Rival - SAMSUNG ELECT LTD b",
-      "hook": "Samsung to Unveil Humanoid Robot at CES as Tesla and Boston Dynamics Face New Rival - SAMSUNG ELECT LTD b",
+      "title": "Jake's Motorcars in San Diego, California, Offers Nationwide Home Delivery for Luxury and Exotic Vehicles",
+      "hook": "Jake's Motorcars in San Diego, California, Offers Nationwide Home Delivery for Luxury and Exotic Vehicles",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/11/29/Optimus-Faces-Technical-Hurdles.jpg",
-      "full_article_url": "https://www.benzinga.com/markets/tech/26/11/63689821/samsung-humanoid-robot-ces-debut-robotics-market",
-      "published_at": "2026-11-29 08:43:10 +0000",
+      "image_url": "https://mmx.prnewswire.com/media/MS2044383/Jake-s-Motorcars-Offers-Nationwide-Home-Delivery-for-Luxury-and-Exotic-Vehicles.jpg?id=OA3104823&p=facebook",
+      "full_article_url": "https://www.prnewswire.com/news-releases/jakes-motorcars-in-san-diego-california-offers-nationwide-home-delivery-for-luxury-and-exotic-vehicles-302952410.html",
+      "published_at": "2026-11-30 10:58:00 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "2dafa04be0a7301c915749d1a391014f9ae8aa6d9f58720686dc0682fd201dfc",
+      "id": "aefb55e33dc77791f476e2c03979ac5560cb5e046f428dc095ae6e941dea6b50",
       "category": "Business",
       "source": "Currents API",
-      "title": "Home",
-      "hook": "Home",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://www.twelfthmagpie.com/wp-content/uploads/2026/05/Thumbnail-12M-1200x675.png",
-      "full_article_url": "https://www.twelfthmagpie.com/",
-      "published_at": "2026-11-29 08:37:00 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "c531710ca5cb413b7f73560940f0a1742f1c481362ade8196e65f1ae0637f011",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Yayasan Peneraju targets over 2,000 Bumiputera talents in chip design",
-      "hook": "Yayasan Peneraju targets over 2,000 Bumiputera talents in chip design",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://apicms.thestar.com.my/uploads/images/2026/11/29/4236659.jpeg",
-      "full_article_url": "https://www.thestar.com.my/business/business-news/2026/11/29/yayasan-peneraju-targets-over-2000-bumiputera-talents-in-chip-design",
-      "published_at": "2026-11-29 08:36:56 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "afc0499523f6b7a007e684e4eb972de513ab27d9710ccf6d6971b060176c3f7e",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Ringgit seen remaining soft against US dollar next week",
-      "hook": "Ringgit seen remaining soft against US dollar next week",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://apicms.thestar.com.my/uploads/images/2026/11/29/4236661.jpeg",
-      "full_article_url": "https://www.thestar.com.my/business/business-news/2026/11/29/ringgit-seen-remaining-soft-against-us-dollar-next-week",
-      "published_at": "2026-11-29 08:36:56 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "7fc43c24d9758eccd3195fdc3c5868f0a7a676b44551b3b7d2d882946fdfd942",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Box CEO Aaron Levie Says AI Could Soon Make Researchers 100X More Productive, Accelerating Its Own Evolut",
-      "hook": "Box CEO Aaron Levie Says AI Could Soon Make Researchers 100X More Productive, Accelerating Its Own Evolut",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/11/29/Box-Headquarters-In-Redwood-City--Califo.jpg",
-      "full_article_url": "https://www.benzinga.com/markets/tech/26/11/63689809/box-ceo-warns-ai-could-soon-outperform-human-researchers",
-      "published_at": "2026-11-29 08:36:33 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "65bb84c90821b888ade4789e61ac3e32b24bef79001a0a23d10ea065f1b32e2f",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "AP CM Naidu asks State NDA MPs to reach Delhi ahead of key Bills",
-      "hook": "AP CM Naidu asks State NDA MPs to reach Delhi ahead of key Bills",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://bl-i.thgim.com/public/news/qml09v/article71757221.ece/alternates/LANDSCAPE_1200/APCM-Final.jpeg",
-      "full_article_url": "https://www.thehindubusinessline.com/news/national/ap-cm-naidu-asks-state-nda-mps-to-reach-delhi-ahead-of-key-bills/article71757219.ece",
-      "published_at": "2026-11-29 08:33:37 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "57fcd28e86d4f7bf92f3fc2864972afe0cd7c2d2631f678213790a7f1f3608a7",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Jai Raj Ispat to invest ₹3,378 crore in second phase of Kurnool steel plant",
-      "hook": "Jai Raj Ispat to invest ₹3,378 crore in second phase of Kurnool steel plant",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://bl-i.thgim.com/public/incoming/auvzyb/article71757238.ece/alternates/LANDSCAPE_1200/IMG_21GNRAO-NARA_LOKESH-_2_1_5RDC3BUH.jpg",
-      "full_article_url": "https://www.thehindubusinessline.com/companies/jai-raj-ispat-to-invest-3378-crore-in-second-phase-of-kurnool-steel-plant/article71757209.ece",
-      "published_at": "2026-11-29 08:32:47 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "4fd59a26f2e6700c37f1932b8b572d94da6094c514db0eb4d8616259fd7201a6",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Trump Says SEC's Paul Atkins Will Make 'Super Intelligence' Mandatory, Replacing AI",
-      "hook": "Trump Says SEC's Paul Atkins Will Make 'Super Intelligence' Mandatory, Replacing AI",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/11/29/Former-President-Donald-J--Trump-Arrives.jpg",
-      "full_article_url": "https://www.benzinga.com/news/politics/26/11/63689796/trump-says-secs-paul-atkins-will-make-super-intelligence-mandatory-replacing-ai",
-      "published_at": "2026-11-29 08:32:20 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "28ea7d00ab2d0d61869d87ca9269b19f3030d4a9193a8e58149d8f1edff3a909",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "FC Goa vs Kerala Blasters FC Live Streaming: When And Where To Watch ISL Match On TV, Online?",
-      "hook": "FC Goa vs Kerala Blasters FC Live Streaming: When And Where To Watch ISL Match On TV, Online?",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://c.ndtvimg.com/2026-11/jaincm3_kerela-blasters_625x300_27_November_26.jpg?im=FitAndFill,algorithm=dnn,width=1600,height=900",
-      "full_article_url": "https://www.ndtvprofit.com/sports/fc-goa-vs-kerala-blasters-fc-live-streaming-when-and-where-to-watch-isl-match-on-tv-online-12382561",
-      "published_at": "2026-11-29 08:30:01 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "1dbc1a5c2d91966312afb1eb9229ac37ea120c492729731904120952e3bd5771",
-      "category": "World",
-      "source": "Currents API",
-      "title": "Cosmetic clinics in Turkey luring patients with fake AI photos",
-      "hook": "Cosmetic clinics in Turkey luring patients with fake AI photos",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://static.independent.co.uk/2026/11/12/16/32/32423412121turkeyaibeauty.jpg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-      "full_article_url": "https://www.independent.co.uk/news/world/europe/turkey-cosmetic-clinics-fake-ai-photos-b3068074.html",
-      "published_at": "2026-11-29 09:00:00 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "4e46f50e9478c09b42e8cc6806389f8770fdc84760888b33d062cd53798a6202",
-      "category": "World",
-      "source": "Currents API",
-      "title": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
-      "hook": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
+      "title": "Built for Markets That Never Close: Vermiculus to Power New 24/7 Marketplace with Trading and Clearing",
+      "hook": "Built for Markets That Never Close: Vermiculus to Power New 24/7 Marketplace with Trading and Clearing",
       "bullets": [
         "See full article for details",
         "Link below"
@@ -752,107 +578,17 @@
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
       "image_url": null,
-      "full_article_url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
-      "published_at": "2026-11-29 08:49:35 +0000",
+      "full_article_url": "https://www.prnewswire.com/news-releases/built-for-markets-that-never-close-vermiculus-to-power-new-247-marketplace-with-trading-and-clearing-302952533.html",
+      "published_at": "2026-11-30 10:56:00 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "c91779df384471d24c2441c512c9be2d6ec491b924d66f9885c6feaeaeef67d2",
-      "category": "World",
+      "id": "f09ede5263e3ca127e5224267a4ace4f710f1fe0da66345fe244bca0ffbbe435",
+      "category": "Business",
       "source": "Currents API",
-      "title": "Mapped: UK areas to be lashed with heavy rain as Met Office issues yellow warnings",
-      "hook": "Mapped: UK areas to be lashed with heavy rain as Met Office issues yellow warnings",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://static.independent.co.uk/2026/09/08/09/2293647507..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-      "full_article_url": "https://www.independent.co.uk/news/uk/home-news/met-office-weather-uk-yellow-warning-rain-b3093382.html",
-      "published_at": "2026-11-29 08:37:49 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "0ac143ad8023bc16c5fec8d77417e21b3ca982a81576cb650d22bfe7e942cfdc",
-      "category": "World",
-      "source": "Currents API",
-      "title": "Bizarre beach discovery triggers major hazard response",
-      "hook": "Bizarre beach discovery triggers major hazard response",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://static.ffx.io/images/w_800%2Ch_450%2Cc_fill%2Cg_auto:faces/q_86%2Cf_auto/946b5d19306ec688ccd8aeef0c4b180cba74714f",
-      "full_article_url": "https://www.smh.com.au/national/bizarre-beach-discovery-triggers-major-hazard-response-20261129-p61i9c.html",
-      "published_at": "2026-11-29 08:34:05 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "555d90939f9efd1fe34378415918af53a688c22481e14b49d087a3533e192371",
-      "category": "World",
-      "source": "Currents API",
-      "title": "How your neighbours voted: Inside Labor’s booth-by-booth destruction",
-      "hook": "How your neighbours voted: Inside Labor’s booth-by-booth destruction",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://static.ffx.io/images/$zoom_0.8777933333333333%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_662%2C$y_702/t_crop_custom/q_86%2Cf_auto/9184c30f698630fbcb0dd5af6b026506b0227fc6",
-      "full_article_url": "https://www.smh.com.au/politics/victoria/how-your-neighbours-voted-inside-labor-s-booth-by-booth-destruction-20261129-p61i7l.html",
-      "published_at": "2026-11-29 08:30:00 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "1410c4ad7190152d321ec35e964997d54403934ff6a6e659189b4375e05244e9",
-      "category": "World",
-      "source": "Currents API",
-      "title": "Do you have a ‘doomsday’ plan? A crisis expert outlines four things to consider",
-      "hook": "Do you have a ‘doomsday’ plan? A crisis expert outlines four things to consider",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://static.independent.co.uk/2026/11/16/20/39/iStock-157513038.jpeg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-      "full_article_url": "https://www.independent.co.uk/news/uk/home-news/be-ready-uk-government-stockpile-list-doomsday-b3093379.html",
-      "published_at": "2026-11-29 08:29:27 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "68d520145e621d67c4784be4df01a76b0e3b464daa32e6ffd7562d770d07e4aa",
-      "category": "World",
-      "source": "Currents API",
-      "title": "One killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return",
-      "hook": "One killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://img.etimg.com/thumb/msid-136262910,width-1200,height-900,imgsize-27696,overlay-economictimes/articleshow.jpg",
-      "full_article_url": "https://economictimes.indiatimes.com/news/international/world-news/violent-clashes-in-bangladesh-leave-one-dead-as-former-pm-sheikh-hasina-prepares-for-return-from-exile/articleshow/136262649.cms",
-      "published_at": "2026-11-29 08:27:06 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "5bd1b491cba763037a359efec44ec79ee0f369d4fd6155498107d658cbcbf492",
-      "category": "World",
-      "source": "Currents API",
-      "title": "Four teens killed in horror Queensland crash",
-      "hook": "Four teens killed in horror Queensland crash",
+      "title": "Lululemon founder faces boycott calls over ‘Thai brides’ remark",
+      "hook": "Lululemon founder faces boycott calls over ‘Thai brides’ remark",
       "bullets": [
         "See full article for details",
         "Link below"
@@ -860,17 +596,71 @@
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
       "image_url": null,
-      "full_article_url": "https://www.smh.com.au/national/four-teens-killed-in-horror-queensland-crash-20261129-p61i9b.html",
-      "published_at": "2026-11-29 08:19:35 +0000",
+      "full_article_url": "https://seekingalpha.com/news/4677209-lululemon-founder-faces-boycott-calls-over-thai-brides-remark",
+      "published_at": "2026-11-30 10:55:33 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "d46170c270b51ef638f5ee195440aca949b1e21d1ed91b25a5a59232f2eed419",
-      "category": "World",
+      "id": "a2dba07c158bf26d0790394f53bf692767529c99430a7f0ebde41889d78b2c25",
+      "category": "Business",
       "source": "Currents API",
-      "title": "Beach Boys co-founder Mike Love dies at 85",
-      "hook": "Beach Boys co-founder Mike Love dies at 85",
+      "title": "Southern Palladium targets early development work at Bengwenyama",
+      "hook": "Southern Palladium targets early development work at Bengwenyama",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://www.businessday.co.za/resizer/v2/FT2B5BL7NNJZLEFH5E4BGQOAVY.png?smart=true&auth=7af657f8b1c08cbc499438ca2c3cf07ae0729672b76753384f0d78632824e276&width=1200&height=630",
+      "full_article_url": "https://www.businessday.co.za/companies/2026-11-30-southern-palladium-targets-early-development-work-at-bengwenyama/",
+      "published_at": "2026-11-30 10:46:03 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "74918f8a0f8112d039429e581146e4e04c415d86755399e58770e1bf828f2add",
+      "category": "Business",
+      "source": "Currents API",
+      "title": "Meitav Investment House Announces Immediate Report on Selected Business Data for October 2026",
+      "hook": "Meitav Investment House Announces Immediate Report on Selected Business Data for October 2026",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://mmx.prnewswire.com/media/MS1802884/Meitav-Investment-House-Logo.jpg?id=OA3104952&p=facebook",
+      "full_article_url": "https://www.prnewswire.com/news-releases/meitav-investment-house-announces-immediate-report-on-selected-business-data-for-october-2026-302952526.html",
+      "published_at": "2026-11-30 10:46:00 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "a7df96f4a2bfd9d2dc1ae726cf4c4107485af8d0ab379cb04819dca11f4fc3b5",
+      "category": "Business",
+      "source": "Currents API",
+      "title": "Automated Guided Vehicle Market Size to Reach USD 13.57 Billion by 2034, Exhibiting a CAGR of 10.6% | Fortune Business Insights™",
+      "hook": "Automated Guided Vehicle Market Size to Reach USD 13.57 Billion by 2034, Exhibiting a CAGR of 10.6% | Fortune Business Insights™",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://mmx.prnewswire.com/media/MS1169085/Fortune-Business-Insights-Logo.jpg?id=OA3097912&p=facebook",
+      "full_article_url": "https://www.prnewswire.com/news-releases/automated-guided-vehicle-market-size-to-reach-usd-13-57-billion-by-2034--exhibiting-a-cagr-of-10-6--fortune-business-insights-302952517.html",
+      "published_at": "2026-11-30 10:45:00 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "36f8b8a21938b95cf53dad1dba1456f584916af85324c82410b47834e77fd8b7",
+      "category": "Business",
+      "source": "Currents API",
+      "title": "Standalone Vision Insurance for People with Medicare (2026): Understanding VSP's Routine Eye Care and Eyewear Benefits by Better Business Advice",
+      "hook": "Standalone Vision Insurance for People with Medicare (2026): Understanding VSP's Routine Eye Care and Eyewear Benefits by Better Business Advice",
       "bullets": [
         "See full article for details",
         "Link below"
@@ -878,161 +668,35 @@
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
       "image_url": null,
-      "full_article_url": "https://www.smh.com.au/national/beach-boys-co-founder-mike-love-dies-at-85-20261129-p61i9a.html",
-      "published_at": "2026-11-29 08:14:19 +0000",
+      "full_article_url": "https://www.prnewswire.com/news-releases/standalone-vision-insurance-for-people-with-medicare-2026-understanding-vsps-routine-eye-care-and-eyewear-benefits-by-better-business-advice-302952262.html",
+      "published_at": "2026-11-30 10:45:00 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "1335f882d7fa59f0d0503c855891072307e29005035d9ce2bcb4ad46d28cfb3f",
-      "category": "World",
+      "id": "f9c519bc3141bbcfd070bf98ec79e1348d7f3f8ca2369ca4475ac31e68c2c96b",
+      "category": "Business",
       "source": "Currents API",
-      "title": "Europe spent 10 bln cubic meters of gas over heating season’s month",
-      "hook": "Europe spent 10 bln cubic meters of gas over heating season’s month",
+      "title": "Miami-Based Payabli Co-Founders Selected as Endeavor Entrepreneurs Following International Selection Panel",
+      "hook": "Miami-Based Payabli Co-Founders Selected as Endeavor Entrepreneurs Following International Selection Panel",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261129/1494703.jpg",
-      "full_article_url": "https://tass.com/economy/2226561",
-      "published_at": "2026-11-29 08:14:19 +0000",
+      "image_url": "https://mmx.prnewswire.com/media/MS1835555/Endeavor-Logo-Mark-Black-Teal-Logo.jpg?id=OA3097515&p=facebook",
+      "full_article_url": "https://www.prnewswire.com/news-releases/miami-based-payabli-co-founders-selected-as-endeavor-entrepreneurs-following-international-selection-panel-302950828.html",
+      "published_at": "2026-11-30 10:45:00 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "7f0a4ae36004d7ab8688799f7a50cba5ac36a2e9815a8560a8238118e87458ec",
-      "category": "World",
+      "id": "f68cb4487427bf05e9ded3e7212f6c2b3c533a190336e663612f9c1e15080592",
+      "category": "Business",
       "source": "Currents API",
-      "title": "Beach Boys co-founder Mike Love dies at 85",
-      "hook": "Beach Boys co-founder Mike Love dies at 85",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://newsstatic.rthk.hk/images/mfile_1879655_1_M_20261129160646.jpg",
-      "full_article_url": "https://news.rthk.hk/rthk/en/component/k2/1879655-20261129.htm",
-      "published_at": "2026-11-29 08:06:45 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "8fdef72f42832b332ad1957670e08e6a03639b27e534833cf5fdac007c958103",
-      "category": "World",
-      "source": "Currents API",
-      "title": "Beach Boys co-founder and musician Mike Love dies, aged 85",
-      "hook": "Beach Boys co-founder and musician Mike Love dies, aged 85",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://news24cobalt.24.co.za/resources/02ab-222f629b05eb-0f1cb48e32cb-1000/format/inline/mike_love_beach_boys_afp_.jpeg",
-      "full_article_url": "https://www.news24.com/world/beach-boys-co-founder-and-musician-mike-love-dies-aged-85-20261129-0485",
-      "published_at": "2026-11-29 08:05:30 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "609d51880e1a6762644d457bc9e8b3ecd31c0f0ebc6359a17846cdcc147d5810",
-      "category": "World",
-      "source": "Currents API",
-      "title": "Roast celeriac, potato kugel, Sichuan confit carrots and sprout slaw: Helen Graham’s vegetarian Christmas sides – recipes",
-      "hook": "Roast celeriac, potato kugel, Sichuan confit carrots and sprout slaw: Helen Graham’s vegetarian Christmas sides – recipes",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://i.guim.co.uk/img/media/2a7db255462d168c47499d97c6b76d37568c2ed9/935_168_6483_5188/master/6483.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9b01a19eff6092fc9b100bc137ecf5ed",
-      "full_article_url": "https://www.theguardian.com/food/2026/nov/29/vegetarian-christmas-side-dish-recipes-centrepieces-roast-celeriac-potato-kugel-sichuan-confit-carrots-sprout-slaw-helen-graham",
-      "published_at": "2026-11-29 08:00:04 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "747174c3457a2bba99e71fd26be3a86cfa70ae31f02e4965f07feadeb38928f8",
-      "category": "World",
-      "source": "Currents API",
-      "title": "‘The human in me feels bad’: the over-40s gamers struggling to enjoy GTA VI’s world of crime",
-      "hook": "‘The human in me feels bad’: the over-40s gamers struggling to enjoy GTA VI’s world of crime",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://i.guim.co.uk/img/media/bc005eca93957ea0392a8df09b5e400c8896d140/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=30eac7757d7ae9425867c0b933cd62a2",
-      "full_article_url": "https://www.theguardian.com/games/2026/nov/29/over-40s-gamers-struggling-to-enjoy-gta-vi-world-of-crime",
-      "published_at": "2026-11-29 08:00:03 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "105cc9a5fe5a85f34f8d2b4de3750ca3956f22f1e822bedf9fcc96440a4b5f91",
-      "category": "World",
-      "source": "Currents API",
-      "title": "As an ICU doctor, I deal with life and death every day. Then a phone call one Saturday derailed me",
-      "hook": "As an ICU doctor, I deal with life and death every day. Then a phone call one Saturday derailed me",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://static.ffx.io/images/$zoom_0.2492%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/t_metro_opinion_no_age_social_wm/a86b010d75e2fa04822c241db0b06b81a79cf349",
-      "full_article_url": "https://www.smh.com.au/lifestyle/life-and-relationships/as-an-icu-doctor-i-deal-with-life-and-death-every-day-then-a-phone-call-derailed-me-20261129-p60uuv.html",
-      "published_at": "2026-11-29 08:00:00 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "0ece7656d9ffc8250440e5572bae44930932a67d3e1c8d3c94f6995a879b04cb",
-      "category": "World",
-      "source": "Currents API",
-      "title": "Lego used to be the scrappy underdog of toys. Now, it’s cross-promotional junk",
-      "hook": "Lego used to be the scrappy underdog of toys. Now, it’s cross-promotional junk",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://static.ffx.io/images/$zoom_0.41367187499999997%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_93/t_crop_custom/q_86%2Cf_auto/t_metro_opinion_no_age_social_wm/b654a85c3674a1bb76becf278aa845c341e72909",
-      "full_article_url": "https://www.smh.com.au/culture/art-and-design/lego-used-to-be-the-scrappy-underdog-of-toys-now-it-s-cross-promotional-junk-20261129-p61emd.html",
-      "published_at": "2026-11-29 08:00:00 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "83ed9bd45cf5a56cd09bb26b8275044f12c9d8bc75ca5e38a867e4cbf3c76c2a",
-      "category": "World",
-      "source": "Currents API",
-      "title": "Labor suffered a cataclysmic defeat. The red flags were ignored in an expletive-laden rant",
-      "hook": "Labor suffered a cataclysmic defeat. The red flags were ignored in an expletive-laden rant",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://static.ffx.io/images/$zoom_0.4903%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_16/t_crop_custom/q_86%2Cf_auto/93e49d2cd84f5d04933a243e9a28340b8a871f69e97f232ac5949215e62f7282",
-      "full_article_url": "https://www.smh.com.au/politics/victoria/labor-suffered-a-cataclysmic-defeat-the-red-flags-were-ignored-in-an-expletive-laden-rant-20261129-p61hox.html",
-      "published_at": "2026-11-29 07:56:56 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "b232b33554030c9938a6fe7fbf6bfef8e52637b568a288d49fdde28fcc546fc0",
-      "category": "World",
-      "source": "Currents API",
-      "title": "Bloodbath in Victoria Labor’s worst ever election result",
-      "hook": "Bloodbath in Victoria Labor’s worst ever election result",
+      "title": "Built for Markets That Never Close: Vermiculus to Power New 24/7 Marketplace with Trading and Clearing",
+      "hook": "Built for Markets That Never Close: Vermiculus to Power New 24/7 Marketplace with Trading and Clearing",
       "bullets": [
         "See full article for details",
         "Link below"
@@ -1040,17 +704,17 @@
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
       "image_url": null,
-      "full_article_url": "https://www.smh.com.au/national/bloodbath-in-victoria-labor-s-worst-ever-election-result-20261129-p61i94.html",
-      "published_at": "2026-11-29 07:46:36 +0000",
+      "full_article_url": "https://www.prnewswire.com/news-releases/built-for-markets-that-never-close-vermiculus-to-power-new-247-marketplace-with-trading-and-clearing-302952524.html",
+      "published_at": "2026-11-30 10:44:00 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "f180605e600b0de0fbf455ab9d40eca88615119cc1c3e230201962a7226e737f",
-      "category": "World",
+      "id": "1bb20f479f8f4708d936434af7ffe45bc403f1d360c5c2f3bd52ce0668d814d2",
+      "category": "Business",
       "source": "Currents API",
-      "title": "Victorian votes still being counted as opposition unclear",
-      "hook": "Victorian votes still being counted as opposition unclear",
+      "title": "Weekly Market Pulse: Random Thoughts",
+      "hook": "Weekly Market Pulse: Random Thoughts",
       "bullets": [
         "See full article for details",
         "Link below"
@@ -1058,95 +722,474 @@
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
       "image_url": null,
-      "full_article_url": "https://www.smh.com.au/national/victorian-votes-still-being-counted-as-opposition-unclear-20261129-p61i95.html",
-      "published_at": "2026-11-29 07:45:42 +0000",
+      "full_article_url": "https://seekingalpha.com/article/4973019-weekly-market-pulse-random-thoughts",
+      "published_at": "2026-11-30 10:42:00 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "7f9cfc8b9a69154724b0f50b202be09d3ac5f0eeb2a6bb9f3a273750ea4f95f7",
-      "category": "World",
+      "id": "d650b6603fea11d996818fdc2c26a39e11134583c52b3f1bae588df8b3f01140",
+      "category": "Business",
       "source": "Currents API",
-      "title": "Incoming Victorian premier Jess Wilson hits the ground running",
-      "hook": "Incoming Victorian premier Jess Wilson hits the ground running",
+      "title": "Norway’s wealth fund to oppose Musk’s Tesla pay package",
+      "hook": "Norway’s wealth fund to oppose Musk’s Tesla pay package",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://static.ffx.io/images/w_800%2Ch_450%2Cc_fill%2Cg_auto:faces/q_86%2Cf_auto/4ba483383763d7acf0a4750f260bc46b44bd880e",
-      "full_article_url": "https://www.smh.com.au/national/incoming-victorian-premier-jess-wilson-hits-the-ground-running-20261129-p61i93.html",
-      "published_at": "2026-11-29 07:45:23 +0000",
+      "image_url": null,
+      "full_article_url": "https://seekingalpha.com/news/4677204-norways-wealth-fund-to-oppose-musks-tesla-pay-package",
+      "published_at": "2026-11-30 10:41:32 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "a23d95e35251f3691a9fc873a4e41ddf56d71bb371e1f4935d2686434ccb29ce",
+      "category": "Business",
+      "source": "Currents API",
+      "title": "Ambitions Enterprise Management GAAP EPS of -$0.04, revenue of $5.85M",
+      "hook": "Ambitions Enterprise Management GAAP EPS of -$0.04, revenue of $5.85M",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": null,
+      "full_article_url": "https://seekingalpha.com/news/4677216-ambitions-enterprise-management-gaap-eps-of-004-revenue-of-585m",
+      "published_at": "2026-11-30 10:40:05 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "a7199f435e9ad4b5d3f5fe09c05b70a95a0df44e8e2ee839db8b2413ce36219e",
+      "category": "Business",
+      "source": "Currents API",
+      "title": "India steps up Internet sovereignty push with domestic root server cluster, SSL certification",
+      "hook": "India steps up Internet sovereignty push with domestic root server cluster, SSL certification",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://bl-i.thgim.com/public/news/m9ekh9/article71760709.ece/alternates/LANDSCAPE_1200/DSC_8640.jpeg",
+      "full_article_url": "https://www.thehindubusinessline.com/news/india-steps-up-internet-sovereignty-push-with-domestic-root-server-cluster-ssl-certification/article71760600.ece",
+      "published_at": "2026-11-30 10:39:28 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "44793d8a32b21e32f072fb5841d4c538904c4ee2744c9d87f9c03a0089ab92ba",
+      "category": "World",
+      "source": "Currents API",
+      "title": "French Politician Convicted of Glorifying Terrorism in Social Media Post",
+      "hook": "French Politician Convicted of Glorifying Terrorism in Social Media Post",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": null,
+      "full_article_url": "https://www.nytimes.com/2026/11/30/world/europe/france-rima-hassan.html",
+      "published_at": "2026-11-30 10:54:13 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "71ddffaafd8122c28fcc4e605758c474113b74bf7721200e520fa1553d1497d2",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Pedro Sánchez resigns as leader of Spain’s Socialist Party after election defeat to right-wing parties",
+      "hook": "Pedro Sánchez resigns as leader of Spain’s Socialist Party after election defeat to right-wing parties",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://prod-img.independent.ie/public/incoming/9q4u0e-featureimage.jpg/alternates/SIXTEEN_NINE_1200/featureimage.jpg",
+      "full_article_url": "https://www.independent.ie/world-news/pedro-sanchez-resigns-as-leader-of-spains-socialist-party-after-election-defeat-to-right-wing-parties/a/165289651.html",
+      "published_at": "2026-11-30 10:54:00 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "80ac1243db990ec6bef1d11c1b839b643e57425f83958ac63bdb1e69ae600524",
+      "category": "World",
+      "source": "Currents API",
+      "title": "India’s economy expands 7.9% in the second quarter, beating estimates",
+      "hook": "India’s economy expands 7.9% in the second quarter, beating estimates",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108560539-1796022717058-gettyimages-2303586857-AFP_D48P7FZ.jpeg?v=1796022756&w=1920&h=1080",
+      "full_article_url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+      "published_at": "2026-11-30 10:48:17 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "47c3192b66c66130f0b69c0b47e3a371be6ac88c122f97133c5bb8d06e45b651",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Belarus takes note of EU's confrontational policy toward Russia — defense chief",
+      "hook": "Belarus takes note of EU's confrontational policy toward Russia — defense chief",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+      "full_article_url": "https://tass.com/world/2226943",
+      "published_at": "2026-11-30 10:40:11 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "a163ef0eca0bbf388c70e4abc7506f797aae3951527dc5b4ade82373b45bd611",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Kim Jong Un to hold talks with Xi Jinping during China visit — Chinese Foreign Ministry",
+      "hook": "Kim Jong Un to hold talks with Xi Jinping during China visit — Chinese Foreign Ministry",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+      "full_article_url": "https://tass.com/world/2226939",
+      "published_at": "2026-11-30 10:38:30 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "17f7dcd3b5b9f7cf19f6379a581220dac5303f80f56b679e2ddc4d8d287fefb0",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Kim Jong Un’s First State Visit to China Signals His Growing Clout",
+      "hook": "Kim Jong Un’s First State Visit to China Signals His Growing Clout",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": null,
+      "full_article_url": "https://www.wsj.com/world/asia/kim-jong-uns-first-state-visit-to-china-signals-his-growing-clout-8bce96c8",
+      "published_at": "2026-11-30 10:36:00 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "acbe953a37c93a6914de4b19dec1567ed988f8c4c2e62d671019f8c88b59e301",
+      "category": "World",
+      "source": "Currents API",
+      "title": "US claims of Singapore’s ‘excess capacity’ are misguided and wrong: PM Wong",
+      "hook": "US claims of Singapore’s ‘excess capacity’ are misguided and wrong: PM Wong",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": null,
+      "full_article_url": "https://www.businesstimes.com.sg/international/us-claims-singapores-excess-capacity-are-misguided-and-wrong-pm-wong",
+      "published_at": "2026-11-30 10:35:56 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "8e11ba4e84c4e2942c04115ba9fa5c71f8f775c0bb79a69012d0dfd8f3d37e98",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Singapore to vigorously contest US tariff hike, excess capacity claims ‘misguided and wrong’: PM Wong",
+      "hook": "Singapore to vigorously contest US tariff hike, excess capacity claims ‘misguided and wrong’: PM Wong",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": null,
+      "full_article_url": "https://www.businesstimes.com.sg/international/singapore-vigorously-contest-us-tariff-hike-excess-capacity-claims-misguided-and-wrong-pm-wong",
+      "published_at": "2026-11-30 10:35:56 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "81395b9d5bd64e76f34c3ae320769edcc5316c8aa6b942205380d11c4bd804e8",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Ukraine records 212 incidents at energy facilities over past week",
+      "hook": "Ukraine records 212 incidents at energy facilities over past week",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+      "full_article_url": "https://tass.com/economy/2226937",
+      "published_at": "2026-11-30 10:35:28 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "7029cb13b1713444a4453e67b940c5edc67d5d92c79e8316137d468c94951b23",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Kremlin says people on both sides will suffer over Estonia’s move to close its border with Russia",
+      "hook": "Kremlin says people on both sides will suffer over Estonia’s move to close its border with Russia",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://prod-img.independent.ie/public/incoming/uy4nqr-2026-11-27t084808z-1727959971-rc27woab87r2-rtrmadp-3-ukraine-crisis-russia-estonia-travel.jpg/alternates/SIXTEEN_NINE_1200/2026-11-27T084808Z_1727959971_RC27WOAB87R2_RTRMADP_3_UKRAINE-CRISIS-RUSSIA-ESTONIA-TRAVEL.JPG",
+      "full_article_url": "https://www.independent.ie/world-news/kremlin-says-people-on-both-sides-will-suffer-over-estonias-move-to-close-its-border-with-russia/a/165299527.html",
+      "published_at": "2026-11-30 10:30:00 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "b3cfb9eb3567fba6b1f8161188aee1023785630b062e7c5a532a3be4e64910a5",
+      "category": "World",
+      "source": "Currents API",
+      "title": "‘There’s a lot of nihilism’: debt-laden Derby students fear for their futures",
+      "hook": "‘There’s a lot of nihilism’: debt-laden Derby students fear for their futures",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://i.guim.co.uk/img/media/1b82be909755566626ce8f9bfb298ca3d9ac70f6/1440_0_7200_5760/master/7200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=163bda51c4cd397806ca062f6c660bc8",
+      "full_article_url": "https://www.theguardian.com/education/2026/nov/30/debt-laden-derby-university-students-fear-for-future",
+      "published_at": "2026-11-30 10:28:44 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "6f96681f37a43223bf1a5107e1ebd258b0dd372a32ae2a8af9626898d8f0ef6c",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Vistry shares plunge as housebuilder seeks £500m cash injection",
+      "hook": "Vistry shares plunge as housebuilder seeks £500m cash injection",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://i.guim.co.uk/img/media/0b611444ffa7a021ea55e7086d5277c6559f2841/773_0_4164_3333/master/4164.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=39d1f355c96f39c5525b54eb9cc5b280",
+      "full_article_url": "https://www.theguardian.com/business/2026/nov/30/vistry-shares-housebuilder-cash-injection-ftse-250-loss",
+      "published_at": "2026-11-30 10:28:31 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "fbc84447e39bfa31a29b87eb08c75b60f065f34c36689903d9967a7902866cef",
+      "category": "World",
+      "source": "Currents API",
+      "title": "GOP senator rails against Dem whose family sold Nvidia stock just before scandal",
+      "hook": "GOP senator rails against Dem whose family sold Nvidia stock just before scandal",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://static.independent.co.uk/2026/11/30/09/2026-11-18T164603Z_515101349_RC2FQOA4QVFZ_RTRMADP_3_USA-CONGRESS-DEMOCRATS.JPG?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+      "full_article_url": "https://www.independent.co.uk/news/world/americas/us-politics/ro-khanna-family-trust-nvidia-stock-b3093770.html",
+      "published_at": "2026-11-30 10:27:49 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "ac061e04259a72a80e73792d7f47628c76cc102ca50665fbf877ee04b6099cbe",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Southern California battered by more than 100 violent aftershocks",
+      "hook": "Southern California battered by more than 100 violent aftershocks",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://static.independent.co.uk/2026/11/30/10/2026-11-28T233659Z_1563663748_RC2BXOADYVV1_RTRMADP_3_CALIFORNIA-EARTHQUAKE.JPG?trim=1,0,1,0&width=1200&height=800&crop=1200:800",
+      "full_article_url": "https://www.independent.co.uk/news/world/americas/california-earthquake-aftershocks-manhattan-beach-b3093800.html",
+      "published_at": "2026-11-30 10:27:12 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "8e2c54a73fe0d0b3a5ba7ec147829cc5620ce0eb35eba9b8282f02463d857fd7",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Burnham to face liaison committee as report says tactical voting could deliver 300-seat progressive majority – UK politics live",
+      "hook": "Burnham to face liaison committee as report says tactical voting could deliver 300-seat progressive majority – UK politics live",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://i.guim.co.uk/img/media/3997e4185036c6620eb0e6f8a6b2c73d3e89dda8/249_0_4449_3560/master/4449.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=f847d6980a8a0d8445b29c385a6abec8",
+      "full_article_url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+      "published_at": "2026-11-30 10:26:43 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "2817ff91331899e9da292cfc3c4b2fc8504d0d50d5a0f83de118c1b53b2b7db3",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Live Updates: Iran threatens to inflict \"greatest economic crisis of the century\" if U.S. restarts war",
+      "hook": "Live Updates: Iran threatens to inflict \"greatest economic crisis of the century\" if U.S. restarts war",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/30/6e260d0f-0a3c-44e0-8490-e7b79e67511b/thumbnail/1200x630/1ab191cbbf57f77da50cc181beb64aa6/gettyimages-2279056506-1.jpg",
+      "full_article_url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+      "published_at": "2026-11-30 10:24:51 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "380168b000d1b0b640b6a6ff70fd75474cd6c85b85dd8c3afa8a41bf0c450569",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Russia values ties with North Korea, intends to strengthen them — Kremlin",
+      "hook": "Russia values ties with North Korea, intends to strengthen them — Kremlin",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+      "full_article_url": "https://tass.com/politics/2226933",
+      "published_at": "2026-11-30 10:23:05 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "dfdfe0098a3beb9b9df8c77aefab5c89d88751b821590092e65c7f9c8ac2309d",
+      "category": "World",
+      "source": "Currents API",
+      "title": "El Niño drives drought in Amazon as parts of Europe brace for -15C cold snap",
+      "hook": "El Niño drives drought in Amazon as parts of Europe brace for -15C cold snap",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://i.guim.co.uk/img/media/a03a9d5da14e0d6e58807cfdd21dd330ca07727e/314_0_2835_2268/master/2835.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5bcd4fc8d8566e36cec975f55a008047",
+      "full_article_url": "https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap",
+      "published_at": "2026-11-30 10:22:20 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "1cdb0b3b4a8ade2942f95d88933871cb217837b2582f23e763079a5ca7128679",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Houthis float terms while Saudi-led coalition urges UN-backed truce",
+      "hook": "Houthis float terms while Saudi-led coalition urges UN-backed truce",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/11/30/thumbs/1200x675/472597.jpg",
+      "full_article_url": "https://www.dailysabah.com/world/mid-east/houthis-float-terms-while-saudi-led-coalition-urges-un-backed-truce",
+      "published_at": "2026-11-30 10:19:00 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "6d741b21d1224e3a4a88c3c90db6919c0482e88ec5dc70cd998571a4a2b0fac9",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Treasury yields mixed on final November trading day as markets await jobs data",
+      "hook": "Treasury yields mixed on final November trading day as markets await jobs data",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108326977-1782409896141-gettyimages-2282748529-DONCASTERS_IPO.jpeg?v=1782410075&w=1920&h=1080",
+      "full_article_url": "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html",
+      "published_at": "2026-11-30 10:16:25 +0000",
       "cve_ids": [],
       "saved": false
     }
   ],
   "weekly_recap": {
-    "generated_at": "2026-11-29T09:58:17Z",
+    "generated_at": "2026-11-30T11:11:55Z",
     "title": "Weekly Intelligence & Viral Roundup",
     "period": "Last 7 Days",
     "categories": {
       "Cybersecurity": [
         {
-          "id": "aaa98123dc1c8a555ea114c4c0485bc29e8aa1b736af4aa1f2dc6fa4833fe0e5",
+          "id": "bb42441983ef00012fe2051ef587ec12871eba2a9a22880f6eba8693b1db05e1",
           "category": "Cybersecurity",
-          "source": "SecurityWeek",
-          "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-          "hook": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+          "source": "The Hacker News",
+          "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+          "hook": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
           "bullets": [
             "See full article for details",
             "Link below"
           ],
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
-          "image_url": "https://www.securityweek.com/wp-content/uploads/2024/03/Pentagon.jpeg",
-          "full_article_url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-          "published_at": "2026-11-29T08:30:58Z",
-          "cve_ids": [],
-          "saved": false,
-          "viral_badge": "🔥 Top Cybersecurity Story",
-          "viral_rank": 1,
-          "impact_summary": "Read the full article for context."
-        }
-      ],
-      "Technology": [
-        {
-          "id": "c19a91f6a743f06a70d5a9243403a417b2be0b3087cce05b02992b910aedeee6",
-          "category": "Technology",
-          "source": "Currents API",
-          "title": "Black Friday deals LIVE: The best discounts on sale today, Sunday 29th",
-          "hook": "Black Friday deals LIVE: The best discounts on sale today, Sunday 29th",
-          "bullets": [
-            "See full article for details",
-            "Link below"
+          "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSV7VTLNMK923QJh8PgwDBLvHpDfXp0nPkruTsKNpTxvql17Egs7oaHcn_ULspUPfy0vdzPs3odx69ae4LKf4IlUhZSQMmuWm6rkT48-RcYdSH2ZOJmd0HGAMVjro9ALQH8gBlby1iOSN55mni-mJGsvZ1LdFul6LNe3Lb2y8dmo1WrBL_nAkVbAcZp2GY/s1600/erlang.jpg",
+          "full_article_url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+          "published_at": "2026-11-30T05:46:07Z",
+          "cve_ids": [
+            "CVE-2022-37026",
+            "CVE-2025-32433",
+            "CVE-2026-124286",
+            "CVE-2026-55953",
+            "CVE-2026-89422"
           ],
-          "why_it_matters": "Read the full article for context.",
-          "read_time_sec": 180,
-          "image_url": "https://cdn.mos.cms.futurecdn.net/rWUJw5ehPr2HTbz3ZdiEfX-1920-80.jpg",
-          "full_article_url": "https://www.t3.com/live/news/black-friday-deals-live-best-discounts-today-29-11-26",
-          "published_at": "2026-11-29 09:25:06 +0000",
-          "cve_ids": [],
           "saved": false,
-          "viral_badge": "🔥 Top Technology Story",
+          "viral_badge": "🔥 CVE-2022-37026 Critical",
           "viral_rank": 1,
           "impact_summary": "Read the full article for context."
         },
         {
-          "id": "bdaba2383ab79240175d459e310dffdd3ea52b308a5dd7cd729f5e6f32c189d7",
-          "category": "Technology",
-          "source": "Currents API",
-          "title": "The £300 Asus Vivobook S 16 laptop has a staggeringly long battery life",
-          "hook": "The £300 Asus Vivobook S 16 laptop has a staggeringly long battery life",
+          "id": "6a912a53035ac1605c4b7c06b7d56962e32cfe5fae775cbfc261626003bb50a8",
+          "category": "Cybersecurity",
+          "source": "The Hacker News",
+          "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+          "hook": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
           "bullets": [
             "See full article for details",
             "Link below"
           ],
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
-          "image_url": "https://cdn.mos.cms.futurecdn.net/dLXKis8oHYaeKq5Y5mgv3b-1364-80.jpg",
-          "full_article_url": "https://www.techradar.com/pro/asuss-vivobook-s-16-gives-you-a-snapdragon-x-plus-chip-a-16-10-screen-and-a-battery-rated-for-up-to-27-hours-all-for-gbp299-98-a-gbp100-saving-this-black-friday",
-          "published_at": "2026-11-29 09:15:00 +0000",
+          "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kOAlrNdJPeiYZ8iWNwxba58TktUoF3Ei1ERYUi2vmGcBHdmyaB2FsRHJ0hTkr6DB4ZbMrqK02q-SVbKjpLfunNog-q9O-AXRBuhbOIa4u3p4BXA_9pQt4qZYA9hgc3nxHip1HUIKXaWq7yF7p-6sQ6jYxjYs67wS_CqiGYt4cTP8lr-ZvzFfV5WaMTk/s1600/rubygems.jpg",
+          "full_article_url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+          "published_at": "2026-11-30T10:43:14Z",
           "cve_ids": [],
           "saved": false,
           "viral_badge": "⚡ Viral Discussion",
@@ -1154,20 +1197,85 @@
           "impact_summary": "Read the full article for context."
         },
         {
-          "id": "e53e4ba9992f887dc4fdff363faaa06977cc8b56aedf8aefe5ad6fe368dbb78c",
-          "category": "Technology",
-          "source": "Currents API",
-          "title": "The UK's best streaming deals of Cyber Monday LIVE: Apple TV, Disney+, HBO Max, Paramount+, NOW and more",
-          "hook": "The UK's best streaming deals of Cyber Monday LIVE: Apple TV, Disney+, HBO Max, Paramount+, NOW and more",
+          "id": "f050259bd330d896d46e3a4d7014a05d7ad48136d4fc60cf45691709a64ce81d",
+          "category": "Cybersecurity",
+          "source": "The Hacker News",
+          "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+          "hook": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
           "bullets": [
             "See full article for details",
             "Link below"
           ],
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
-          "image_url": "https://cdn.mos.cms.futurecdn.net/sjTFaQq4rZdPvqPt7f3YxV-2165-80.jpg",
-          "full_article_url": "https://www.t3.com/live/news/best-cyber-monday-streaming-deals-uk-29-11-2026",
-          "published_at": "2026-11-29 09:08:54 +0000",
+          "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdXD_6WFJuQRa-JsiOMUM5sTWr6pK5VGRLdNfvn3leJlrHqI04TAgHA2Y6SuCVKVrGy-rTe83tiaNHAYqfdjjtg6bdHg6e17LIrBqO0ff3nSX3ZHvAYO0msokLYC4neEAO-NWHpoiUUwJkxVdz4JvE1s6uTEd8vmf9Kpesn9DTil5gwMZ8L8LS1jMBnNBH/s1600/android-trojan.jpg",
+          "full_article_url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+          "published_at": "2026-11-30T08:51:11Z",
+          "cve_ids": [],
+          "saved": false,
+          "viral_badge": "📌 High Impact",
+          "viral_rank": 3,
+          "impact_summary": "Read the full article for context."
+        }
+      ],
+      "Technology": [
+        {
+          "id": "0afe061b15a95378852c6839919129986a95aea808aa29a5abd6da4ab1377207",
+          "category": "Technology",
+          "source": "Currents API",
+          "title": "Dyson Cyber Monday deals: there's still time to save on cordless vacuums, Airwrap hair stylers, and HushJet air purifiers",
+          "hook": "Dyson Cyber Monday deals: there's still time to save on cordless vacuums, Airwrap hair stylers, and HushJet air purifiers",
+          "bullets": [
+            "See full article for details",
+            "Link below"
+          ],
+          "why_it_matters": "Read the full article for context.",
+          "read_time_sec": 180,
+          "image_url": "https://cdn.mos.cms.futurecdn.net/yKpj4cMzxZrCt8FGRd5ook-1920-80.jpg",
+          "full_article_url": "https://www.techradar.com/seasonal-sales/dyson-cyber-monday-deals-2026-nov-30",
+          "published_at": "2026-11-30 11:00:30 +0000",
+          "cve_ids": [],
+          "saved": false,
+          "viral_badge": "🔥 Top Technology Story",
+          "viral_rank": 1,
+          "impact_summary": "Read the full article for context."
+        },
+        {
+          "id": "b32da8881f72bc5624255b27ff4acb0621150fef68a4e1917d54a5992c54f11c",
+          "category": "Technology",
+          "source": "Currents API",
+          "title": "Last chance to grab the best Cyber Monday streaming deals from as low as 99 cents — Disney+, Hulu, HBO Max, and more",
+          "hook": "Last chance to grab the best Cyber Monday streaming deals from as low as 99 cents — Disney+, Hulu, HBO Max, and more",
+          "bullets": [
+            "See full article for details",
+            "Link below"
+          ],
+          "why_it_matters": "Read the full article for context.",
+          "read_time_sec": 180,
+          "image_url": "https://cdn.mos.cms.futurecdn.net/cHRqjUSATQGGqQrxAq9xoe-1920-80.jpg",
+          "full_article_url": "https://www.techradar.com/live/news/cyber-monday-streaming-deals-2026-november-30",
+          "published_at": "2026-11-30 11:00:13 +0000",
+          "cve_ids": [],
+          "saved": false,
+          "viral_badge": "⚡ Viral Discussion",
+          "viral_rank": 2,
+          "impact_summary": "Read the full article for context."
+        },
+        {
+          "id": "4ca5970dea480b08707e4c0611b1bca00ac5b6a7f31e4429ff7b7b0164dbc002",
+          "category": "Technology",
+          "source": "Currents API",
+          "title": "Every Ring deal on Amazon worth knowing about before discounts end at midnight",
+          "hook": "Every Ring deal on Amazon worth knowing about before discounts end at midnight",
+          "bullets": [
+            "See full article for details",
+            "Link below"
+          ],
+          "why_it_matters": "Read the full article for context.",
+          "read_time_sec": 180,
+          "image_url": "https://cdn.mos.cms.futurecdn.net/RSDXyeoFuaMmsjF6wyJtqe-1775-80.jpg",
+          "full_article_url": "https://www.t3.com/home-living/smart-home/every-ring-deal-on-amazon-worth-knowing-about-before-discounts-end-at-midnight",
+          "published_at": "2026-11-30 11:00:00 +0000",
           "cve_ids": [],
           "saved": false,
           "viral_badge": "📌 High Impact",
@@ -1177,32 +1285,11 @@
       ],
       "Business": [
         {
-          "id": "94e96979e15b168e7e2e23c76c148b37eed54794a4da06c2549cca9672e40822",
+          "id": "014cb20d92159ab6099adb5d2df572b5b77698b482dd849b0b3a754d3a75a080",
           "category": "Business",
           "source": "Currents API",
-          "title": "After an 81.6% crash, brokers forecast a spectacular recovery! So could this be one of the best FTSE 250 shares to buy now?",
-          "hook": "After an 81.6% crash, brokers forecast a spectacular recovery! So could this be one of the best FTSE 250 shares to buy now?",
-          "bullets": [
-            "See full article for details",
-            "Link below"
-          ],
-          "why_it_matters": "Read the full article for context.",
-          "read_time_sec": 180,
-          "image_url": "https://www.twelfthmagpie.com/wp-content/uploads/2025/01/Growth-And-Income-1200x675.jpg",
-          "full_article_url": "https://www.twelfthmagpie.com/2026/11/29/after-an-81-6-crash-brokers-forecast-a-spectacular-recovery-so-could-this-be-one-of-the-best-ftse-250-shares-to-buy-now/",
-          "published_at": "2026-11-29 09:38:00 +0000",
-          "cve_ids": [],
-          "saved": false,
-          "viral_badge": "🔥 Top Business Story",
-          "viral_rank": 1,
-          "impact_summary": "Read the full article for context."
-        },
-        {
-          "id": "b2ac51d1df9ee57f9022931a1a9ac7de3f3dd189d2604a09ba88a1c13c1d2844",
-          "category": "Business",
-          "source": "Currents API",
-          "title": "EXCLUSIVE: MA’AM Energy, FCCPC ‘clash in court’ over Geregu ‘transaction’ probe",
-          "hook": "EXCLUSIVE: MA’AM Energy, FCCPC ‘clash in court’ over Geregu ‘transaction’ probe",
+          "title": "Poor project economics threaten housing delivery in Nigeria, says expert",
+          "hook": "Poor project economics threaten housing delivery in Nigeria, says expert",
           "bullets": [
             "See full article for details",
             "Link below"
@@ -1210,8 +1297,29 @@
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
           "image_url": null,
-          "full_article_url": "https://nairametrics.com/?p=557673",
-          "published_at": "2026-11-29 09:37:44 +0000",
+          "full_article_url": "https://nairametrics.com/?p=557813",
+          "published_at": "2026-11-30 11:05:45 +0000",
+          "cve_ids": [],
+          "saved": false,
+          "viral_badge": "🔥 Top Business Story",
+          "viral_rank": 1,
+          "impact_summary": "Read the full article for context."
+        },
+        {
+          "id": "104786496601a9b4e0aa14436a3de1c7c3ecdffeac638246b936aee0f3905e4c",
+          "category": "Business",
+          "source": "Currents API",
+          "title": "Memory Price Drop Weighs on Samsung, SK hynix",
+          "hook": "Memory Price Drop Weighs on Samsung, SK hynix",
+          "bullets": [
+            "See full article for details",
+            "Link below"
+          ],
+          "why_it_matters": "Read the full article for context.",
+          "read_time_sec": 180,
+          "image_url": "https://www.businesskorea.co.kr/news/thumbnail/202611/282538_290543_3134_v150.jpg",
+          "full_article_url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282538",
+          "published_at": "2026-11-30 11:03:13 +0000",
           "cve_ids": [],
           "saved": false,
           "viral_badge": "⚡ Viral Discussion",
@@ -1219,20 +1327,20 @@
           "impact_summary": "Read the full article for context."
         },
         {
-          "id": "d5edd636a6d3040811809028f91f347f32dedde202e6dea525bb2c759393d287",
+          "id": "3125dc58741bfd83e40019865357b0af95dfb3db45be689386053d3c2e59203f",
           "category": "Business",
           "source": "Currents API",
-          "title": "India to weigh political costs before taking call on US trade deal",
-          "hook": "India to weigh political costs before taking call on US trade deal",
+          "title": "Indian Economy Grows At 7.9% In July-September 2026 Quarter, Beats Estimates",
+          "hook": "Indian Economy Grows At 7.9% In July-September 2026 Quarter, Beats Estimates",
           "bullets": [
             "See full article for details",
             "Link below"
           ],
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
-          "image_url": "https://bl-i.thgim.com/public/incoming/3h2p41/article71751911.ece/alternates/LANDSCAPE_1200/Trade-pact_-US-GBJGPV91N.4.jpg.jpg",
-          "full_article_url": "https://www.thehindubusinessline.com/economy/india-to-weigh-political-costs-before-taking-call-on-us-trade-deal/article71757297.ece",
-          "published_at": "2026-11-29 09:20:54 +0000",
+          "image_url": "https://images.news18.com/ibnlive/uploads/2025/11/q2-gdp-growth-data-india-2025-11-6404a83124101da867620dd71688c7ad-16x9.jpg",
+          "full_article_url": "https://www.news18.com/business/economy/q2-gdp-indian-economy-grows-at-7-9-in-july-september-2026-quarter-beats-rbi-projections-10446716.html",
+          "published_at": "2026-11-30 11:01:46 +0000",
           "cve_ids": [],
           "saved": false,
           "viral_badge": "📌 High Impact",
@@ -1242,32 +1350,11 @@
       ],
       "World": [
         {
-          "id": "1dbc1a5c2d91966312afb1eb9229ac37ea120c492729731904120952e3bd5771",
+          "id": "44793d8a32b21e32f072fb5841d4c538904c4ee2744c9d87f9c03a0089ab92ba",
           "category": "World",
           "source": "Currents API",
-          "title": "Cosmetic clinics in Turkey luring patients with fake AI photos",
-          "hook": "Cosmetic clinics in Turkey luring patients with fake AI photos",
-          "bullets": [
-            "See full article for details",
-            "Link below"
-          ],
-          "why_it_matters": "Read the full article for context.",
-          "read_time_sec": 180,
-          "image_url": "https://static.independent.co.uk/2026/11/12/16/32/32423412121turkeyaibeauty.jpg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-          "full_article_url": "https://www.independent.co.uk/news/world/europe/turkey-cosmetic-clinics-fake-ai-photos-b3068074.html",
-          "published_at": "2026-11-29 09:00:00 +0000",
-          "cve_ids": [],
-          "saved": false,
-          "viral_badge": "🔥 Top World Story",
-          "viral_rank": 1,
-          "impact_summary": "Read the full article for context."
-        },
-        {
-          "id": "4e46f50e9478c09b42e8cc6806389f8770fdc84760888b33d062cd53798a6202",
-          "category": "World",
-          "source": "Currents API",
-          "title": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
-          "hook": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
+          "title": "French Politician Convicted of Glorifying Terrorism in Social Media Post",
+          "hook": "French Politician Convicted of Glorifying Terrorism in Social Media Post",
           "bullets": [
             "See full article for details",
             "Link below"
@@ -1275,8 +1362,29 @@
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
           "image_url": null,
-          "full_article_url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
-          "published_at": "2026-11-29 08:49:35 +0000",
+          "full_article_url": "https://www.nytimes.com/2026/11/30/world/europe/france-rima-hassan.html",
+          "published_at": "2026-11-30 10:54:13 +0000",
+          "cve_ids": [],
+          "saved": false,
+          "viral_badge": "🔥 Top World Story",
+          "viral_rank": 1,
+          "impact_summary": "Read the full article for context."
+        },
+        {
+          "id": "71ddffaafd8122c28fcc4e605758c474113b74bf7721200e520fa1553d1497d2",
+          "category": "World",
+          "source": "Currents API",
+          "title": "Pedro Sánchez resigns as leader of Spain’s Socialist Party after election defeat to right-wing parties",
+          "hook": "Pedro Sánchez resigns as leader of Spain’s Socialist Party after election defeat to right-wing parties",
+          "bullets": [
+            "See full article for details",
+            "Link below"
+          ],
+          "why_it_matters": "Read the full article for context.",
+          "read_time_sec": 180,
+          "image_url": "https://prod-img.independent.ie/public/incoming/9q4u0e-featureimage.jpg/alternates/SIXTEEN_NINE_1200/featureimage.jpg",
+          "full_article_url": "https://www.independent.ie/world-news/pedro-sanchez-resigns-as-leader-of-spains-socialist-party-after-election-defeat-to-right-wing-parties/a/165289651.html",
+          "published_at": "2026-11-30 10:54:00 +0000",
           "cve_ids": [],
           "saved": false,
           "viral_badge": "⚡ Viral Discussion",
@@ -1284,20 +1392,20 @@
           "impact_summary": "Read the full article for context."
         },
         {
-          "id": "c91779df384471d24c2441c512c9be2d6ec491b924d66f9885c6feaeaeef67d2",
+          "id": "80ac1243db990ec6bef1d11c1b839b643e57425f83958ac63bdb1e69ae600524",
           "category": "World",
           "source": "Currents API",
-          "title": "Mapped: UK areas to be lashed with heavy rain as Met Office issues yellow warnings",
-          "hook": "Mapped: UK areas to be lashed with heavy rain as Met Office issues yellow warnings",
+          "title": "India’s economy expands 7.9% in the second quarter, beating estimates",
+          "hook": "India’s economy expands 7.9% in the second quarter, beating estimates",
           "bullets": [
             "See full article for details",
             "Link below"
           ],
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
-          "image_url": "https://static.independent.co.uk/2026/09/08/09/2293647507..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-          "full_article_url": "https://www.independent.co.uk/news/uk/home-news/met-office-weather-uk-yellow-warning-rain-b3093382.html",
-          "published_at": "2026-11-29 08:37:49 +0000",
+          "image_url": "https://image.cnbcfm.com/api/v1/image/108560539-1796022717058-gettyimages-2303586857-AFP_D48P7FZ.jpeg?v=1796022756&w=1920&h=1080",
+          "full_article_url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+          "published_at": "2026-11-30 10:48:17 +0000",
           "cve_ids": [],
           "saved": false,
           "viral_badge": "📌 High Impact",
