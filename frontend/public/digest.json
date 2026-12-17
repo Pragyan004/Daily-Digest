@@ -1,6 +1,189 @@
 {
-  "generated_at": "2026-12-16T13:21:04Z",
+  "generated_at": "2026-12-17T08:12:39Z",
   "articles": [
+    {
+      "id": "02cc7869213cb1c6ac2ed249792e3274003b2fd3e0a92163a395f4b0f29d181c",
+      "category": "Cybersecurity",
+      "source": "The Hacker News",
+      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+      "hook": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEnnE3VvH4Yt7-WCjIAVqwZ6T3Icwt2YtA_UTmLp-SSQZGBy2e8bpgphQNjvAvkKD2ILV1dlk2TEpthB24ONd1ubFVThhb_Gke2PV5EYHt0QN0_NjoNVf7YRw-cq75JaNuCA-l5qi2vlZ2CZOTCvCfu12Xf1SM0lDkh0z8LhhZz2RizHi9tqPZ-aPHDcU/s1600/usdept.jpg",
+      "full_article_url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+      "published_at": "2026-12-17T08:01:26Z",
+      "cve_ids": [
+        "CVE-2026-142748"
+      ],
+      "saved": false
+    },
+    {
+      "id": "708f0d816b50c7409ac7476f65ed96ead31eeb3f0f971e0ef5ed2d8d2e044cd5",
+      "category": "Cybersecurity",
+      "source": "The Hacker News",
+      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "hook": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge8to8zXeGoKdfrHHLWIioSRuXyY6DkgnFIzzZlXZatnsVqFecN9arXeTn03AWFEhn9dHY60Y9P8z96q4stK5Ceb7meWwf68-44mRbXoQPkwRoRx0ezCSSjDO0STiaIJ66OW-h3EuxxddEs2_Oydm9PBzIrR2LIlcFm9l57fghKLU9oYlyXSholVnxwr8/s1600/drupal-api.jpg",
+      "full_article_url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+      "published_at": "2026-12-17T07:14:15Z",
+      "cve_ids": [
+        "CVE-2026-154269",
+        "CVE-2026-154271",
+        "CVE-2026-154272"
+      ],
+      "saved": false
+    },
+    {
+      "id": "3f6148b68b3bf0a628ff4051710ef89f2f7196b458085a40a1516d01e57d420f",
+      "category": "Cybersecurity",
+      "source": "The Hacker News",
+      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+      "hook": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg",
+      "full_article_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+      "published_at": "2026-12-17T05:16:22Z",
+      "cve_ids": [
+        "CVE-2026-131524",
+        "CVE-2026-142383"
+      ],
+      "saved": false
+    },
+    {
+      "id": "9899deee36c60c274d3f232b2b08d0369fac0ed9d56a08ff039b202cb191c3f6",
+      "category": "Cybersecurity",
+      "source": "The Hacker News",
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "hook": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg1boKryzGTFBrxFtWmWJQUXURxTAfUUp4HljN7haAxZTPjCSe3zfw838VMBiHH41ctENCEzGtUoU_K7BmA8pzQsVDKq4ofinxwRM_A6rdWtMSHko99kF-rOEkOhbOUPy7_uhaqe8X85CdcXZ5C5wlfZv5i1OqlwNO8hnw4333Wczo2caFQM178kErdCs/s1600/dirty-linux.jpg",
+      "full_article_url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "published_at": "2026-12-16T19:26:51Z",
+      "cve_ids": [
+        "CVE-2024-0646",
+        "CVE-2026-145930"
+      ],
+      "saved": false
+    },
+    {
+      "id": "18a8f2f67d7b8ddc1b871f538d390e2274250d9aadace5417b844deafe4f727a",
+      "category": "Cybersecurity",
+      "source": "The Hacker News",
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "hook": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg",
+      "full_article_url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "published_at": "2026-12-16T18:49:03Z",
+      "cve_ids": [
+        "CVE-2026-131524",
+        "CVE-2026-131525",
+        "CVE-2026-131526",
+        "CVE-2026-131527",
+        "CVE-2026-131529"
+      ],
+      "saved": false
+    },
+    {
+      "id": "a55e01e3a2a41ea8a86e6d4dea3b834bdb703c208eaa26275333b0f046ff60ba",
+      "category": "Cybersecurity",
+      "source": "The Hacker News",
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "hook": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMNIKsQhDTBTXvkjeRrwjB1ck4STFE_OFaTrIaBLU7aCP6LmUbb7F663JFcrjZQ4k8kQtqgHadsKnZHjrWo2GLeqrsRrgqanuXoFFTFSwsVEwNT7CHGoHeg6lGQbm_kxalhdK3XKZlGFtaI0S8VYPr4H_CD9el8QjfzqRZSP3fTqtMLUMNBYzQjkl_MIU/s1600/germany-malware.jpg",
+      "full_article_url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "published_at": "2026-12-16T17:00:55Z",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "af2ba41796a2337980b53ee640b6c4b80c0927a1b20534fb95c2400d2e3d1e96",
+      "category": "Cybersecurity",
+      "source": "The Hacker News",
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "hook": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSHqJ0jdjxMRu4XuG_ZuD3aYntaHlWX1Hr1r7T2bGzP1FY4_ajG9ErsDPdKarGoz3wKTVsniEiPxJ3_CzerwtSF4lfDJrwHiTHKW_p5Pplu4O0SXn2PtBlMTXG8ThJ9QuhYXhZ3jRkPrdCm3NE2jR35EK8GSy7ka3LvGCKd2p-H2kYFhZSr994rc0k2Wg/s1600/julia.jpg",
+      "full_article_url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "published_at": "2026-12-16T16:56:17Z",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "2d18873c0a8c1d40c6cdd42829a63a0b6a0c9007f47c9c4521c97ce4f7530539",
+      "category": "Cybersecurity",
+      "source": "The Hacker News",
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "hook": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-8aGadnhNF8tZk6x0qF21T5qiWcl88Y5v0nblSOOLWuC5LzCJ4r2MpVOmzeCAwwWQO5GaJHkmLp8fVphvzycy5FzaOpq1qe-1BqxtYez1AYnmaVIT8n_Re7tyU_C4cJmOiFxd0M2YJstz8ozwbnj3Fg6gLzxKGq8AmyiHMMFPR3LP9lj9dyaVwK8fbYst/s1600/rust-malware.jpg",
+      "full_article_url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "published_at": "2026-12-16T15:16:11Z",
+      "cve_ids": [
+        "CVE-2026-105133",
+        "CVE-2026-105134"
+      ],
+      "saved": false
+    },
+    {
+      "id": "25fccf9df3fabbff63b66e4a3c6b770b59f1236be2b99f50f873d6c73f148dd1",
+      "category": "Cybersecurity",
+      "source": "The Hacker News",
+      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+      "hook": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGpmyzpZyNcGiLDkBYMkaN6kEH9F7bV9PVlaW5qnR2uEbzAVM35yelmO4WLp3HLTXSQcP7WYtQ0F0FWClLQMJBTW3Seqgd2dnIw6CbAFF6UGeuLj8NR6TbhWi7QNhzAkdscYsqeHg_BXe8fHGr7RB5zW8Pz1MeKINdNSobhcv-v-wCz9ALAhX1QwWsDpQ/s1600/redis-breach.jpg",
+      "full_article_url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+      "published_at": "2026-12-16T12:54:08Z",
+      "cve_ids": [],
+      "saved": false
+    },
     {
       "id": "1d7447936065563ee7532d4c21d76d0cc0b30075ae34c9c1891568bc5b316a24",
       "category": "Cybersecurity",
@@ -61,120 +244,41 @@
       "saved": false
     },
     {
-      "id": "a2a123c48734bd400dfefec930629dd936dbe2ead5d8667e97a92207dbf5ae7a",
+      "id": "4330b09d576ec683580dfec95fc81d6f274e5821a92de6403485f119e695f9c4",
       "category": "Cybersecurity",
-      "source": "The Hacker News",
-      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-      "hook": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+      "source": "SecurityWeek",
+      "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+      "hook": "Irregular Bags $200 Million at $1.5 Billion Valuation",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE0P81S3HEtGtQqXVCMAICBPziIqUsSHpwqa1wq1KrtPu4VXdc10Iy0DYVFkPJ0uqun-Bo4XW8obvjEbE46uxcoi17mCJt-gI-GTQS-J37nQgdzTxOTLcOnEHgWHjyJxgm4sqEod3ZYrF7lf4uOrFY4ZwKHwB_v-Kl_pIA4vi0qdczrtMkgN21Wbgel8nA/s1600/randreaper.jpg",
-      "full_article_url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-      "published_at": "2026-12-16T07:14:09Z",
+      "image_url": "https://www.securityweek.com/wp-content/uploads/2025/11/funding-investment-market-1.jpeg",
+      "full_article_url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+      "published_at": "2026-12-17T05:31:30Z",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "c4289faf79d0891595cfa810b7ba0fc43917ba4470b65aff383622ad2e98484a",
+      "id": "8d4960a1058a0575a851c68d17d615fae0f86327658fb7dcecbc8bbbdc459e4e",
       "category": "Cybersecurity",
-      "source": "The Hacker News",
-      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-      "hook": "A critical 24-year-old flaw in Oracle Database lets unauthenticated attackers execute arbitrary operating system commands.",
+      "source": "SecurityWeek",
+      "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+      "hook": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
       "bullets": [
-        "The XML DB vulnerability enables remote command execution without requiring any login credentials.",
-        "Oracle released patches across affected database versions, including 19c, 21c, and 23ai releases."
+        "See full article for details",
+        "Link below"
       ],
-      "why_it_matters": "The maximum-severity flaw allows attackers to compromise underlying database servers remotely, putting enterprise data and infrastructure at immediate risk.",
-      "read_time_sec": 20,
-      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHUlEmiInf514zv-mYPckv_rGCvE33quYX-VDRSeG1pUnTXU_HpQZONrj7gRYa72E7GZ2Wd3TbbdEJ_KjKe-oJExYwUgr2Q5Js75JTRYoqgX55SbG55Kw3IffS4JRFwLDagXTxL_Nlr-gmsm74xyc1mIWMbOQahINSEVXM9ORaCGNX-gxSKYfttjoNp7I/s1600/oracle24shell.jpg",
-      "full_article_url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-      "published_at": "2026-12-16T06:26:32Z",
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://www.securityweek.com/wp-content/uploads/2024/06/fortinet.jpg",
+      "full_article_url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+      "published_at": "2026-12-16T14:22:28Z",
       "cve_ids": [
-        "CVE-2026-127506",
-        "CVE-2026-127507"
-      ],
-      "saved": false
-    },
-    {
-      "id": "60487b18e11911780741e89bcf44b5e66b7a6aea70e14b4851a5eb49dde49c3d",
-      "category": "Cybersecurity",
-      "source": "The Hacker News",
-      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-      "hook": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_PpaL8ri1rTJcCPT-Hk2MCkiZI41bHlLtf4gerRf6g2cJ00lMKIfP9LSVZm3kPwfHcSo26NWls4TXYuSQ1miEzKZRvqtTLy5mJN-9d8d_5qCntoON9euv-gJXk5ylQ3ZDz725NDv434f0qKXgxAcRPh0W3Gb__7KCsE5eCAEYIcNzdlcDbdi6LBbsclWx/s1600/vmaware-onlyoffice.jpg",
-      "full_article_url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-      "published_at": "2026-12-16T05:46:48Z",
-      "cve_ids": [
-        "CVE-2023-34939",
-        "CVE-2026-123890",
-        "CVE-2026-123903",
-        "CVE-2026-142119"
-      ],
-      "saved": false
-    },
-    {
-      "id": "4697d64897f313bef5b501c9340fe28b53900dfd68bb47c215028526c23be64c",
-      "category": "Cybersecurity",
-      "source": "The Hacker News",
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-      "hook": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbHvEFIj2ZdbM1hjNCqqefREg3Gp6CbdobbbFPmFBq1ba3uS2wagC5DZGwgO5AdYJqX2T93A-O72mXr0tR8GlhJgbXcUjHUIFghio_2FNnWCyAFiaNQbWvb-Z9XNY0YaLEYv_ctGExQjncFvJ0sMOLQ6rq5hkFD13zHFxoZ3-n91FB98y35tpeaC3Asu8V/s1600/bex.jpg",
-      "full_article_url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-      "published_at": "2026-12-15T16:22:43Z",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "53894a3d6465ef2930269f9906e2c63b109f4450927eb5f4ce74ef57e1afbf56",
-      "category": "Cybersecurity",
-      "source": "The Hacker News",
-      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-      "hook": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2twyvoA5J5un4Ux9nHdaa2Bgok-JKxSBV-X19OY1_6Z4rxQVCtUH_lJarI6_j2DOW4o89zORemDpGy_8eT93lVuZjSqWy8bLSJqeSJz-s3ikhgjWbMJMS7qbPj_jmTkWi3pjkA8EVakhpDjrUIy5DebSXm_c3zHtjOQOLDl7HLARwO7_IXfvwKCmNlI0/s1600/bitcoin-taproot.jpg",
-      "full_article_url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-      "published_at": "2026-12-15T16:10:25Z",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "d4fc128c885de35c35c481d3d602d064adacba4f78c30dd9ff2882b27e0ed5c5",
-      "category": "Cybersecurity",
-      "source": "The Hacker News",
-      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-      "hook": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiN4tkekO8jaS3jwHrsY-hNnexOc4ue0Ow8k5Na_smjVcf4yDMwdirS_EDFfX-MxwKIQDB_MmFWM7_dK-RuA4djeLOe7KWHkI2I-f8fDz70cLxwdPM0soO4t1f_RXJYdAJtzaifq186n9wJFlfGimey1BRttpNWlVAu1tcXRgzpG5Xmx8jAJdtMgaMMZiCT/s1600/apple-ips.jpg",
-      "full_article_url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-      "published_at": "2026-12-15T14:27:17Z",
-      "cve_ids": [
-        "CVE-2026-65352"
+        "CVE-2025-64446",
+        "CVE-2026-142383"
       ],
       "saved": false
     },
@@ -335,139 +439,106 @@
       "saved": false
     },
     {
-      "id": "1e5c3345aff13d99ef9ced3f6ccfbc0c696a78358e77c2cbe321324c96f187b3",
+      "id": "5d490b5b0726077fa822eca49521dd1f760bcd87be6023273c1c00d635569730",
       "category": "Cybersecurity",
-      "source": "SecurityWeek",
-      "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-      "hook": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+      "source": "CISA Advisories",
+      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "hook": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://www.securityweek.com/wp-content/uploads/2026/12/Doppel.jpg",
-      "full_article_url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-      "published_at": "2026-12-15T17:26:33Z",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "7e95235faa56f7a42e15302bdf06f76904644c6eeda287b3a4210d4f6dee94d5",
-      "category": "Cybersecurity",
-      "source": "SecurityWeek",
-      "title": "Aurascape Raises $55 Million in Series B Funding",
-      "hook": "Aurascape Raises $55 Million in Series B Funding",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://www.securityweek.com/wp-content/uploads/2025/11/funding-investment-market-3.jpeg",
-      "full_article_url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
-      "published_at": "2026-12-15T16:32:56Z",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "9f8fa196a1f04f688b7eec8eb5372f76b289a0e3a752f729626f284a2e678c98",
-      "category": "Cybersecurity",
-      "source": "Krebs on Security",
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "hook": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://krebsonsecurity.com/wp-content/uploads/2026/12/Cairn-tasks.png",
-      "full_article_url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "published_at": "2026-12-16T03:00:29Z",
+      "image_url": null,
+      "full_article_url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+      "published_at": "2026-12-16T12:00:00Z",
       "cve_ids": [
-        "CVE-2026-142748"
+        "CVE-2022-0342",
+        "CVE-2022-26771",
+        "CVE-2022-32793",
+        "CVE-2023-45648",
+        "CVE-2024-25608",
+        "CVE-2024-3157",
+        "CVE-2024-37152",
+        "CVE-2024-38474",
+        "CVE-2025-29927",
+        "CVE-2025-4123",
+        "CVE-2025-4388",
+        "CVE-2025-4576",
+        "CVE-2025-46337",
+        "CVE-2025-54249",
+        "CVE-2026-120017",
+        "CVE-2026-131524",
+        "CVE-2026-142383",
+        "CVE-2026-145705",
+        "CVE-2026-41225",
+        "CVE-2026-58072",
+        "CVE-2026-58073",
+        "CVE-2026-86934"
       ],
       "saved": false
     },
     {
-      "id": "ed6bc0196a06807a8f11f1ed67d2452f5215365a1a7addaf1cf5e68d93213461",
+      "id": "1b3aa4696cdc4b5be84bcc8636d9fbd522d4778304f73af4be3192cb11f5a641",
       "category": "Technology",
       "source": "Currents API",
-      "title": "Siri AI makes the HomePod Mini 2 smarter but slower",
-      "hook": "Siri AI makes the HomePod Mini 2 smarter but slower",
+      "title": "Following the $55 Billion Electronic Arts Buyout, PIF Moves EA into Savvy Entertainment Alongside Monopoly Go! Maker Scopely and ESL FACEIT Group",
+      "hook": "Following the $55 Billion Electronic Arts Buyout, PIF Moves EA into Savvy Entertainment Alongside Monopoly Go! Maker Scopely and ESL FACEIT Group",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7134.jpeg?quality=90&strip=all&crop=0%2C21.465968586387%2C100%2C78.534031413613&w=1200",
-      "full_article_url": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
-      "published_at": "2026-12-16 13:00:00 +0000",
+      "image_url": "https://cdn.wccftech.com/wp-content/uploads/2026/12/PIF_EA-HD-1920x1072.jpeg",
+      "full_article_url": "https://wccftech.com/pif-moves-ea-into-savvy-entertainment-55-billion-buyout/",
+      "published_at": "2026-12-17 08:00:00 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "3fce5f4bf46a5d054205bb38064f6305b3dc4cfd8caed727ae23dcc6b4497a58",
+      "id": "088dc0391387c735a40cdfa6979d87e64e4b215570abf2e320a04ebd7688ad62",
       "category": "Technology",
       "source": "Currents API",
-      "title": "ChatGPT’s desktop voice control is a wild glimpse of the future",
-      "hook": "ChatGPT's new desktop voice features offer an impressive peek into the future of human-computer interaction.",
+      "title": "Google Search now forces you to log in after 3 pages of results",
+      "hook": "Google Search now forces you to log in after 3 pages of results",
       "bullets": [
-        "Desktop voice controls act as a seamless, silent partner for daily workflows.",
-        "The integration signals a major shift toward hands-free, conversational computing environments."
+        "See full article for details",
+        "Link below"
       ],
-      "why_it_matters": "Voice-controlled desktop AI transforms personal computing by enabling seamless, hands-free productivity without manual typing.",
-      "read_time_sec": 10,
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
-      "full_article_url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "published_at": "2026-12-16 13:00:00 +0000",
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://www.androidauthority.com/wp-content/uploads/2024/05/Google-Search-on-Chromebook-stock-photo-3.jpg",
+      "full_article_url": "https://www.androidauthority.com/google-search-require-login-3747502/",
+      "published_at": "2026-12-17 07:47:16 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "93fac2a058330107811eb9a6084eb3348331bb0a79fa142f789a099909e5c786",
+      "id": "5c2df0d82776c6a70cecfef4ac210e7de998af9f6143330d8c3ae15d8aec2c79",
       "category": "Technology",
       "source": "Currents API",
-      "title": "Avengers: Doomsday’s post-credits scene is exclusive to ‘Infinity Vision’",
-      "hook": "Marvel is locking the Avengers: Doomsday post-credits scene behind an exclusive Infinity Vision gimmick.",
+      "title": "Oppo A7 Ultra’s 12,000mAh Battery Tipped to Get Improved Power Management",
+      "hook": "Oppo A7 Ultra’s 12,000mAh Battery Tipped to Get Improved Power Management",
       "bullets": [
-        "The upcoming Avengers post-credits scene requires Disney's exclusive Infinity Vision format.",
-        "Fans face new barriers to access traditional Marvel cinematic universe content."
+        "See full article for details",
+        "Link below"
       ],
-      "why_it_matters": "Restricting standard post-credit scenes to proprietary formats risks alienating loyal moviegoers.",
-      "read_time_sec": 10,
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Avengers_TrailerPull.jpg?quality=90&strip=all&crop=9.9320023148148%2C0%2C80.13599537037%2C100&w=1200",
-      "full_article_url": "https://www.theverge.com/entertainment/1057352/avengers-doomsday-post-credits-scene-infinity-vision",
-      "published_at": "2026-12-16 12:50:16 +0000",
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://i.gadgets360cdn.com/large/oppo_a7_pro_max_5g_1790052833939.jpg",
+      "full_article_url": "https://www.gadgets360.com/mobiles/news/oppo-a7-ultra-12000-glacier-battery-chip-features-12476895",
+      "published_at": "2026-12-17 07:43:07 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "1234312360d5ce707108e33e13cfbbcb2dd49ffbc0134784eb866c9ab40b37cd",
+      "id": "f98611dcf74e87ed57f26b84bab4cf07ebe7a0bb6963fbc9ce4c889a3a8d0a1c",
       "category": "Technology",
       "source": "Currents API",
-      "title": "Motorola Razr Flex 27 Leak: Price, Specs & 39 Images",
-      "hook": "A massive leak reveals the Motorola Razr Flex 27's price, specs, and design ahead of launch.",
-      "bullets": [
-        "French retailer Fnac accidentally listed the upcoming foldable device with full details.",
-        "The leak includes extensive specifications alongside 39 official product images."
-      ],
-      "why_it_matters": "Early retail leaks offer consumers an unvarnished preview of Motorola's next foldable flagship competition.",
-      "read_time_sec": 15,
-      "image_url": "https://www.androidheadlines.com/wp-content/uploads/2026/12/InCollage_20261216_104951263-scaled.jpg",
-      "full_article_url": "https://www.androidheadlines.com/2026/12/motorola-razr-flex-27-leak-price-specs-39-images.html",
-      "published_at": "2026-12-16 12:44:16 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "5410a117d95cea166ab181dc843c89513a0ff0cf0bde662ba360d384aa5f6e1b",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "Archaeologists retrieve and preserve most complete Indigenous pottery vessel ever found in Turks and Caicos",
-      "hook": "Archaeologists retrieve and preserve most complete Indigenous pottery vessel ever found in Turks and Caicos",
+      "title": "CVE-2026-147318 | WPMU DEV SmartCrawl Plugin up to 3.17.2 on WordPress authorization",
+      "hook": "CVE-2026-147318 | WPMU DEV SmartCrawl Plugin up to 3.17.2 on WordPress authorization",
       "bullets": [
         "See full article for details",
         "Link below"
@@ -475,251 +546,17 @@
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
       "image_url": null,
-      "full_article_url": "https://phys.org/news/2026-12-archaeologists-indigenous-pottery-vessel-turks.html",
-      "published_at": "2026-12-16 12:40:02 +0000",
+      "full_article_url": "https://vuldb.com/vuln/460342",
+      "published_at": "2026-12-17 07:34:56 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "623dbcbf8a146f4c4135642ecc5e3799c115719917abc111c21713d3712709bd",
+      "id": "d3b0087a2270f07a9178bb4c05c6145a77b5904f6e251c76a003bf4c4f1a610b",
       "category": "Technology",
       "source": "Currents API",
-      "title": "Hackers Can Hijack Your Microsoft Account in Less Than 20 Seconds With This New Phishing Kit",
-      "hook": "Hackers Can Hijack Your Microsoft Account in Less Than 20 Seconds With This New Phishing Kit",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://www.androidheadlines.com/wp-content/uploads/2024/02/AH-Microsoft-Logo-2-jpg.webp",
-      "full_article_url": "https://www.androidheadlines.com/2026/12/hackers-can-hijack-your-microsoft-account-in-less-than-20-seconds-with-this-new-phishing-kit.html",
-      "published_at": "2026-12-16 12:39:46 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "4991125c2e688aa4727b4dd453dfd112ca43632bf35a15055760b4e6ba5b353a",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "Samsung May Have Paused Its $4.99 Galaxy AI Premium Subscription Before Launch",
-      "hook": "Samsung May Have Paused Its $4.99 Galaxy AI Premium Subscription Before Launch",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://www.androidheadlines.com/wp-content/uploads/2026/03/Samsung-Galaxy-AI-AH.jpg",
-      "full_article_url": "https://www.androidheadlines.com/2026/12/samsung-galaxy-ai-premium-plan-paused-one-ui-9-5.html",
-      "published_at": "2026-12-16 12:33:28 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "b4755959041b836e0ecb44ceff781990654e4162aa713fdcb7294e5d2fa47319",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "Server DDR5 Memory Spot Prices Have Plummeted By Nearly 40% From Their Peak, But PC Gamers Are Still Waiting For Cheaper RAM",
-      "hook": "Server DDR5 Memory Spot Prices Have Plummeted By Nearly 40% From Their Peak, But PC Gamers Are Still Waiting For Cheaper RAM",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://cdn.wccftech.com/wp-content/uploads/2026/12/DDR5-MRDIMM-F-1920x926.jpg",
-      "full_article_url": "https://wccftech.com/server-ddr5-memory-spot-prices-have-plummeted-by-nearly-40-from-their-peak-but-pc-gamers-are-still-waiting-for-cheaper-ram/",
-      "published_at": "2026-12-16 12:32:19 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "c494cedd8fc714053aa6247211da4a4d81907f67de962cf975648825ed72613c",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "The MacBook Neo 2's new chip could be a game changer",
-      "hook": "Rumors suggest the upcoming MacBook Neo 2 features a potentially game-changing new processor.",
-      "bullets": [
-        "Reports highlight major upgrades to processing power, release dates, and pricing.",
-        "Anticipated design changes accompany the new high-performance chip architecture."
-      ],
-      "why_it_matters": "A breakthrough processor could significantly disrupt the laptop market and elevate Apple's competitive edge.",
-      "read_time_sec": 15,
-      "image_url": "https://www.macworld.com/wp-content/uploads/2026/06/macbook-neo-front-3.jpg?quality=50&strip=all&w=1024",
-      "full_article_url": "https://www.macworld.com/article/3305273/macbook-neo-2-everything-we-know-about-apples-next-budget-laptop.html",
-      "published_at": "2026-12-16 12:30:29 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "25003669aa63e1bd18e747486c3a9ef8656b8fbcee01d58c15f396f230fb7227",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "Chile's Museum of Fashion buys Diana's 'revenge dress' in record $7.2m auction",
-      "hook": "Chile's Museum of Fashion buys Diana's 'revenge dress' in record $7.2m auction",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://images.euronews.com/articles/stories/10/02/95/34/1200x675_cmsv2_5efacaae-9ea3-5737-b51e-d115b62f5095-10029534.jpg",
-      "full_article_url": "https://www.euronews.com/2026/12/16/chiles-museum-of-fashion-buys-dianas-revenge-dress-in-record-72m-auction",
-      "published_at": "2026-12-16 12:30:14 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "c597ad85afa3739ae6e99053194c14a6f59844ddbc4f1c614f59cf3f6e96ab8b",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "Best Roku deal: Save $26.49 on the Roku Streaming Stick Plus",
-      "hook": "Best Roku deal: Save $26.49 on the Roku Streaming Stick Plus",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://helios-i.mashable.com/imagery/articles/06pGJB5f4dmK962qVKDQqcI/hero-image.fill.size_1200x675.v1797421854.jpg",
-      "full_article_url": "https://mashable.com/tech/dec-16-roku-streaming-stick-plus-deal",
-      "published_at": "2026-12-16 12:27:40 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "832637620731d1de5a0287022c782920023ea2d553fddb0557fedac914f0d3ab",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "Apple Music’s answer to Muse AI in Spotify has been spotted in the wild: get ready for ‘Ask Music’",
-      "hook": "Apple Music’s answer to Muse AI in Spotify has been spotted in the wild: get ready for ‘Ask Music’",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://cdn.mos.cms.futurecdn.net/36Tq9yJHw3i2F9LHCmd4Rc-2560-80.jpg",
-      "full_article_url": "https://www.techradar.com/audio/apple-music/apple-music-might-be-the-latest-app-to-get-an-ai-chatbot-feature-nobody-is-actually-asking-for",
-      "published_at": "2026-12-16 12:26:41 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "d7eddfd52eb3fe444323c51a285eef46e0629cbbf2c15924adfdf89e758b2dbc",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "Brad Bird talks 'Ray Gunn,' playing Edna Mode, and casting his son's basketball coach",
-      "hook": "Brad Bird talks 'Ray Gunn,' playing Edna Mode, and casting his son's basketball coach",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://helios-i.mashable.com/imagery/videos/04Qd10452alnoYSw7TDSvS3/hero-image.fill.size_1200x675.v1797423942.png",
-      "full_article_url": "https://mashable.com/entertainment/brad-bird-ray-gunn-interview",
-      "published_at": "2026-12-16 12:25:43 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "8df69a0060dce5f83c87af9802c7b1ca62b0380b2751e8c01dc805ae02c30a95",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
-      "hook": "Meta launched its Muse AI agent in India, integrating it directly into WhatsApp and an app.",
-      "bullets": [
-        "The agent can handle shopping, book travel, and send emails for users.",
-        "The rollout comes days after Meta blocked competitor AI agents on WhatsApp."
-      ],
-      "why_it_matters": "Meta is aggressively expanding its AI ecosystem in its biggest market while shutting out competition.",
-      "read_time_sec": 15,
-      "image_url": "https://apicms.thestar.com.my/uploads/images/2026/12/16/4265305.jpg",
-      "full_article_url": "https://www.thestar.com.my/tech/tech-news/2026/12/16/meta-launches-muse-ai-agent-in-india-days-after-booting-rival-agents-off-whatsapp",
-      "published_at": "2026-12-16 12:25:17 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "792b7bd4bcd2acb2af51d6647dd5d2fdfcd3360e06262d114197450e3b9161ba",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
-      "hook": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://apicms.thestar.com.my/uploads/images/2026/12/16/4265306.jpg",
-      "full_article_url": "https://www.thestar.com.my/tech/tech-news/2026/12/16/tsmc-picks-texas-for-new-226-billion-chip-campus-governor-says",
-      "published_at": "2026-12-16 12:25:17 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "93529db20f1118ee03e6026d113261485aa770a193b37dde34e0822f16a839c7",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
-      "hook": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://apicms.thestar.com.my/uploads/images/2026/12/16/4265311.jpg",
-      "full_article_url": "https://www.thestar.com.my/tech/tech-news/2026/12/16/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-for-ai-data-centre-laser-chips",
-      "published_at": "2026-12-16 12:25:16 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "f990c14da4380631bad7ed384e7f2d5c2852e6a098a4f1a7139c092f23ccaea5",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "Hunting for a last-minute holiday deal? This 250W Anker Prime charging station is $50 off",
-      "hook": "Hunting for a last-minute holiday deal? This 250W Anker Prime charging station is $50 off",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://www.macworld.com/wp-content/uploads/2026/07/Untitled_89e37e.jpeg?quality=50&strip=all&w=1024",
-      "full_article_url": "https://www.macworld.com/article/3313841/hunting-for-a-last-minute-holiday-deal-this-250w-anker-prime-charging-station-is-50-off.html",
-      "published_at": "2026-12-16 12:25:15 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "107919704226b7f405b246394ffca2654b3dba3029e3f9d9c87c2e5f739bc7c2",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "You can already download an iOS 27.4 beta, and it comes with an intriguing ‘Search or Ask’ feature, alongside three other updates",
-      "hook": "You can already download an iOS 27.4 beta, and it comes with an intriguing ‘Search or Ask’ feature, alongside three other updates",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://cdn.mos.cms.futurecdn.net/WSWS3vZbhLTeLTYMuaZvCh-1920-80.jpg",
-      "full_article_url": "https://www.techradar.com/phones/ios/ios-27-4-beta-teases-image-search-in-safari-a-search-or-ask-field-in-the-app-store-and-apple-music-and-more-new-features",
-      "published_at": "2026-12-16 12:21:39 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "5ba6e4445ac41441b039c816c646f1e624d102bf7105bc3ca214548d6c32447e",
-      "category": "Technology",
-      "source": "Currents API",
-      "title": "AI writing assistants may be changing more than the words we use",
-      "hook": "AI writing assistants may be changing more than the words we use",
+      "title": "CVE-2026-154890 | Red Hat Openshift Data Foundation Role Aggregation privileges management",
+      "hook": "CVE-2026-154890 | Red Hat Openshift Data Foundation Role Aggregation privileges management",
       "bullets": [
         "See full article for details",
         "Link below"
@@ -727,53 +564,413 @@
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
       "image_url": null,
-      "full_article_url": "https://phys.org/news/2026-12-ai-words.html",
-      "published_at": "2026-12-16 12:20:01 +0000",
+      "full_article_url": "https://vuldb.com/vuln/460341",
+      "published_at": "2026-12-17 07:34:24 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "eb0fe75baae9c0c859f6dd476b8059119a8269d87092d4bfdd685b5e31470faf",
+      "id": "b788b219f6cc462baddad5295dab8cdc84d33372e321faf60558258e962ea228",
       "category": "Technology",
       "source": "Currents API",
-      "title": "Tech engineer used an AI agent to complete an entire associate's degree 'without learning a single thing' — Riley Walz even used AI assistance to dodge one-on-one instructor meetings meant to combat cheating",
-      "hook": "Tech engineer used an AI agent to complete an entire associate's degree 'without learning a single thing' — Riley Walz even used AI assistance to dodge one-on-one instructor meetings meant to combat cheating",
+      "title": "Nvidia Chips Worth $200 Million Go Missing In US, 2 Indian Nationals Arrested: Report",
+      "hook": "Nvidia Chips Worth $200 Million Go Missing In US, 2 Indian Nationals Arrested: Report",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://cdn.mos.cms.futurecdn.net/JhEhsXKBBg4CDijg8xHvk7-1920-80.png",
-      "full_article_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tech-engineer-used-an-ai-agent-to-complete-an-entire-associates-degree-without-learning-a-single-thing-riley-walz-even-used-ai-assistance-to-dodge-one-on-one-instructor-meetings-meant-to-combat-cheating",
-      "published_at": "2026-12-16 12:20:00 +0000",
+      "image_url": "https://sm.mashable.com/mashable_in/seo/default/z3wq-2026-12-17t124743090_3sn1.jpg",
+      "full_article_url": "https://in.mashable.com/tech/117419/nvidia-chips-worth-200-million-go-missing-in-us-2-indian-nationals-arrested-report",
+      "published_at": "2026-12-17 07:33:14 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "262fc1e89f720427498f2a0eacff586e5cdd25685a890796f0c78fcc6464324a",
-      "category": "Business",
+      "id": "0f482aed1bc756271a6d346bfdd7dba7abfec7ca034d6566cc3214106907bc4d",
+      "category": "Technology",
       "source": "Currents API",
-      "title": "Australia's private sector contracts into recession",
-      "hook": "Australia's private sector contracts into recession",
+      "title": "Leaked Lenovo Legion 7n Is Reportedly The Company's First NVIDIA RTX Spark-Based Gaming Laptop That Reuses Legion 7a 15 Design With 128 GB Unified Memory",
+      "hook": "Leaked Lenovo Legion 7n Is Reportedly The Company's First NVIDIA RTX Spark-Based Gaming Laptop That Reuses Legion 7a 15 Design With 128 GB Unified Memory",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://api.macrobusiness.com.au/wp-content/uploads/2025/06/Albo-Chalmers-Recession.png",
-      "full_article_url": "https://www.macrobusiness.com.au/2026/12/australias-private-sector-contracts-into-recession/",
-      "published_at": "2026-12-16 13:01:37 +0000",
+      "image_url": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Legion-7n-featured.jpg",
+      "full_article_url": "https://wccftech.com/leaked-lenovo-legion-7n-is-reportedly-the-companys-first-nvidia-rtx-spark-based-gaming-laptop/",
+      "published_at": "2026-12-17 07:31:10 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "016787fced88bfff0cd6d2369afcfad933846e4d096792f6857fd68e25087dce",
+      "id": "777d71d2bb5604a41c0031760ad85671992d08a1c5070f5a04184f2561b2dbaa",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "India telecom 2026: winners and losers",
+      "hook": "India telecom 2026: winners and losers",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://eu-images.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt8ab49c79d372b068/650dbceec5e74d7bbea57a94/India_map_through_magnifying_glass_on_a_world_map.jpeg?disable=upscale&width=1200&height=630&fit=crop",
+      "full_article_url": "https://www.lightreading.com/wireless/india-telecom-2026-winners-and-losers",
+      "published_at": "2026-12-17 07:30:00 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "09e56a911d0b9a8374e8290c86652e46fc68b2cc4e34ee70fe1c17a94b2538e5",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "AT&T brings Nokia back in cozy open RAN with Ericsson",
+      "hook": "AT&T brings Nokia back in cozy open RAN with Ericsson",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://eu-images.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf8bb18448993b164/69d4e1696a449dfb4aca7318/AT&T_logo_on_office_building_16x9_source_Thomas_Kyhn-Alamy_Stock_Photo.jpg?disable=upscale&width=1200&height=630&fit=crop",
+      "full_article_url": "https://www.lightreading.com/open-ran/at-t-brings-nokia-back-in-cozy-open-ran-with-ericsson",
+      "published_at": "2026-12-17 07:30:00 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "e9fba3f1081c03affb9ee287f2d97fd89e832bd982adde840f47842cbb04a9b3",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "Real Notes: meeting notes that stay on your devices",
+      "hook": "Real Notes: meeting notes that stay on your devices",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://realnotes.aiksir.com/og-image.png",
+      "full_article_url": "https://realnotes.aiksir.com/",
+      "published_at": "2026-12-17 07:24:07 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "a5d38517152d9a28a9c72b6d1f8a8522a2f7e7bcdc7f917fb366845e3dce46f8",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "Vivo V80 FE With 50-Megapixel Zeiss Cameras Debuts in India",
+      "hook": "Vivo V80 FE With 50-Megapixel Zeiss Cameras Debuts in India",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://i.gadgets360cdn.com/large/vivo_v80_fe_1797491734850.jpg",
+      "full_article_url": "https://www.gadgets360.com/mobiles/news/vivo-v80-fe-price-in-india-launch-sale-date-features-specifications-12476778",
+      "published_at": "2026-12-17 07:18:03 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "4b8ee5cb92e0a8e5b4100bdf82fef00391291c06abee2f53a529a46b7291e6dd",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "OnePlus 16, OnePlus 17 May Not Launch in India",
+      "hook": "OnePlus 16, OnePlus 17 May Not Launch in India",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://i.gadgets360cdn.com/large/oneplus_16_oneplus_1797490962377.jpg",
+      "full_article_url": "https://www.gadgets360.com/mobiles/news/oneplus-16-17-launch-in-india-unlikely-leak-12476744",
+      "published_at": "2026-12-17 07:17:05 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "a064acaf4cd52aed71568bcd6b7e327f63301914536f20c7e7282cbde8cf7058",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "Skydive: OpenAI's plan to let you use your voice instead of a mouse",
+      "hook": "Skydive: OpenAI's plan to let you use your voice instead of a mouse",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://apicms.thestar.com.my/uploads/images/2026/12/17/4265912.jpg",
+      "full_article_url": "https://www.thestar.com.my/tech/tech-news/2026/12/17/skydive-openai039s-plan-to-let-you-use-your-voice-instead-of-a-mouse",
+      "published_at": "2026-12-17 07:12:59 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "a2404f6ff17e25dc390b3e0f65eb238bfded5eaf77e1f5bbac2b5ec636d43d57",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "Cantor Fitzgerald defends Nvidia trades ahead of Lutnick hearing in US Senate",
+      "hook": "Cantor Fitzgerald defends Nvidia trades ahead of Lutnick hearing in US Senate",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://apicms.thestar.com.my/uploads/images/2026/12/17/4265943.jpg",
+      "full_article_url": "https://www.thestar.com.my/tech/tech-news/2026/12/17/cantor-fitzgerald-defends-nvidia-trades-ahead-of-lutnick-hearing-in-us-senate",
+      "published_at": "2026-12-17 07:12:59 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "3d064e2e537fff9325442a8900af06a883dc5cc07a36d3e236170954543bf46b",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "Australia's hacking crisis a sign of AI future to come",
+      "hook": "Australia's hacking crisis a sign of AI future to come",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://apicms.thestar.com.my/uploads/images/2026/12/17/4265941.jpg",
+      "full_article_url": "https://www.thestar.com.my/tech/tech-news/2026/12/17/australia039s-hacking-crisis-a-sign-of-ai-future-to-come",
+      "published_at": "2026-12-17 07:12:59 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "69600cc55040b3b5cabe74eee5542e4511216a6e01af88a4acac8941c1dcd66f",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
+      "hook": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://apicms.thestar.com.my/uploads/images/2026/12/17/4266108.jpg",
+      "full_article_url": "https://www.thestar.com.my/tech/tech-news/2026/12/17/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack-forbes-reports",
+      "published_at": "2026-12-17 07:12:57 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "f8d78fb1994c0c3fb40b033745ea9eee53aee31c1a7cb268e884a80fbc0af670",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "SpaceX developing in-house AI chip with Broadcom, sources say",
+      "hook": "SpaceX developing in-house AI chip with Broadcom, sources say",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://apicms.thestar.com.my/uploads/images/2026/12/17/4265789.jpg",
+      "full_article_url": "https://www.thestar.com.my/tech/tech-news/2026/12/17/exclusive-spacex-developing-in-house-ai-chip-with-broadcom-sources-say",
+      "published_at": "2026-12-17 07:12:48 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "c685ccd3c89d7a5a4885376bb10cd6cdcc568a9e6e2ac7f56292c0012c985e40",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "TSMC confirms new $22.6 billion factory in Texas",
+      "hook": "TSMC confirms new $22.6 billion factory in Texas",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://apicms.thestar.com.my/uploads/images/2026/12/17/4265907.jpg",
+      "full_article_url": "https://www.thestar.com.my/tech/tech-news/2026/12/17/tsmc-confirms-new-226-billion-factory-in-texas",
+      "published_at": "2026-12-17 07:12:48 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "ff8c328c5962b09a88e87e28f7315a7c95f9ea57ef88caaccd598b181bd687c6",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "Tesla gets EU approval for assisted driving",
+      "hook": "Tesla gets EU approval for assisted driving",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://apicms.thestar.com.my/uploads/images/2026/12/17/4265734.jpg",
+      "full_article_url": "https://www.thestar.com.my/tech/tech-news/2026/12/18/tesla-gets-eu-approval-for-assisted-driving",
+      "published_at": "2026-12-17 07:12:48 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "f4dc692c604a384870a08fadbdd49055253be3a213a9cad4d30614308f812432",
+      "category": "Technology",
+      "source": "Currents API",
+      "title": "Robinhood seeks US regulatory approval for national trust bank",
+      "hook": "Robinhood seeks US regulatory approval for national trust bank",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://apicms.thestar.com.my/uploads/images/2026/12/17/4265790.jpg",
+      "full_article_url": "https://www.thestar.com.my/tech/tech-news/2026/12/17/robinhood-seeks-us-regulatory-approval-for-national-trust-bank",
+      "published_at": "2026-12-17 07:12:48 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "765bfbfeada5d6237ab1012c848c2a377818a7ec57bc80a58bea3607dee8efd6",
       "category": "Business",
       "source": "Currents API",
-      "title": "Portfolio check: The biggest SA Quant upgrades over the past week",
-      "hook": "Portfolio check: The biggest SA Quant upgrades over the past week",
+      "title": "Jim Cramer Believes Nvidia Is Banking on Howard Lutnick’s Defense, Says Trump Could Pardon Jensen Huang:",
+      "hook": "Jim Cramer Believes Nvidia Is Banking on Howard Lutnick’s Defense, Says Trump Could Pardon Jensen Huang:",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/17/Jensen-Huang-NVIDIAs-Founder--President-.jpg",
+      "full_article_url": "https://www.benzinga.com/markets/tech/26/12/64236382/cramer-nvidia-lutnick-trump",
+      "published_at": "2026-12-17 07:50:31 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "d9f6c2368837a75dd0fbca6ba7c7e0de24bd803d41b8e3295979a9cb05e56ee7",
+      "category": "Business",
+      "source": "Currents API",
+      "title": "British AI entrepreneur ditches move to Monaco due to Labour tax break",
+      "hook": "British AI entrepreneur ditches move to Monaco due to Labour tax break",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://static.independent.co.uk/2026/12/12/16/05/59538-(1).jpg?trim=74,1,53,0&width=1200&height=800&crop=1200:800",
+      "full_article_url": "https://www.independent.co.uk/news/business/john-healey-founders-relief-mark-taylor-b3101646.html",
+      "published_at": "2026-12-17 07:48:51 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "f8c0fd6c88f941a05dbb80583e4e6010c7082dd313d2189297962861303a252c",
+      "category": "Business",
+      "source": "Currents API",
+      "title": "China’s critical minerals dominance: Why the world is worried?",
+      "hook": "China’s critical minerals dominance: Why the world is worried?",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://bl-i.thgim.com/public/multimedia/video/f0vg5t/article71813182.ece/alternates/LANDSCAPE_1200/TCP%20season%203-%20Thumbnails.jpg",
+      "full_article_url": "https://www.thehindubusinessline.com/multimedia/video/chinas-critical-minerals-dominance-why-the-world-is-worried/article71813137.ece",
+      "published_at": "2026-12-17 07:45:53 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "0daf6e2133392a42936da47b1c77879989d73a366f1e0cc5b93f8898ef336240",
+      "category": "Business",
+      "source": "Currents API",
+      "title": "Tea Board to discuss TradeForge auction platform glitches with stakeholders",
+      "hook": "Tea Board to discuss TradeForge auction platform glitches with stakeholders",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://bl-i.thgim.com/public/incoming/wk28yl/article71826199.ece/alternates/LANDSCAPE_1200/80759_15_10_2026_18_29_53_1_TEAPLANTATION.JPG",
+      "full_article_url": "https://www.thehindubusinessline.com/economy/agri-business/tea-board-to-meet-stakeholders-over-tradeforge-glitches/article71826123.ece",
+      "published_at": "2026-12-17 07:45:51 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "2d3594ef1767653bc3543176fc73a91d9d77d89ff82c13407258bc153a202bd7",
+      "category": "Business",
+      "source": "Currents API",
+      "title": "Nykaa shares rise 1.3% as it buys majority stake in Deepika Padukone’s 82 East",
+      "hook": "Nykaa shares rise 1.3% as it buys majority stake in Deepika Padukone’s 82 East",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://bl-i.thgim.com/public/markets/stock-markets/vm5q2o/article71826148.ece/alternates/LANDSCAPE_1200/Project%20Essence%20Picture.jpg",
+      "full_article_url": "https://www.thehindubusinessline.com/markets/stock-markets/nykaa-shares-rise-13-as-it-buys-majority-stake-in-deepika-padukones-82-east/article71826149.ece",
+      "published_at": "2026-12-17 07:45:50 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "6a711c87ba84a2d89f119efd6fe769fec480bce41c825daacd0496221c9c6076",
+      "category": "Business",
+      "source": "Currents API",
+      "title": "We can’t agree on what this NJ delicacy is called. But we can agree: It's delicious",
+      "hook": "We can’t agree on what this NJ delicacy is called. But we can agree: It's delicious",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://i.abcnewsfe.com/a/0b9d10dd-2ed5-48c3-a89e-a96fda98aab0/wirestory_ee26b0bb5d8a3a99951bde922c394c37_16x9.jpg?w=1600",
+      "full_article_url": "https://abcnews.com/Business/wireStory/agree-nj-delicacy-called-agree-delicious-138989337",
+      "published_at": "2026-12-17 07:43:53 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "1adf6b75279d95db0f30f359f68c719195a09af3f79f9103b0c5d3da55cc8fd5",
+      "category": "Business",
+      "source": "Currents API",
+      "title": "CCPC clears Uniphar's acquisition of TouchStore",
+      "hook": "CCPC clears Uniphar's acquisition of TouchStore",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://www.rte.ie/images/002564c7-1600.jpg",
+      "full_article_url": "https://www.rte.ie/news/business/2026/1217/1603202-uniphar-deal-approved-by-ccpc/",
+      "published_at": "2026-12-17 07:40:03 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "944675ba137527fc3c99098fe453c6201ec9cb8045d1520f994feb058e895e29",
+      "category": "Business",
+      "source": "Currents API",
+      "title": "Invesco Convertible Securities Fund Q3 2026 Commentary",
+      "hook": "Invesco Convertible Securities Fund Q3 2026 Commentary",
       "bullets": [
         "See full article for details",
         "Link below"
@@ -781,17 +978,17 @@
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
       "image_url": null,
-      "full_article_url": "https://seekingalpha.com/news/4683185-portfolio-check-the-biggest-sa-quant-upgrades-over-the-past-week",
-      "published_at": "2026-12-16 13:00:59 +0000",
+      "full_article_url": "https://seekingalpha.com/article/4978539-invesco-convertible-securities-fund-q3-2026-commentary",
+      "published_at": "2026-12-17 07:40:00 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "706468901922d3ab3b4e097257cd69562e139aed320940e8e1fd3056e3993214",
+      "id": "0e76e5ed701fb89895fc3db29b01ec05a0b6e359efb9a3bcb20cc45f3080d985",
       "category": "Business",
       "source": "Currents API",
-      "title": "Portfolio check: The biggest SA Quant downgrades over the past week",
-      "hook": "Portfolio check: The biggest SA Quant downgrades over the past week",
+      "title": "BlackRock Event Driven Equity Fund Q3 2026 Commentary",
+      "hook": "BlackRock Event Driven Equity Fund Q3 2026 Commentary",
       "bullets": [
         "See full article for details",
         "Link below"
@@ -799,35 +996,71 @@
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
       "image_url": null,
-      "full_article_url": "https://seekingalpha.com/news/4683183-portfolio-check-the-biggest-sa-quant-downgrades-over-the-past-week",
-      "published_at": "2026-12-16 13:00:33 +0000",
+      "full_article_url": "https://seekingalpha.com/article/4978538-blackrock-event-driven-equity-fund-q3-2026-commentary",
+      "published_at": "2026-12-17 07:40:00 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "3067ee27e252678ad5e60b770fb720b52cd70616e2ee71f049875109caf1ad29",
+      "id": "ef07e2ec424065bc6b18a6589359451bcafa6869dbefb672e08c178fc187448d",
       "category": "Business",
       "source": "Currents API",
-      "title": "Universal and Las Vegas Sphere group proposes new venue near Epic Universe",
-      "hook": "Universal and the Las Vegas Sphere group propose a major new venue near Epic Universe.",
+      "title": "‘Stay Ahead of Communist China’: Lawmakers Push Bill to Track Risks From Frontier AI Models Amid National",
+      "hook": "‘Stay Ahead of Communist China’: Lawmakers Push Bill to Track Risks From Frontier AI Models Amid National",
       "bullets": [
-        "The proposed entertainment venue will seat up to 18,000 spectators.",
-        "Project development would generate 2,000 construction jobs, though the exact location is unsettled."
+        "See full article for details",
+        "Link below"
       ],
-      "why_it_matters": "The project could dramatically expand Orlando's live entertainment market alongside Universal's massive theme park development.",
-      "read_time_sec": 15,
-      "image_url": null,
-      "full_article_url": "https://www.bizjournals.com/orlando/news/2026/12/16/universal-sphere-epic-universe-new-venue.html?ana=brss_1566",
-      "published_at": "2026-12-16 13:00:00 +0000",
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/17/U-S--Senator-elect-Jim-Banks-speaks-Tues.jpg",
+      "full_article_url": "https://www.benzinga.com/markets/tech/26/12/64236358/stay-ahead-of-communist-china-lawmakers-push-bill-to-track-risks-from-frontier-ai-models-amid-national-security-concerns",
+      "published_at": "2026-12-17 07:38:13 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "3c174ebf5626c08c63b5fba4a1cb2d81309c04d447ac99cce941c5d9c8977a30",
+      "id": "569c14c31d570a58b1a93f6c76e0f16696d68f5c389a07a3e774726121f983ab",
       "category": "Business",
       "source": "Currents API",
-      "title": "BP: Getting Back To Basics",
-      "hook": "BP: Getting Back To Basics",
+      "title": "Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
+      "hook": "Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://i.abcnewsfe.com/a/7568b19e-211b-4a43-b6f8-12d2dd0fa52b/wirestory_6594b5c3c6efd1493441d36fc1199bab_16x9.jpg?w=1600",
+      "full_article_url": "https://abcnews.com/Business/wireStory/asian-shares-advance-led-tech-stocks-after-wall-138996982",
+      "published_at": "2026-12-17 07:36:54 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "5f7c164343db3f28ef95d95d4c4c65e4b359591917f077ad0e9fd9ee4ba3c0ed",
+      "category": "Business",
+      "source": "Currents API",
+      "title": "Bank of England expected to raise interest rates again but decision set to be close",
+      "hook": "Bank of England expected to raise interest rates again but decision set to be close",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://i.abcnewsfe.com/a/96070076-9751-4c04-b963-2828ba73b3a2/wirestory_e59bc5a2204dde2a0505c7ff15b7b144_16x9.jpg?w=1600",
+      "full_article_url": "https://abcnews.com/Business/wireStory/bank-england-expected-raise-interest-rates-decision-set-138997358",
+      "published_at": "2026-12-17 07:36:15 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "f9be20193f82cd3bfe296d1556748de1bf81fd97b082752a4a5ba30ba4c0bd4b",
+      "category": "Business",
+      "source": "Currents API",
+      "title": "Dividend Investing: The Sweet Spot May Not Be At The Top",
+      "hook": "Dividend Investing: The Sweet Spot May Not Be At The Top",
       "bullets": [
         "See full article for details",
         "Link below"
@@ -835,17 +1068,17 @@
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
       "image_url": null,
-      "full_article_url": "https://seekingalpha.com/article/4978191-bp-getting-back-to-basics",
-      "published_at": "2026-12-16 13:00:00 +0000",
+      "full_article_url": "https://seekingalpha.com/article/4978524-dividend-investing-sweet-spot-may-not-be-top",
+      "published_at": "2026-12-17 07:36:00 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "a940f3eef971106da7fe7d0220a88b0cdf48bbf24943e35dfc6376cd72167d82",
+      "id": "f9c848a50cec497388a1b26883750f1c2759f903ed41743c58bbb4131a2ef0a5",
       "category": "Business",
       "source": "Currents API",
-      "title": "FormFactor, Inc. (FORM) Presents at 55th Annual Nasdaq Investor Conference Transcript",
-      "hook": "FormFactor, Inc. (FORM) Presents at 55th Annual Nasdaq Investor Conference Transcript",
+      "title": "Company Announcements",
+      "hook": "Company Announcements",
       "bullets": [
         "See full article for details",
         "Link below"
@@ -853,17 +1086,107 @@
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
       "image_url": null,
-      "full_article_url": "https://seekingalpha.com/article/4978260-formfactor-inc-form-presents-at-55th-annual-nasdaq-investor-conference-transcript",
-      "published_at": "2026-12-16 12:59:53 +0000",
+      "full_article_url": "https://markets.ft.com/data/announce/detail?dockey=600-202612170235PR_NEWS_EURO_ND__EN23002-1",
+      "published_at": "2026-12-17 07:35:00 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "4db94f487f381c9b468900bd1fe4947d130fd47694f2d0f4900ecbc390067a02",
+      "id": "1b312eee98c1984b7f632fbaa959bf9380349e65535d829fda5b908bd5d8fcf0",
       "category": "Business",
       "source": "Currents API",
-      "title": "Jabil shares jump after the beat and raise",
-      "hook": "Jabil shares jump after the beat and raise",
+      "title": "HDFC Bank shares slips as ESG Rating disclosed, stock hovers near ₹874",
+      "hook": "HDFC Bank shares slips as ESG Rating disclosed, stock hovers near ₹874",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://bl-i.thgim.com/public/incoming/t80fec/article71794418.ece/alternates/LANDSCAPE_1200/2026-10-08T123428Z_1588403643_RC2V5FA01T3X_RTRMADP_3_HDFC-BANK-CEO-SALARY.JPG",
+      "full_article_url": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-slips-as-esg-rating-disclosed-stock-hovers-near-874/article71826164.ece",
+      "published_at": "2026-12-17 07:33:18 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "42e45d289fe17894d75a949e6d4ce38b58256d2d79ac458b136cb330e064af74",
+      "category": "Business",
+      "source": "Currents API",
+      "title": "Alternative Bank offers up to 16.5% on N10 billion seven-year Sukuk",
+      "hook": "Alternative Bank offers up to 16.5% on N10 billion seven-year Sukuk",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://media.nairametrics.com/wp-content/uploads/2026/12/Alternative-Bank.jpeg",
+      "full_article_url": "https://nairametrics.com/?p=560329",
+      "published_at": "2026-12-17 07:32:25 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "601a94bc784862a63c9358763317a3960d982486f9f752edfb0f3c436ed92ac1",
+      "category": "Business",
+      "source": "Currents API",
+      "title": "TVS ILP acquires 24 acres in Haridwar for Grade A logistics park",
+      "hook": "TVS ILP acquires 24 acres in Haridwar for Grade A logistics park",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://bl-i.thgim.com/public/news/ny5pls/article71826120.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-17%20at%2011.45.14.jpeg",
+      "full_article_url": "https://www.thehindubusinessline.com/economy/logistics/tvs-ilp-to-develop-uttarakhands-first-grade-a-industrial-and-logistics-park-in-haridwar/article71826132.ece",
+      "published_at": "2026-12-17 07:31:53 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "4d47c1b79852cb1b670e4d2dc767ccc956673bba6459c607743218d3f74ff392",
+      "category": "Business",
+      "source": "Currents API",
+      "title": "Centre’s revised industrial norms put focus on long-term investment and job retention in J&K",
+      "hook": "Centre’s revised industrial norms put focus on long-term investment and job retention in J&K",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://bl-i.thgim.com/public/incoming/630az0/article71826128.ece/alternates/LANDSCAPE_1200/IMG_iStock-481565048_2_1_G0GUD4OR.jpg",
+      "full_article_url": "https://www.thehindubusinessline.com/news/national/centres-revised-industrial-norms-put-focus-on-long-term-investment-and-job-retention-in-jk/article71826152.ece",
+      "published_at": "2026-12-17 07:31:52 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "7fa585acb58b185aa000729e678da2e5bf5982de5c7fa814582d34919f1e9f37",
+      "category": "Business",
+      "source": "Currents API",
+      "title": "Zydus Lifesciences receives USFDA EIR for Ahmedabad plant",
+      "hook": "Zydus Lifesciences receives USFDA EIR for Ahmedabad plant",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://bl-i.thgim.com/public/incoming/1hnp5b/article71777959.ece/alternates/LANDSCAPE_1200/2026-09-19T000543Z_295008079_RC20MNA627GK_RTRMADP_3_USA-IPO-BIOTECH.JPG",
+      "full_article_url": "https://www.thehindubusinessline.com/companies/zydus-lifesciences-receives-usfda-eir-for-ahmedabad-plant/article71826114.ece",
+      "published_at": "2026-12-17 07:31:52 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "cf74c53752431737a5f316c04d75ba6b0033150758ca50155047bf8ee4089507",
+      "category": "Business",
+      "source": "Currents API",
+      "title": "PSG Financial Services websites restored after cybersecurity incident",
+      "hook": "PSG Financial Services websites restored after cybersecurity incident",
       "bullets": [
         "See full article for details",
         "Link below"
@@ -871,251 +1194,125 @@
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
       "image_url": null,
-      "full_article_url": "https://seekingalpha.com/news/4683253-jabil-shares-jump-after-beat-and-raise",
-      "published_at": "2026-12-16 12:59:47 +0000",
+      "full_article_url": "https://www.businessday.co.za/companies/company-strategy/2026-12-17-psg-financial-services-websites-restored-after-cybersecurity-incident/",
+      "published_at": "2026-12-17 07:31:00 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "199c1904947c36602390523d6d93fd13eb1896b274f494b4495f4cc71ec3a2c6",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Flogas to increase gas and electricity prices in January",
-      "hook": "Flogas to increase gas and electricity prices in January",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://www.rte.ie/images/0024050a-1600.jpg",
-      "full_article_url": "https://www.rte.ie/news/business/2026/1216/1603119-flogas-price-increases/",
-      "published_at": "2026-12-16 12:51:17 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "d4eed1d7d6c48063069e431bd12ed4e40b5f045a1fb3b5605ade061f44b01008",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Why Twin Cities: Niron Magnetics CEO on why he chose MN as his home after living around the world",
-      "hook": "Why Twin Cities: Niron Magnetics CEO on why he chose MN as his home after living around the world",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": null,
-      "full_article_url": "https://www.bizjournals.com/twincities/news/2026/12/16/why-twin-cites-jonathan-rowntree-niron-magnetics.html?ana=brss_1566",
-      "published_at": "2026-12-16 12:50:57 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "350c8f1b5b7b506b03ec9aeafdd15ebe3924504d61a246aeeea6685d7d83f0ca",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "BREAKING: Selling pressure persists in major stocks in midday trading despite market recovery",
-      "hook": "BREAKING: Selling pressure persists in major stocks in midday trading despite market recovery",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": null,
-      "full_article_url": "https://nairametrics.com/?p=560202",
-      "published_at": "2026-12-16 12:49:06 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "7f7615febeae05ad4ddbcf4aa98836a58f2bc0ac8458ed3329cb454212a11224",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Before the Flames: Raytron Industrial Launches Dual-Spectrum Thermal Cameras for Early Fire Detection",
-      "hook": "Before the Flames: Raytron Industrial Launches Dual-Spectrum Thermal Cameras for Early Fire Detection",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://mmx.prnewswire.com/media/MS2054080/20261215052910EST_image_1.jpg?id=OA3132073&p=facebook",
-      "full_article_url": "https://www.prnewswire.com/news-releases/before-the-flames-raytron-industrial-launches-dual-spectrum-thermal-cameras-for-early-fire-detection-302967855.html",
-      "published_at": "2026-12-16 12:48:00 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "89f9b0fcadc94864f4a5904d445bc94cea8b9588ca18518abe30aceebb4b22cf",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Curaleaf Expands Central Florida Retail Presence with Dispensary Openings in Deltona and DeLand",
-      "hook": "Curaleaf Expands Central Florida Retail Presence with Dispensary Openings in Deltona and DeLand",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://mmx.prnewswire.com/media/MS1545151/image124200-ID-1dd17c09c26d-Logo.jpg?id=OA3133484&p=facebook",
-      "full_article_url": "https://www.prnewswire.com/news-releases/curaleaf-expands-central-florida-retail-presence-with-dispensary-openings-in-deltona-and-deland-302968847.html",
-      "published_at": "2026-12-16 12:45:00 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "621119348cd0f2f30446bb4c40800f8fb7fa24025fca3f19d152ac7910338877",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Keystone Access Partners Announces Partnership with Helson’s Garage Doors, Expanding into Chicagoland",
-      "hook": "Keystone Access Partners Announces Partnership with Helson’s Garage Doors, Expanding into Chicagoland",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": null,
-      "full_article_url": "http://www.businesswire.com/news/home/20261215860265/en/Keystone-Access-Partners-Announces-Partnership-with-Helson%E2%80%99s-Garage-Doors-Expanding-into-Chicagoland/",
-      "published_at": "2026-12-16 12:45:00 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "7eee4fa928537f2e20a705fb7ff48a8f67b131a9fe991767af33efd921108bed",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "2026 in Review: Harley-Davidson's new CEO rolled out strategy with cheaper models, cost cuts",
-      "hook": "2026 in Review: Harley-Davidson's new CEO rolled out strategy with cheaper models, cost cuts",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": null,
-      "full_article_url": "https://www.bizjournals.com/milwaukee/news/2026/12/16/harley-davidson-look-back.html?ana=brss_1566",
-      "published_at": "2026-12-16 12:42:21 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "b07a83412f627105191cb9249506b80327faf7854add09dac9037bc250055ba4",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Why Children Fall Sick During Seasonal Changes And When Parents Should Worry",
-      "hook": "Why Children Fall Sick During Seasonal Changes And When Parents Should Worry",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://c.ndtvimg.com/2026-12/j5zamas2c_indian-child-photo-unsplash_625x300_16_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1600,height=900",
-      "full_article_url": "https://www.ndtvprofit.com/lifestyle/why-children-fall-sick-during-seasonal-changes-and-when-parents-should-worry-12473161",
-      "published_at": "2026-12-16 12:41:46 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "c9b2a3e7597cf247d73352e95cddcbb3d0fa3d1ea295f7610e2264853161ab91",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Saurav Das Passport Row: Birthplace, Father's Identity Questioned By Passport Office In Delhi High Court",
-      "hook": "Saurav Das Passport Row: Birthplace, Father's Identity Questioned By Passport Office In Delhi High Court",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://c.ndtvimg.com/2026-12/qselb3o85_v_625x300_16_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1600,height=900",
-      "full_article_url": "https://www.ndtvprofit.com/india/saurav-das-passport-row-birthplace-fathers-identity-questioned-by-passport-office-in-delhi-high-court-12473131",
-      "published_at": "2026-12-16 12:41:40 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "930a519451ba15d760a61342aa5e2c720e5f8ab74feccbe46b882b1c15fb772e",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Food Bank CEO on returning to lead $240M operation and navigating merger",
-      "hook": "Food Bank CEO on returning to lead $240M operation and navigating merger",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": null,
-      "full_article_url": "https://www.bizjournals.com/triangle/news/2026/12/16/food-bank-ceo-amy-beros-business-leaders.html?ana=brss_1566",
-      "published_at": "2026-12-16 12:41:10 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "fbfd959c9a28459a4f11556fc4539a4a71ea5a66c300555918093887946860b4",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Trump, Xi Agree to Chip 'Cooperation' at G20 as US Signals More Semiconductor Exports to China, Says Chin",
-      "hook": "Trump, Xi Agree to Chip 'Cooperation' at G20 as US Signals More Semiconductor Exports to China, Says Chin",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/16/President-Donald-J--Trump-Participates-I.jpg",
-      "full_article_url": "https://www.benzinga.com/markets/tech/26/12/64197712/trump-xi-agree-to-chip-cooperation-at-g20-as-us-signals-more-semiconductor-exports-to-china-says-chinese-state-media",
-      "published_at": "2026-12-16 12:40:10 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "b6464b15f2c9f863be7bb2d48e507a9fac79b953533b5544561e52b7dc72d1a2",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Marvell Technology: A Strong Buy As AI Growth Outpaces Valuation Fears",
-      "hook": "Marvell Technology: A Strong Buy As AI Growth Outpaces Valuation Fears",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": null,
-      "full_article_url": "https://seekingalpha.com/article/4978203-marvell-technology-a-strong-buy-as-ai-growth-outpaces-valuation-fears",
-      "published_at": "2026-12-16 12:40:00 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "bdc8bf527f8811a0975b6739faccdfbfabe674f770f6e973305749cc6e17aadf",
-      "category": "Business",
-      "source": "Currents API",
-      "title": "Top Wall Street Forecasters Revamp Cintas Expectations Ahead Of Q2 Earnings - Cintas (NASDAQ:CTAS)",
-      "hook": "Top Wall Street Forecasters Revamp Cintas Expectations Ahead Of Q2 Earnings - Cintas (NASDAQ:CTAS)",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/16/Cintas-Facility-Services-Van--Manassas--.jpg",
-      "full_article_url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64197676/top-wall-street-forecasters-revamp-cintas-expectations-ahead-of-q2-earnings",
-      "published_at": "2026-12-16 12:39:06 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "d7cb05c92d5fb3c600341bcec1d88a9974421d196a3f17a73d31577377b8ed1c",
+      "id": "a1d87e5d1751486c66a0a3d92c55b17393c4b94d153a03a5c07c611cd916363f",
       "category": "World",
       "source": "Currents API",
-      "title": "Disputes stall Coalition of the Willing’s effort to develop Patriot alternative — media",
-      "hook": "Disputes stall Coalition of the Willing’s effort to develop Patriot alternative — media",
+      "title": "China extends visa-free policy to 49 countries until 2028",
+      "hook": "China extends visa-free policy to 49 countries until 2028",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://www.nation.com.pk/digital_images/large/2026-12-17/china-extends-visa-free-policy-49-countries-2028-1797493996-2538.jpg",
+      "full_article_url": "https://www.nation.com.pk/17-Dec-2026/china-extends-visa-free-policy-49-countries-2028",
+      "published_at": "2026-12-17 07:53:34 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "88cbd30e9635e51e9164481c723af7ca34c8e94bbd9507ba95f0f732062e98f2",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Trump vetoes Epstein files bill minutes before midnight deadline, will lawmakers override it",
+      "hook": "Trump vetoes Epstein files bill minutes before midnight deadline, will lawmakers override it",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://cdn.dnaindia.com/sites/default/files/styles/full/public/2026/12/17/2763610-president-donald-trump-file-photoani.jpg",
+      "full_article_url": "https://www.dnaindia.com/world/report-trump-vetoes-epstein-files-bill-minutes-before-midnight-deadline-will-lawmakers-override-it-3225627",
+      "published_at": "2026-12-17 07:41:00 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "a6d1d9c9b5d1ff4020d4b71f368b1b0204ac3af1732aa2d57a8af1afcaf8d09b",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Roster justice, more leave? The 20 suggestions to reshape workers’ rights",
+      "hook": "Roster justice, more leave? The 20 suggestions to reshape workers’ rights",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://static.ffx.io/images/$zoom_0.2536%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_328%2C$y_0/t_crop_custom/q_86%2Cf_auto/77fe3df5b4a8a2299a2f7c6e0e54c9b644885042",
+      "full_article_url": "https://www.smh.com.au/politics/federal/roster-justice-more-leave-the-20-suggestions-to-reshape-workers-rights-20261217-p61naf.html",
+      "published_at": "2026-12-17 07:34:41 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "5438391e41fab07717efdb83ca258c4cd48c4d4c41042cac3d06c039234c5b5d",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Cops uncover $300m worth of stolen Nvidia chips",
+      "hook": "Cops uncover $300m worth of stolen Nvidia chips",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://static.ffx.io/images/w_800%2Ch_450%2Cc_fill%2Cg_auto:faces/q_86%2Cf_auto/766de1b783651866e28157cb585d2149976c513d",
+      "full_article_url": "https://www.smh.com.au/national/cops-uncover-300m-worth-of-stolen-nvidia-chips-20261217-p61nek.html",
+      "published_at": "2026-12-17 07:34:09 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "cbde17ec0195df02c7aafa4b11559b25d56c3f323865c9c2194cd8b7b86ac246",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Man shot dead by police in Toowoomba",
+      "hook": "Man shot dead by police in Toowoomba",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": null,
+      "full_article_url": "https://www.smh.com.au/national/man-shot-dead-by-police-in-toowoomba-20261217-p61nel.html",
+      "published_at": "2026-12-17 07:34:00 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "9dd59f953c7207d8ecf9270d8e705bb8dc8138755aef925076dde32f82cc1c32",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Banksy confirms new mural on Newport vape shop is his work",
+      "hook": "Banksy confirms new mural on Newport vape shop is his work",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://www.irishtimes.com/resizer/v2/FR7OPXEOBSEXETCWIUGC6B23Z4.jpg?smart=true&auth=8517972423ebc6d6ea3d00947f96ad26aee6c3b2ed4315a635d7656d610b0595&width=1200&height=630",
+      "full_article_url": "https://www.irishtimes.com/world/uk/2026/12/17/banksy-confirms-new-mural-on-newport-vape-shop-is-his-work/",
+      "published_at": "2026-12-17 07:33:39 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "f989ff350a4f096eaf5e1b366081b0def80031d1f06592217de68bff850f4d53",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Price of Brent oil up over 2% on London’s ICE",
+      "hook": "Price of Brent oil up over 2% on London’s ICE",
       "bullets": [
         "See full article for details",
         "Link below"
@@ -1123,17 +1320,161 @@
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
       "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-      "full_article_url": "https://tass.com/world/2236229",
-      "published_at": "2026-12-16 12:53:38 +0000",
+      "full_article_url": "https://tass.com/economy/2236629",
+      "published_at": "2026-12-17 07:32:05 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "76217b4cf9b72199090f85fe98940d6471fc3c60706ae66f3b5cb18011791955",
+      "id": "acec3b659fe22b14be9c5f4b64d2e1674f95f57fa628234f2dd56ba21ee22b27",
       "category": "World",
       "source": "Currents API",
-      "title": "Russia, Qatar eyeing digital technology projects — First Deputy PM",
-      "hook": "Russia, Qatar eyeing digital technology projects — First Deputy PM",
+      "title": "Evri incorrectly categorises parcels daily, couriers claim",
+      "hook": "Evri incorrectly categorises parcels daily, couriers claim",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://static.independent.co.uk/2026/12/16/12/e08bdcbe7cc8beea23358f38c23dacbbY29udGVudHNlYXJjaGFwaSwxNzk3NTA5NTMz-2.80839344.jpg?width=1200&height=800&crop=1200:800",
+      "full_article_url": "https://www.independent.co.uk/news/uk/home-news/evri-serious-fraud-office-probe-parcel-b3104311.html",
+      "published_at": "2026-12-17 07:31:37 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "0fa6777b0a14eb6f9fff747e5a87278a21e8719b43d2acb944a16b946ecca607",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Life lessons learnt beyond the classroom",
+      "hook": "Life lessons learnt beyond the classroom",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://static.ffx.io/images/$zoom_0.2942%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_12/t_crop_custom/q_86%2Cf_auto/d7bed83913351c8414a76227c9a4ce11f32d4071",
+      "full_article_url": "https://www.smh.com.au/national/nsw/life-lessons-learnt-beyond-the-classroom-20261217-p61n1b.html",
+      "published_at": "2026-12-17 07:30:00 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "0d917009f17dfe411b6921c37295e298bc82c8ad2bc2c672292b509a25ce7495",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Experts warn that cyber attackers are better equipped than ever",
+      "hook": "Experts warn that cyber attackers are better equipped than ever",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": null,
+      "full_article_url": "https://www.smh.com.au/national/experts-warn-that-cyber-attackers-are-better-equipped-than-ever-20261217-p61nei.html",
+      "published_at": "2026-12-17 07:29:29 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "b170558e7a2aa22f54d40e980b701ed8a9fcc735fcf3d18c48a4d4812c807327",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Government urges people not to panic buy",
+      "hook": "Government urges people not to panic buy",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": null,
+      "full_article_url": "https://www.smh.com.au/national/government-urges-people-not-to-panic-buy-20261217-p61neg.html",
+      "published_at": "2026-12-17 07:29:24 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "aae910498e9a41818738c644171426c1b424649fa3bfd93b79d071aab7f586b1",
+      "category": "World",
+      "source": "Currents API",
+      "title": "US fighter pilot being extradited back to the US after spying allegations",
+      "hook": "US fighter pilot being extradited back to the US after spying allegations",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": null,
+      "full_article_url": "https://www.smh.com.au/national/us-fighter-pilot-being-extradited-back-to-the-us-after-spying-allegations-20261217-p61neh.html",
+      "published_at": "2026-12-17 07:28:59 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "a283610145d9fdf4f20ba80a5a062a2e81b681e8c53e88646fdeb72bdbb80f69",
+      "category": "World",
+      "source": "Currents API",
+      "title": "\"Lone wolf\" who plotted to behead King Charles, fly Islamic flag over Buckingham Palace, sentenced to 20 years",
+      "hook": "\"Lone wolf\" who plotted to behead King Charles, fly Islamic flag over Buckingham Palace, sentenced to 20 years",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/17/94d2e5e4-1524-4251-8c80-88d52d6e9d8a/thumbnail/1200x630/f7987798fc199d09013e25b48954ba2b/ilyas-akhtariktar.jpg",
+      "full_article_url": "https://www.cbsnews.com/news/uk-terror-plot-king-charles-behead-ilyas-akhtar-lone-wolf-islamic-terrorism/",
+      "published_at": "2026-12-17 07:18:44 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "4dee4b83001da64d0ccd201b6e24f460b14de87452fe06111137c4553af12dba",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Prince Harry and Meghan Markle denied royal palace stay during family trip to see London Christmas lights",
+      "hook": "Prince Harry and Meghan Markle denied royal palace stay during family trip to see London Christmas lights",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://prod-img.independent.ie/public/incoming/q17q3u-4aaac8a7-4c28-.jpg/alternates/SIXTEEN_NINE_1200/4aaac8a7-4c28-.jpg",
+      "full_article_url": "https://www.independent.ie/world-news/prince-harry-and-meghan-markle-denied-royal-palace-stay-during-family-trip-to-see-london-christmas-lights/a/166335583.html",
+      "published_at": "2026-12-17 07:15:00 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "626228c8e267a336dc9a462d7d7473b990b938821037a30fc78bc0a2e4a949b6",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Who was Sandip Deb? Indian-origin man shoots wife, daughter, kills himself in California",
+      "hook": "Who was Sandip Deb? Indian-origin man shoots wife, daughter, kills himself in California",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://cdn.dnaindia.com/sites/default/files/styles/full/public/2026/12/17/2763607-untitled-design-2026-12-17t123212.474.jpg",
+      "full_article_url": "https://www.dnaindia.com/world/report-who-was-sandip-deb-indian-origin-man-shoots-wife-daughter-kills-himself-in-california-3225624",
+      "published_at": "2026-12-17 07:04:42 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "da3cf15a9e9a34cb1e9dc5a1b2ae4f53c57db3cb3ae5a517832e4d9e69d02fbe",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Russian stocks up as main trading session opens",
+      "hook": "Russian stocks up as main trading session opens",
       "bullets": [
         "See full article for details",
         "Link below"
@@ -1141,17 +1482,35 @@
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
       "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-      "full_article_url": "https://tass.com/economy/2236243",
-      "published_at": "2026-12-16 12:50:24 +0000",
+      "full_article_url": "https://tass.com/economy/2236621",
+      "published_at": "2026-12-17 07:04:27 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "15ddeab900c4cd4f9e3456d7f898f95d9556b297bba39b96985e09f013635685",
+      "id": "9987c9a12bb8599972e065a6ae8e09fc330a3cec7b31396f686213ce1fd4d75f",
       "category": "World",
       "source": "Currents API",
-      "title": "Russia sees potential in implementing joint projects with Qatar",
-      "hook": "Russia sees potential in implementing joint projects with Qatar",
+      "title": "Sporting Club Hotel",
+      "hook": "Sporting Club Hotel",
+      "bullets": [
+        "See full article for details",
+        "Link below"
+      ],
+      "why_it_matters": "Read the full article for context.",
+      "read_time_sec": 180,
+      "image_url": "https://static.ffx.io/images/$zoom_0.3196%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_59%2C$y_120/t_crop_custom/q_86%2Cf_auto/t_metro_goodfood_no_label_no_age_social_wm/93255ff16892cbe8d7175d1a432225f0265e54a0",
+      "full_article_url": "https://www.smh.com.au/goodfood/melbourne-eating-out/sporting-club-hotel-brunswick-20261217-p61nah.html",
+      "published_at": "2026-12-17 07:03:32 +0000",
+      "cve_ids": [],
+      "saved": false
+    },
+    {
+      "id": "0ffb43471e4e554f71ba082a6167f66690964430475fd70fa322e4e645fd96b0",
+      "category": "World",
+      "source": "Currents API",
+      "title": "Europe’s daily LNG imports reach all-time high— TASS calculations",
+      "hook": "Europe’s daily LNG imports reach all-time high— TASS calculations",
       "bullets": [
         "See full article for details",
         "Link below"
@@ -1159,427 +1518,60 @@
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
       "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-      "full_article_url": "https://tass.com/economy/2236233",
-      "published_at": "2026-12-16 12:48:29 +0000",
+      "full_article_url": "https://tass.com/economy/2236617",
+      "published_at": "2026-12-17 07:00:44 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "fd95c5444f8706df871c7a7866c6d9c34505773bc1574cc4ef20444239cc8c87",
+      "id": "e9d9f2373ce4750a721b85ba8280c5732c12dbd918bd8884fc6368884c3126af",
       "category": "World",
       "source": "Currents API",
-      "title": "US envoys Kushner and Witkoff attend second day of Russia-Ukraine prisoner swap",
-      "hook": "US envoys Kushner and Witkoff attend second day of Russia-Ukraine prisoner swap",
+      "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
+      "hook": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
-      "full_article_url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
-      "published_at": "2026-12-16 12:45:48 +0000",
+      "image_url": "https://i.guim.co.uk/img/media/b2cf6174cb0c2f4ffd936f248661c3105c9d9ead/0_273_1200_960/master/1200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5d6bcd2c5f29e37a01966b57d92f7a74",
+      "full_article_url": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships",
+      "published_at": "2026-12-17 07:00:07 +0000",
       "cve_ids": [],
       "saved": false
     },
     {
-      "id": "632051af84711263f6c305a34d42c3cf781cfe1923953d27cbdce898ef81aae4",
+      "id": "e326e0a794d238b70173945c845f8310372154b97bcc45a0080c610ce245b394",
       "category": "World",
       "source": "Currents API",
-      "title": "Tourist traffic between Russia, Qatar declined — Russian First Deputy PM",
-      "hook": "Tourist traffic between Russia, Qatar declined — Russian First Deputy PM",
+      "title": "Injuries in Ryazan and 408 UAVs: aftermath of attacks",
+      "hook": "Injuries in Ryazan and 408 UAVs: aftermath of attacks",
       "bullets": [
         "See full article for details",
         "Link below"
       ],
       "why_it_matters": "Read the full article for context.",
       "read_time_sec": 180,
-      "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-      "full_article_url": "https://tass.com/economy/2236227",
-      "published_at": "2026-12-16 12:45:14 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "a949b78543899f4dde5388521cb8ab807cf640443753db5f18de9ac266bffe8d",
-      "category": "World",
-      "source": "Currents API",
-      "title": "Turkey to strictly adhere to Montreux Convention regulating straits navigation — minister",
-      "hook": "Turkey to strictly adhere to Montreux Convention regulating straits navigation — minister",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-      "full_article_url": "https://tass.com/world/2236225",
-      "published_at": "2026-12-16 12:44:57 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "c99b0d4f252ec580fb07c2d02e047391e9d82a4d58742fcc840db958b654dee5",
-      "category": "World",
-      "source": "Currents API",
-      "title": "Rescuers continue searching site of Serbian arms factory blast as EU sends help",
-      "hook": "Rescuers continue searching site of Serbian arms factory blast as EU sends help",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://i.abcnewsfe.com/a/8aaf3f59-d708-484a-86c3-c34b8026a486/wirestory_1fa03b4fedd85b65eb5958dd4bf7bd3b_16x9.jpg?w=1600",
-      "full_article_url": "https://abcnews.com/International/wireStory/rescuers-continue-searching-site-serbian-arms-factory-blast-138969032",
-      "published_at": "2026-12-16 12:44:39 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "85841a1f27752d5b7334ed16cfa0a3885de9072d8557aba6d8116307bd25e476",
-      "category": "World",
-      "source": "Currents API",
-      "title": "Far-right British activist known as Tommy Robinson avoids jail over harrassment",
-      "hook": "Far-right British activist known as Tommy Robinson avoids jail over harrassment",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://i.abcnewsfe.com/a/8ddc1b86-a2c7-4869-b15f-8db6dd4759ae/wirestory_3231bff2090e3c0dd62eeaef02be67dd_16x9.jpg?w=1600",
-      "full_article_url": "https://abcnews.com/International/wireStory/british-activist-tommy-robinson-avoids-jail-term-harassing-138967851",
-      "published_at": "2026-12-16 12:43:51 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "0c17cca6bf9a12a433c7e5b63a7f1ac63bd9606eef0ae2c59eaf621b85f14716",
-      "category": "World",
-      "source": "Currents API",
-      "title": "Seoul reports detecting several ballistic missiles launched from North Korea",
-      "hook": "Seoul reports detecting several ballistic missiles launched from North Korea",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-      "full_article_url": "https://tass.com/world/2236223",
-      "published_at": "2026-12-16 12:43:28 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "ef73af1e5f19e7e91b05766b6f3328abac3170fc1a7aafbc130e99a1a9f92b1e",
-      "category": "World",
-      "source": "Currents API",
-      "title": "‘I don’t want to make any money’: Trump brings G20 into his world, on his terms, and with his brand",
-      "hook": "‘I don’t want to make any money’: Trump brings G20 into his world, on his terms, and with his brand",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://www.irishtimes.com/resizer/v2/4KNTE6Q7MQ6GDFLT3ZXB2ALGBE.jpg?smart=true&auth=1cf3972da3a89d6da2ebd94ff6ddde4188dcef6e3a60ab7bd5b5b6b60fffddc9&width=1200&height=630",
-      "full_article_url": "https://www.irishtimes.com/world/us/2026/12/16/i-dont-want-to-make-any-money-trump-brings-g20-into-his-world-on-his-terms-and-with-his-brand/",
-      "published_at": "2026-12-16 12:39:26 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "9031749a90d85d55854c9a0adcfa4675ddc0b4f918c9a5c7d4d872c30a416e84",
-      "category": "World",
-      "source": "Currents API",
-      "title": "Great Britain still treats many countries as colonies — Russian lawmaker",
-      "hook": "Great Britain still treats many countries as colonies — Russian lawmaker",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-      "full_article_url": "https://tass.com/politics/2236213",
-      "published_at": "2026-12-16 12:37:57 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "bcb32bec381a68d5e7a8e3a067d80afb27ec0e747c08142572cd72e3cd78db21",
-      "category": "World",
-      "source": "Currents API",
-      "title": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market",
-      "hook": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://image.cnbcfm.com/api/v1/image/107392775-1711455744882-gettyimages-1397964265-img_1212.jpeg?v=1757684311&w=1920&h=1080",
-      "full_article_url": "https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html",
-      "published_at": "2026-12-16 12:35:53 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "d79e76052e5802a7702131ec726e84bd93fbb12f61c82febc1cf42a3a87035dc",
-      "category": "World",
-      "source": "Currents API",
-      "title": "Zelenskyy seeks European backing to build a new missile defense system for Ukraine",
-      "hook": "Zelenskyy seeks European backing to build a new missile defense system for Ukraine",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://i.abcnewsfe.com/a/461a6311-f6e6-4913-be2c-23ba6669083a/wirestory_a73561496052f9120e28dc3790804656_16x9.jpg?w=1600",
-      "full_article_url": "https://abcnews.com/International/wireStory/zelenskyy-seeks-european-backing-build-new-missile-defense-138968032",
-      "published_at": "2026-12-16 12:34:40 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "65b9ecc0c2ec2bb6f78d44853c1969bbfd07d1dbe1c20e3b5888423a6375fbab",
-      "category": "World",
-      "source": "Currents API",
-      "title": "Crimea nationalizes over 6,100 properties of 550 individuals, companies since 2022",
-      "hook": "Crimea nationalizes over 6,100 properties of 550 individuals, companies since 2022",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-      "full_article_url": "https://tass.com/politics/2236201",
-      "published_at": "2026-12-16 12:31:47 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "d563b897d172ecd77fdce2e9d6dc1fa6342187c5c46f06abadf0d7d7b0a33c00",
-      "category": "World",
-      "source": "Currents API",
-      "title": "Russia to expand port facilities for petroleum products by start of 2027",
-      "hook": "Russia to expand port facilities for petroleum products by start of 2027",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-      "full_article_url": "https://tass.com/economy/2236191",
-      "published_at": "2026-12-16 12:30:20 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "e82fdbf0a8f93551820cc525b871a048166cd281892c8c932c78505edede1f5e",
-      "category": "World",
-      "source": "Currents API",
-      "title": "Moscow to factor Netherlands’ actions into military planning — Russian embassy",
-      "hook": "Moscow to factor Netherlands’ actions into military planning — Russian embassy",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-      "full_article_url": "https://tass.com/politics/2236197",
-      "published_at": "2026-12-16 12:27:24 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "e500ebd1bb483c07211653c726dff182b783d5f85a96483d7f70ae2737ed4abf",
-      "category": "World",
-      "source": "Currents API",
-      "title": "'Another insult' as Trump team leaves diplomats in the dark on secret trip: report",
-      "hook": "'Another insult' as Trump team leaves diplomats in the dark on secret trip: report",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://www.rawstory.com/media-library/us-secretary-of-state-marco-rubio-speaks-to-reporters-before-departing-from-joint-base-andrews-in-maryland-on-july-19-2026-sec.jpg?id=67608650&width=1200&height=600&coordinates=0%2C416%2C0%2C417",
-      "full_article_url": "https://www.rawstory.com/state-department-turmoil-new-report/",
-      "published_at": "2026-12-16 12:19:34 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "4a044b8c1c39d880183bef1f4c3252c56d14a6e372367b70c9357758aac084c2",
-      "category": "World",
-      "source": "Currents API",
-      "title": "Far-right activist Tommy Robinson given suspended sentence for harassing journalists",
-      "hook": "Far-right activist Tommy Robinson given suspended sentence for harassing journalists",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://www.irishtimes.com/resizer/v2/L4STTVXIZP6NHLSIY77MBLX52A.jpg?smart=true&auth=7cab571fc95aecc9ada70943f3cb035d737da99ab1074ef5a7e0552296d170e3&width=1200&height=630",
-      "full_article_url": "https://www.irishtimes.com/world/uk/2026/12/16/far-right-activist-tommy-robinson-given-suspended-sentence-for-harassing-journalists/",
-      "published_at": "2026-12-16 12:17:01 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "f517deaed7d6d71dd92bb3c6e0292ab746ab2661cc1a709a6e977a77717b50e0",
-      "category": "World",
-      "source": "Currents API",
-      "title": "Russia was second after the US by value of LNG supplies to Europe",
-      "hook": "Russia was second after the US by value of LNG supplies to Europe",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-      "full_article_url": "https://tass.com/economy/2236187",
-      "published_at": "2026-12-16 12:16:55 +0000",
-      "cve_ids": [],
-      "saved": false
-    },
-    {
-      "id": "8e17c4ea0304d32b68279c29dabb7abb781dd3136ddd227a082cc144ddb6eae8",
-      "category": "World",
-      "source": "Currents API",
-      "title": "EU paid maximum for US LNG since September 2022 in October 2026",
-      "hook": "EU paid maximum for US LNG since September 2022 in October 2026",
-      "bullets": [
-        "See full article for details",
-        "Link below"
-      ],
-      "why_it_matters": "Read the full article for context.",
-      "read_time_sec": 180,
-      "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-      "full_article_url": "https://tass.com/world/1699015",
-      "published_at": "2026-12-16 12:15:30 +0000",
+      "image_url": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261217/1496621.jpg",
+      "full_article_url": "https://tass.com/politics/2236615",
+      "published_at": "2026-12-17 06:58:28 +0000",
       "cve_ids": [],
       "saved": false
     }
   ],
   "weekly_recap": {
-    "generated_at": "2026-12-16T13:21:04Z",
+    "generated_at": "2026-12-17T08:12:39Z",
     "title": "Weekly Intelligence & Viral Roundup",
     "period": "Last 7 Days",
     "categories": {
       "Cybersecurity": [
         {
-          "id": "60487b18e11911780741e89bcf44b5e66b7a6aea70e14b4851a5eb49dde49c3d",
+          "id": "5d490b5b0726077fa822eca49521dd1f760bcd87be6023273c1c00d635569730",
           "category": "Cybersecurity",
-          "source": "The Hacker News",
-          "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-          "hook": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-          "bullets": [
-            "See full article for details",
-            "Link below"
-          ],
-          "why_it_matters": "Read the full article for context.",
-          "read_time_sec": 180,
-          "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_PpaL8ri1rTJcCPT-Hk2MCkiZI41bHlLtf4gerRf6g2cJ00lMKIfP9LSVZm3kPwfHcSo26NWls4TXYuSQ1miEzKZRvqtTLy5mJN-9d8d_5qCntoON9euv-gJXk5ylQ3ZDz725NDv434f0qKXgxAcRPh0W3Gb__7KCsE5eCAEYIcNzdlcDbdi6LBbsclWx/s1600/vmaware-onlyoffice.jpg",
-          "full_article_url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-          "published_at": "2026-12-16T05:46:48Z",
-          "cve_ids": [
-            "CVE-2023-34939",
-            "CVE-2026-123890",
-            "CVE-2026-123903",
-            "CVE-2026-142119"
-          ],
-          "saved": false,
-          "viral_badge": "🔥 CVE-2023-34939 Critical",
-          "viral_rank": 1,
-          "impact_summary": "Read the full article for context."
-        },
-        {
-          "id": "f6332e48a957833fcd09f88e2d304ee882636fb3826f091334f005e1f3f5a19d",
-          "category": "Cybersecurity",
-          "source": "The Hacker News",
-          "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-          "hook": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-          "bullets": [
-            "See full article for details",
-            "Link below"
-          ],
-          "why_it_matters": "Read the full article for context.",
-          "read_time_sec": 180,
-          "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9uSxZETlJKJ4XxQSsAbyIv5p9LBD_-Q3iB4kAzNlbUrhBRDHIhFwRRDNGY84Z2TwDWdpgfuM4SD3QnTwzfSH4kAt0lWcjW4txdffoyBbEX0PIllTIf5TJzgaIravdzyIHN2NLrU3g9Bz-Gvmj9DYyOYsm2iTWZxT-HIElJ3Aa_h4JTUeA0eHTWwvLT8fe/s1600/sap-flaw.jpg",
-          "full_article_url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-          "published_at": "2026-12-16T10:24:02Z",
-          "cve_ids": [
-            "CVE-2025-42884",
-            "CVE-2026-120017"
-          ],
-          "saved": false,
-          "viral_badge": "🔥 CVE-2025-42884 Critical",
-          "viral_rank": 2,
-          "impact_summary": "Read the full article for context."
-        },
-        {
-          "id": "7756185d9725cd3c40ff638e4d4ad5bba8c85194f8810a5f07d71dce912a5089",
-          "category": "Cybersecurity",
-          "source": "SecurityWeek",
-          "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
-          "hook": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
-          "bullets": [
-            "See full article for details",
-            "Link below"
-          ],
-          "why_it_matters": "Read the full article for context.",
-          "read_time_sec": 180,
-          "image_url": "https://www.securityweek.com/wp-content/uploads/2026/10/Oracle.jpeg",
-          "full_article_url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-          "published_at": "2026-12-16T13:05:45Z",
-          "cve_ids": [
-            "CVE-2026-127507",
-            "CVE-2026-98432"
-          ],
-          "saved": false,
-          "viral_badge": "🔥 CVE-2026-127507 Critical",
-          "viral_rank": 3,
-          "impact_summary": "Read the full article for context."
-        }
-      ],
-      "Technology": [
-        {
-          "id": "ed6bc0196a06807a8f11f1ed67d2452f5215365a1a7addaf1cf5e68d93213461",
-          "category": "Technology",
-          "source": "Currents API",
-          "title": "Siri AI makes the HomePod Mini 2 smarter but slower",
-          "hook": "Siri AI makes the HomePod Mini 2 smarter but slower",
-          "bullets": [
-            "See full article for details",
-            "Link below"
-          ],
-          "why_it_matters": "Read the full article for context.",
-          "read_time_sec": 180,
-          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7134.jpeg?quality=90&strip=all&crop=0%2C21.465968586387%2C100%2C78.534031413613&w=1200",
-          "full_article_url": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
-          "published_at": "2026-12-16 13:00:00 +0000",
-          "cve_ids": [],
-          "saved": false,
-          "viral_badge": "🔥 Top Technology Story",
-          "viral_rank": 1,
-          "impact_summary": "Read the full article for context."
-        },
-        {
-          "id": "5410a117d95cea166ab181dc843c89513a0ff0cf0bde662ba360d384aa5f6e1b",
-          "category": "Technology",
-          "source": "Currents API",
-          "title": "Archaeologists retrieve and preserve most complete Indigenous pottery vessel ever found in Turks and Caicos",
-          "hook": "Archaeologists retrieve and preserve most complete Indigenous pottery vessel ever found in Turks and Caicos",
+          "source": "CISA Advisories",
+          "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "hook": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
           "bullets": [
             "See full article for details",
             "Link below"
@@ -1587,8 +1579,127 @@
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
           "image_url": null,
-          "full_article_url": "https://phys.org/news/2026-12-archaeologists-indigenous-pottery-vessel-turks.html",
-          "published_at": "2026-12-16 12:40:02 +0000",
+          "full_article_url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "published_at": "2026-12-16T12:00:00Z",
+          "cve_ids": [
+            "CVE-2022-0342",
+            "CVE-2022-26771",
+            "CVE-2022-32793",
+            "CVE-2023-45648",
+            "CVE-2024-25608",
+            "CVE-2024-3157",
+            "CVE-2024-37152",
+            "CVE-2024-38474",
+            "CVE-2025-29927",
+            "CVE-2025-4123",
+            "CVE-2025-4388",
+            "CVE-2025-4576",
+            "CVE-2025-46337",
+            "CVE-2025-54249",
+            "CVE-2026-120017",
+            "CVE-2026-131524",
+            "CVE-2026-142383",
+            "CVE-2026-145705",
+            "CVE-2026-41225",
+            "CVE-2026-58072",
+            "CVE-2026-58073",
+            "CVE-2026-86934"
+          ],
+          "saved": false,
+          "viral_badge": "🔥 CVE-2022-0342 Critical",
+          "viral_rank": 1,
+          "impact_summary": "Read the full article for context."
+        },
+        {
+          "id": "18a8f2f67d7b8ddc1b871f538d390e2274250d9aadace5417b844deafe4f727a",
+          "category": "Cybersecurity",
+          "source": "The Hacker News",
+          "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+          "hook": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+          "bullets": [
+            "See full article for details",
+            "Link below"
+          ],
+          "why_it_matters": "Read the full article for context.",
+          "read_time_sec": 180,
+          "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg",
+          "full_article_url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+          "published_at": "2026-12-16T18:49:03Z",
+          "cve_ids": [
+            "CVE-2026-131524",
+            "CVE-2026-131525",
+            "CVE-2026-131526",
+            "CVE-2026-131527",
+            "CVE-2026-131529"
+          ],
+          "saved": false,
+          "viral_badge": "🔥 CVE-2026-131524 Critical",
+          "viral_rank": 2,
+          "impact_summary": "Read the full article for context."
+        },
+        {
+          "id": "708f0d816b50c7409ac7476f65ed96ead31eeb3f0f971e0ef5ed2d8d2e044cd5",
+          "category": "Cybersecurity",
+          "source": "The Hacker News",
+          "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+          "hook": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+          "bullets": [
+            "See full article for details",
+            "Link below"
+          ],
+          "why_it_matters": "Read the full article for context.",
+          "read_time_sec": 180,
+          "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge8to8zXeGoKdfrHHLWIioSRuXyY6DkgnFIzzZlXZatnsVqFecN9arXeTn03AWFEhn9dHY60Y9P8z96q4stK5Ceb7meWwf68-44mRbXoQPkwRoRx0ezCSSjDO0STiaIJ66OW-h3EuxxddEs2_Oydm9PBzIrR2LIlcFm9l57fghKLU9oYlyXSholVnxwr8/s1600/drupal-api.jpg",
+          "full_article_url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+          "published_at": "2026-12-17T07:14:15Z",
+          "cve_ids": [
+            "CVE-2026-154269",
+            "CVE-2026-154271",
+            "CVE-2026-154272"
+          ],
+          "saved": false,
+          "viral_badge": "🔥 CVE-2026-154269 Critical",
+          "viral_rank": 3,
+          "impact_summary": "Read the full article for context."
+        }
+      ],
+      "Technology": [
+        {
+          "id": "1b3aa4696cdc4b5be84bcc8636d9fbd522d4778304f73af4be3192cb11f5a641",
+          "category": "Technology",
+          "source": "Currents API",
+          "title": "Following the $55 Billion Electronic Arts Buyout, PIF Moves EA into Savvy Entertainment Alongside Monopoly Go! Maker Scopely and ESL FACEIT Group",
+          "hook": "Following the $55 Billion Electronic Arts Buyout, PIF Moves EA into Savvy Entertainment Alongside Monopoly Go! Maker Scopely and ESL FACEIT Group",
+          "bullets": [
+            "See full article for details",
+            "Link below"
+          ],
+          "why_it_matters": "Read the full article for context.",
+          "read_time_sec": 180,
+          "image_url": "https://cdn.wccftech.com/wp-content/uploads/2026/12/PIF_EA-HD-1920x1072.jpeg",
+          "full_article_url": "https://wccftech.com/pif-moves-ea-into-savvy-entertainment-55-billion-buyout/",
+          "published_at": "2026-12-17 08:00:00 +0000",
+          "cve_ids": [],
+          "saved": false,
+          "viral_badge": "🔥 Top Technology Story",
+          "viral_rank": 1,
+          "impact_summary": "Read the full article for context."
+        },
+        {
+          "id": "088dc0391387c735a40cdfa6979d87e64e4b215570abf2e320a04ebd7688ad62",
+          "category": "Technology",
+          "source": "Currents API",
+          "title": "Google Search now forces you to log in after 3 pages of results",
+          "hook": "Google Search now forces you to log in after 3 pages of results",
+          "bullets": [
+            "See full article for details",
+            "Link below"
+          ],
+          "why_it_matters": "Read the full article for context.",
+          "read_time_sec": 180,
+          "image_url": "https://www.androidauthority.com/wp-content/uploads/2024/05/Google-Search-on-Chromebook-stock-photo-3.jpg",
+          "full_article_url": "https://www.androidauthority.com/google-search-require-login-3747502/",
+          "published_at": "2026-12-17 07:47:16 +0000",
           "cve_ids": [],
           "saved": false,
           "viral_badge": "⚡ Viral Discussion",
@@ -1596,20 +1707,20 @@
           "impact_summary": "Read the full article for context."
         },
         {
-          "id": "623dbcbf8a146f4c4135642ecc5e3799c115719917abc111c21713d3712709bd",
+          "id": "5c2df0d82776c6a70cecfef4ac210e7de998af9f6143330d8c3ae15d8aec2c79",
           "category": "Technology",
           "source": "Currents API",
-          "title": "Hackers Can Hijack Your Microsoft Account in Less Than 20 Seconds With This New Phishing Kit",
-          "hook": "Hackers Can Hijack Your Microsoft Account in Less Than 20 Seconds With This New Phishing Kit",
+          "title": "Oppo A7 Ultra’s 12,000mAh Battery Tipped to Get Improved Power Management",
+          "hook": "Oppo A7 Ultra’s 12,000mAh Battery Tipped to Get Improved Power Management",
           "bullets": [
             "See full article for details",
             "Link below"
           ],
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
-          "image_url": "https://www.androidheadlines.com/wp-content/uploads/2024/02/AH-Microsoft-Logo-2-jpg.webp",
-          "full_article_url": "https://www.androidheadlines.com/2026/12/hackers-can-hijack-your-microsoft-account-in-less-than-20-seconds-with-this-new-phishing-kit.html",
-          "published_at": "2026-12-16 12:39:46 +0000",
+          "image_url": "https://i.gadgets360cdn.com/large/oppo_a7_pro_max_5g_1790052833939.jpg",
+          "full_article_url": "https://www.gadgets360.com/mobiles/news/oppo-a7-ultra-12000-glacier-battery-chip-features-12476895",
+          "published_at": "2026-12-17 07:43:07 +0000",
           "cve_ids": [],
           "saved": false,
           "viral_badge": "📌 High Impact",
@@ -1619,20 +1730,20 @@
       ],
       "Business": [
         {
-          "id": "262fc1e89f720427498f2a0eacff586e5cdd25685a890796f0c78fcc6464324a",
+          "id": "765bfbfeada5d6237ab1012c848c2a377818a7ec57bc80a58bea3607dee8efd6",
           "category": "Business",
           "source": "Currents API",
-          "title": "Australia's private sector contracts into recession",
-          "hook": "Australia's private sector contracts into recession",
+          "title": "Jim Cramer Believes Nvidia Is Banking on Howard Lutnick’s Defense, Says Trump Could Pardon Jensen Huang:",
+          "hook": "Jim Cramer Believes Nvidia Is Banking on Howard Lutnick’s Defense, Says Trump Could Pardon Jensen Huang:",
           "bullets": [
             "See full article for details",
             "Link below"
           ],
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
-          "image_url": "https://api.macrobusiness.com.au/wp-content/uploads/2025/06/Albo-Chalmers-Recession.png",
-          "full_article_url": "https://www.macrobusiness.com.au/2026/12/australias-private-sector-contracts-into-recession/",
-          "published_at": "2026-12-16 13:01:37 +0000",
+          "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/17/Jensen-Huang-NVIDIAs-Founder--President-.jpg",
+          "full_article_url": "https://www.benzinga.com/markets/tech/26/12/64236382/cramer-nvidia-lutnick-trump",
+          "published_at": "2026-12-17 07:50:31 +0000",
           "cve_ids": [],
           "saved": false,
           "viral_badge": "🔥 Top Business Story",
@@ -1640,20 +1751,20 @@
           "impact_summary": "Read the full article for context."
         },
         {
-          "id": "016787fced88bfff0cd6d2369afcfad933846e4d096792f6857fd68e25087dce",
+          "id": "d9f6c2368837a75dd0fbca6ba7c7e0de24bd803d41b8e3295979a9cb05e56ee7",
           "category": "Business",
           "source": "Currents API",
-          "title": "Portfolio check: The biggest SA Quant upgrades over the past week",
-          "hook": "Portfolio check: The biggest SA Quant upgrades over the past week",
+          "title": "British AI entrepreneur ditches move to Monaco due to Labour tax break",
+          "hook": "British AI entrepreneur ditches move to Monaco due to Labour tax break",
           "bullets": [
             "See full article for details",
             "Link below"
           ],
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
-          "image_url": null,
-          "full_article_url": "https://seekingalpha.com/news/4683185-portfolio-check-the-biggest-sa-quant-upgrades-over-the-past-week",
-          "published_at": "2026-12-16 13:00:59 +0000",
+          "image_url": "https://static.independent.co.uk/2026/12/12/16/05/59538-(1).jpg?trim=74,1,53,0&width=1200&height=800&crop=1200:800",
+          "full_article_url": "https://www.independent.co.uk/news/business/john-healey-founders-relief-mark-taylor-b3101646.html",
+          "published_at": "2026-12-17 07:48:51 +0000",
           "cve_ids": [],
           "saved": false,
           "viral_badge": "⚡ Viral Discussion",
@@ -1661,20 +1772,20 @@
           "impact_summary": "Read the full article for context."
         },
         {
-          "id": "706468901922d3ab3b4e097257cd69562e139aed320940e8e1fd3056e3993214",
+          "id": "f8c0fd6c88f941a05dbb80583e4e6010c7082dd313d2189297962861303a252c",
           "category": "Business",
           "source": "Currents API",
-          "title": "Portfolio check: The biggest SA Quant downgrades over the past week",
-          "hook": "Portfolio check: The biggest SA Quant downgrades over the past week",
+          "title": "China’s critical minerals dominance: Why the world is worried?",
+          "hook": "China’s critical minerals dominance: Why the world is worried?",
           "bullets": [
             "See full article for details",
             "Link below"
           ],
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
-          "image_url": null,
-          "full_article_url": "https://seekingalpha.com/news/4683183-portfolio-check-the-biggest-sa-quant-downgrades-over-the-past-week",
-          "published_at": "2026-12-16 13:00:33 +0000",
+          "image_url": "https://bl-i.thgim.com/public/multimedia/video/f0vg5t/article71813182.ece/alternates/LANDSCAPE_1200/TCP%20season%203-%20Thumbnails.jpg",
+          "full_article_url": "https://www.thehindubusinessline.com/multimedia/video/chinas-critical-minerals-dominance-why-the-world-is-worried/article71813137.ece",
+          "published_at": "2026-12-17 07:45:53 +0000",
           "cve_ids": [],
           "saved": false,
           "viral_badge": "📌 High Impact",
@@ -1684,20 +1795,20 @@
       ],
       "World": [
         {
-          "id": "d7cb05c92d5fb3c600341bcec1d88a9974421d196a3f17a73d31577377b8ed1c",
+          "id": "a1d87e5d1751486c66a0a3d92c55b17393c4b94d153a03a5c07c611cd916363f",
           "category": "World",
           "source": "Currents API",
-          "title": "Disputes stall Coalition of the Willing’s effort to develop Patriot alternative — media",
-          "hook": "Disputes stall Coalition of the Willing’s effort to develop Patriot alternative — media",
+          "title": "China extends visa-free policy to 49 countries until 2028",
+          "hook": "China extends visa-free policy to 49 countries until 2028",
           "bullets": [
             "See full article for details",
             "Link below"
           ],
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
-          "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-          "full_article_url": "https://tass.com/world/2236229",
-          "published_at": "2026-12-16 12:53:38 +0000",
+          "image_url": "https://www.nation.com.pk/digital_images/large/2026-12-17/china-extends-visa-free-policy-49-countries-2028-1797493996-2538.jpg",
+          "full_article_url": "https://www.nation.com.pk/17-Dec-2026/china-extends-visa-free-policy-49-countries-2028",
+          "published_at": "2026-12-17 07:53:34 +0000",
           "cve_ids": [],
           "saved": false,
           "viral_badge": "🔥 Top World Story",
@@ -1705,20 +1816,20 @@
           "impact_summary": "Read the full article for context."
         },
         {
-          "id": "76217b4cf9b72199090f85fe98940d6471fc3c60706ae66f3b5cb18011791955",
+          "id": "88cbd30e9635e51e9164481c723af7ca34c8e94bbd9507ba95f0f732062e98f2",
           "category": "World",
           "source": "Currents API",
-          "title": "Russia, Qatar eyeing digital technology projects — First Deputy PM",
-          "hook": "Russia, Qatar eyeing digital technology projects — First Deputy PM",
+          "title": "Trump vetoes Epstein files bill minutes before midnight deadline, will lawmakers override it",
+          "hook": "Trump vetoes Epstein files bill minutes before midnight deadline, will lawmakers override it",
           "bullets": [
             "See full article for details",
             "Link below"
           ],
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
-          "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-          "full_article_url": "https://tass.com/economy/2236243",
-          "published_at": "2026-12-16 12:50:24 +0000",
+          "image_url": "https://cdn.dnaindia.com/sites/default/files/styles/full/public/2026/12/17/2763610-president-donald-trump-file-photoani.jpg",
+          "full_article_url": "https://www.dnaindia.com/world/report-trump-vetoes-epstein-files-bill-minutes-before-midnight-deadline-will-lawmakers-override-it-3225627",
+          "published_at": "2026-12-17 07:41:00 +0000",
           "cve_ids": [],
           "saved": false,
           "viral_badge": "⚡ Viral Discussion",
@@ -1726,20 +1837,20 @@
           "impact_summary": "Read the full article for context."
         },
         {
-          "id": "15ddeab900c4cd4f9e3456d7f898f95d9556b297bba39b96985e09f013635685",
+          "id": "a6d1d9c9b5d1ff4020d4b71f368b1b0204ac3af1732aa2d57a8af1afcaf8d09b",
           "category": "World",
           "source": "Currents API",
-          "title": "Russia sees potential in implementing joint projects with Qatar",
-          "hook": "Russia sees potential in implementing joint projects with Qatar",
+          "title": "Roster justice, more leave? The 20 suggestions to reshape workers’ rights",
+          "hook": "Roster justice, more leave? The 20 suggestions to reshape workers’ rights",
           "bullets": [
             "See full article for details",
             "Link below"
           ],
           "why_it_matters": "Read the full article for context.",
           "read_time_sec": 180,
-          "image_url": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-          "full_article_url": "https://tass.com/economy/2236233",
-          "published_at": "2026-12-16 12:48:29 +0000",
+          "image_url": "https://static.ffx.io/images/$zoom_0.2536%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_328%2C$y_0/t_crop_custom/q_86%2Cf_auto/77fe3df5b4a8a2299a2f7c6e0e54c9b644885042",
+          "full_article_url": "https://www.smh.com.au/politics/federal/roster-justice-more-leave-the-20-suggestions-to-reshape-workers-rights-20261217-p61naf.html",
+          "published_at": "2026-12-17 07:34:41 +0000",
           "cve_ids": [],
           "saved": false,
           "viral_badge": "📌 High Impact",
